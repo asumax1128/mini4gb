@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>用語集 - ミニ四駆GB Let's&amp;Go!! 爆走攻略</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ミニ四駆GB Let's&Go!!の用語集。安定度・ダウンフォース・パーツ年齢など、ゲームやこのサイトで使う用語を五十音順に解説しています。">
+<style>
+  *{box-sizing:border-box;}
+  body{margin:0;background:#EDEDED;color:#111;font-family:"MS PGothic","Hiragino Kaku Gothic ProN",sans-serif;font-size:13px;}
+  a{color:#0000EE;}
+  a:visited{color:#551A8B;}
+  a:hover{color:#CC0000;}
+  #siteband{background:#1B3358;color:#fff;padding:6px 14px;font-size:11px;display:flex;justify-content:space-between;}
+  #siteband a{color:#cfe0f5;margin-left:10px;}
+  #navstrip{background:#fff;border-bottom:2px solid #1B3358;padding:8px 14px;font-size:12px;font-weight:bold;}
+  #navstrip a{margin-right:10px;white-space:nowrap;}
+  #navstrip .sep{color:#999;margin-right:10px;}
+  #wrap{max-width:900px;margin:12px auto;background:#fff;border:1px solid #999;padding:14px 18px 26px;}
+  .breadcrumb{font-size:11px;color:#555;margin-bottom:10px;}
+  h1.page-title{font-size:19px;border-bottom:3px solid #1B3358;padding-bottom:6px;margin:0 0 4px;}
+  p.page-desc{font-size:12.5px;color:#444;margin:0 0 10px;}
+  h2.blk{background:#1B3358;color:#fff;font-size:13px;padding:5px 9px;margin:22px 0 8px;}
+  .note{background:#FFF9DB;border:1px dashed #C9AF52;padding:6px 9px;font-size:11.5px;color:#665500;margin:8px 0;}
+  #toc{background:#F4F6F8;border:1px solid #ccc;padding:8px 12px;font-size:12px;margin-bottom:16px;}
+  #toc .hd{font-weight:bold;margin-bottom:4px;}
+  #toc ul{margin:0;padding-left:0;columns:3;list-style:none;}
+  #ftr{max-width:900px;margin:0 auto 30px;text-align:center;font-size:10.5px;color:#666;}
+
+  dl.gloss{margin:0;}
+  dl.gloss dt{
+    background:#DCE4EC;border:1px solid #999;border-bottom:none;
+    font-weight:bold;padding:4px 8px;font-size:12.5px;
+  }
+  dl.gloss dd{
+    margin:0;border:1px solid #999;padding:6px 9px 10px;
+    font-size:11.5px;color:#333;
+  }
+  dl.gloss .kana{color:#B03B5F;font-weight:normal;font-size:10.5px;margin-right:4px;}
+
+  /* ===== スマートフォン対応 ===== */
+  img{max-width:100%;}
+  @media (max-width:640px){
+    #wrap{margin:0;border-left:none;border-right:none;padding:12px 10px 20px;}
+    #navstrip{overflow-x:auto;white-space:nowrap;}
+    #sidebar{float:none !important;width:auto !important;margin:0 0 12px !important;}
+    table.dat,table.race,table.mat,table.tsukumo,table.info,table.setting{display:block;overflow-x:auto;}
+    .part-card{flex-direction:column;}
+    .part-img{width:auto !important;border-right:none !important;border-bottom:1px solid #999;min-height:90px;}
+    .map-img,.course-img{width:100% !important;}
+    #toc ul,.toc-box ol,ul.buy{columns:1 !important;}
+    #route-nav{flex-direction:column;}
+    h2.chap .tgt{float:none;display:inline-block;margin-left:6px;}
+  }
+</style>
+</head>
+<body>
+
+<div id="siteband">
+  <span>ミニ四駆GB Let's&amp;Go!! 爆走攻略(非公式)</span>
+  <span><a href="index.html">トップへ戻る</a></span>
+</div>
+
+<div id="navstrip">
+  <a href="index.html">TOP</a><span class="sep">|</span>
+  <a href="about.html">このゲームについて</a><span class="sep">|</span>
+  <a href="chart.html">攻略チャート(RTA)</a><span class="sep">|</span>
+  <a href="walkthrough.html">攻略チャート(通常)</a><span class="sep">|</span>
+  <a href="parts.html">パーツ図鑑</a><span class="sep">|</span>
+  <a href="upgrade.html">パーツ強化について</a><span class="sep">|</span>
+  <a href="shops.html">取扱店</a><span class="sep">|</span>
+  <a href="towns.html">街・マップ</a><span class="sep">|</span>
+  <a href="characters.html">キャラ図鑑</a><span class="sep">|</span>
+  <a href="courses.html">コース</a><span class="sep">|</span>
+  <a href="events.html">大会一覧</a><span class="sep">|</span>
+  <a href="comm.html">通信について</a><span class="sep">|</span>
+  <a href="system.html">システム解説</a><span class="sep">|</span>
+  <a href="formula.html">計算式</a><span class="sep">|</span>
+  <a href="tips.html">小技・裏技</a><span class="sep">|</span>
+  <a href="glossary.html">用語集</a><span class="sep">|</span>
+  <a href="cheats.html">改造コード</a>
+</div>
+
+<div id="wrap">
+  <div class="breadcrumb"><a href="index.html">TOP</a> &gt; 用語集</div>
+
+  <h1 class="page-title">用語集</h1>
+  <p class="page-desc">ゲーム中やこのサイトで使われる用語を五十音順にまとめています。マシンのデータ画面やセッティング画面に出てくる項目名の意味に迷ったら、ここを確認してください。より詳しい仕組みは<a href="system.html">システム解説</a>や<a href="parts.html">パーツ図鑑</a>もあわせてどうぞ。</p>
+
+  <div id="toc">
+    <div class="hd">目次(五十音順)</div>
+    <ul>
+      <li><a href="#anteisei">安定性・安定度</a></li>
+      <li><a href="#wing">ウイング</a></li>
+      <li><a href="#omosa">重さ</a></li>
+      <li><a href="#option">オプション</a></li>
+      <li><a href="#offroad">オフロード</a></li>
+      <li><a href="#onroad">オンロード</a></li>
+      <li><a href="#kaitensu">回転数</a></li>
+      <li><a href="#kuriki">空力性能</a></li>
+      <li><a href="#grip">グリップ力</a></li>
+      <li><a href="#cornering">コーナリング</a></li>
+      <li><a href="#side">サイド</a></li>
+      <li><a href="#chassis">シャーシ</a></li>
+      <li><a href="#denki">消費電気</a></li>
+      <li><a href="#stabipole">スタビポール</a></li>
+      <li><a href="#taikyudo">耐久度</a></li>
+      <li><a href="#downforce">ダウンフォース</a></li>
+      <li><a href="#def">デフ</a></li>
+      <li><a href="#torque">トルク</a></li>
+      <li><a href="#hatsunetsudo">発熱度</a></li>
+      <li><a href="#bumper">バンパー</a></li>
+      <li><a href="#partsage">パーツ年齢</a></li>
+      <li><a href="#partslevel">パーツレベル</a></li>
+      <li><a href="#power">パワー</a></li>
+      <li><a href="#mount">マウント</a></li>
+      <li><a href="#masatsu">摩擦力</a></li>
+      <li><a href="#youryo">容量</a></li>
+      <li><a href="#rearstay">リヤー(リヤーステー)</a></li>
+      <li><a href="#revtune">レブチューン</a></li>
+      <li><a href="#roller">ローラー</a></li>
+      <li><a href="#zmc">ZMC</a></li>
+    </ul>
+  </div>
+
+  <h2 class="blk">■ あ行</h2>
+  <dl class="gloss">
+    <dt id="anteisei">安定性・安定度(あんていせい・あんていど)</dt>
+    <dd>コーナーMAXスピードがこの数字を超えると、コースアウトしてしまう限界値。フロント安定度とリヤー安定度の2種類があり、パーツによってどちらに加算されるかが決まっている(→<a href="system.html#statbreakdown">システム解説のパーツごとの安定度・DFの内訳</a>)。</dd>
+    <dt id="wing">ウイング</dt>
+    <dd>空力と安定度を得るために、マシンに取りつけるパーツ。安定度はフロント・リヤー両方に加算される。ローラーを装備できる「マウント」系ウイングもある(→<a href="#mount">マウント</a>)。</dd>
+    <dt id="omosa">重さ(おもさ)</dt>
+    <dd>パーツ・マシンの重量。マシン本体の重さ＋装備しているパーツ全部の重さの合計が、マシン全体の重さになる。重さ1wtごとに、直線・コーナー・坂すべてのMAXスピードが-5される。</dd>
+    <dt id="option">オプション</dt>
+    <dd>マシンに取りつける付属パーツ。同時にふたつまでしか装備できないため、自分に合ったパーツ選びが大切(→<a href="parts.html#option">パーツ図鑑のオプション</a>)。</dd>
+    <dt id="offroad">オフロード</dt>
+    <dd>デコボコした路面のこと。</dd>
+    <dt id="onroad">オンロード</dt>
+    <dd>走りやすく整備された路面のこと。</dd>
+  </dl>
+
+  <h2 class="blk">■ か行</h2>
+  <dl class="gloss">
+    <dt id="kaitensu">回転数(かいてんすう)</dt>
+    <dd>モーターの回転する速さのこと。直線MAXスピードに加算される。</dd>
+    <dt id="kuriki">空力性能(くうりきせいのう)</dt>
+    <dd>ウイングなどが持つ空気抵抗を利用した性能の合計値(総空力)。この総空力の半分の数値が、直線MAXスピードに加算される。ダウンフォースとは別の項目(→<a href="#downforce">ダウンフォース</a>)。</dd>
+    <dt id="grip">グリップ力(ぐりっぷりょく)</dt>
+    <dd>タイヤが路面を蹴る力。数値がそのまま直線・コーナー・坂すべてのMAXスピードに加算される。</dd>
+    <dt id="cornering">コーナリング</dt>
+    <dd>カーブを走行すること。</dd>
+  </dl>
+
+  <h2 class="blk">■ さ行</h2>
+  <dl class="gloss">
+    <dt id="side">サイド</dt>
+    <dd>マシンの中央部分に、ローラーやポールを取りつけるために装備するパーツ。安定度はリヤー安定度に加算される。同種のリヤーより1wt軽いため、装備すると直線・コーナー・坂すべてのMAXスピードが+5になる利点がある(→<a href="#rearstay">リヤーステー</a>)。</dd>
+    <dt id="chassis">シャーシ</dt>
+    <dd>モーターや電池などを乗せる、マシンの土台となるパーツ。コーナーで高い安定性が得られる。</dd>
+    <dt id="denki">消費電気(しょうひでんき)</dt>
+    <dd>モーターを使用したときの電池の消費量。この値が大きいほど、電池のパーツ年齢が上がりやすくなる。</dd>
+    <dt id="stabipole">スタビポール</dt>
+    <dd>コースアウトを防ぐためのポール。高い安定性が得られる。</dd>
+  </dl>
+
+  <h2 class="blk">■ た行</h2>
+  <dl class="gloss">
+    <dt id="taikyudo">耐久度(たいきゅうど)</dt>
+    <dd>マシンやパーツがどれだけ長持ちするかを表す数値。大きいほど、パーツ年齢が上がりにくくなる。</dd>
+    <dt id="downforce">ダウンフォース</dt>
+    <dd>走行中のマシンを上から押しつける空気の力。各パーツのDFはすべて総ダウンフォースに加算される。坂MAXスピードがこの総ダウンフォースを超えると、マシンがジャンプしてコースアウトしやすくなる。</dd>
+    <dt id="def">デフ</dt>
+    <dd>ワンウェイ機能のこと。この属性(○表記)を持つタイヤは、コーナーMAXスピードが+8、安定度が+4される(→<a href="system.html#tire">システム解説のタイヤの特性</a>)。</dd>
+    <dt id="torque">トルク</dt>
+    <dd>モーターが持つ力のひとつ。コーナーMAXスピードと坂MAXスピードの両方に加算される。</dd>
+  </dl>
+
+  <h2 class="blk">■ は行</h2>
+  <dl class="gloss">
+    <dt id="hatsunetsudo">発熱度(はつねつど)</dt>
+    <dd>モーターから発する熱のこと。値が大きいほど、モーターのパーツ年齢が上がりやすくなる。</dd>
+    <dt id="bumper">バンパー</dt>
+    <dd>マシンの前部に取りつけ、ローラーやポールを装備できるようにするパーツ。安定度はフロント安定度に加算される。</dd>
+    <dt id="partsage">パーツ年齢(ねんれい)</dt>
+    <dd>買った時点では0で、使うほど上がっていく数値。100を超えると、そのパーツは壊れてしまう。年齢が99になったパーツは<a href="shops.html#tsukumoya">つくも屋</a>でシルバーパーツや強化素材と交換できる。一般的なパーツは年齢とともに徐々に性能が落ちていくが、モーターは年齢30前後でピークを迎えて以降緩やかに性能が落ち、タイヤや電池はある年齢を境に急に性能が落ちやすい、というように種類によって低下のしかたが異なる(→<a href="upgrade.html#taikyu">パーツ強化についてのパーツ年齢</a>)。耐久度が高いパーツほど、パーツ年齢が上がりにくい。</dd>
+    <dt id="partslevel">パーツレベル</dt>
+    <dd>そのパーツが持つ潜在的な能力ランクのこと。最大はLv9で、プレイヤーレベルと同じレベルまでのパーツしか使用できない。ストーリーが進むと、土屋博士が使用できるパーツレベルを開放してくれる。レベルの高いパーツほど基本的に高性能。</dd>
+    <dt id="power">パワー</dt>
+    <dd>でんちが持つ力のひとつ。直線・コーナー・坂すべてのMAXスピードに加算される。</dd>
+  </dl>
+
+  <h2 class="blk">■ ま行</h2>
+  <dl class="gloss">
+    <dt id="mount">マウント</dt>
+    <dd>ローラーを装備できるウイングのこと。ローラーを取り付けていないと未装着と同じ扱いになる。マウントに取り付けたローラーは安定度のみが加算され、そのローラー本来の摩擦力やサイズは反映されない。</dd>
+    <dt id="masatsu">摩擦力(まさつりょく)</dt>
+    <dd>ローラーがフェンスに接触したときのスピード減少量。数値が高いほど接触時に大きく減速するため、低い方が有利(速い)。</dd>
+  </dl>
+
+  <h2 class="blk">■ や行</h2>
+  <dl class="gloss">
+    <dt id="youryo">容量(ようりょう)</dt>
+    <dd>電池の量。大きいほど、電池のパーツ年齢が上がりにくくなる。</dd>
+  </dl>
+
+  <h2 class="blk">■ ら行</h2>
+  <dl class="gloss">
+    <dt id="rearstay">リヤー(リヤーステー)</dt>
+    <dd>マシンの後部に、ローラーやポールを装備するために取りつけるパーツ。安定度はリヤー安定度に加算されるほか、フロント安定度にも+20される(→<a href="#side">サイド</a>)。</dd>
+    <dt id="revtune">レブチューン</dt>
+    <dd>モーターの回転数を高くし、直線MAXスピードを上げることに重点を置いた機能。</dd>
+    <dt id="roller">ローラー</dt>
+    <dd>フロントやリヤーなどに装備して、コーナーでの走行をスムーズにさせるパーツ。マシンの安定性が高まる(→<a href="system.html#setting">セッティング画面の見方</a>)。</dd>
+  </dl>
+
+  <h2 class="blk">■ アルファベット</h2>
+  <dl class="gloss">
+    <dt id="zmc">ZMC</dt>
+    <dd>鉄心先生が開発した、硬くかつ柔軟な夢の素材。ネオトライダガーZMCのボディなどに使われている(→<a href="parts.html#material">パーツ図鑑の素材</a>)。</dd>
+  </dl>
+
+</div>
+
+<div id="ftr">
+  © 2026 ミニ四駆GB Let's&amp;Go!! 爆走攻略(非公式) ／ 「ミニ四駆」はタミヤ株式会社の登録商標です。
+</div>
+
+</body>
+</html>

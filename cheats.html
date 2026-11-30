@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>改造コード - ミニ四駆GB Let's&amp;Go!! 爆走攻略</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ミニ四駆GB Let's&Go!!のゲームシャーク改造コード。幻のマシン「バックブレーダー」の入手と、ゴールドパーツ中心の最強装備コードを掲載。">
+<style>
+  *{box-sizing:border-box;}
+  body{margin:0;background:#EDEDED;color:#111;font-family:"MS PGothic","Hiragino Kaku Gothic ProN",sans-serif;font-size:13px;}
+  a{color:#0000EE;}
+  a:visited{color:#551A8B;}
+  a:hover{color:#CC0000;}
+  #siteband{background:#1B3358;color:#fff;padding:6px 14px;font-size:11px;display:flex;justify-content:space-between;}
+  #siteband a{color:#cfe0f5;margin-left:10px;}
+  #navstrip{background:#fff;border-bottom:2px solid #1B3358;padding:8px 14px;font-size:12px;font-weight:bold;}
+  #navstrip a{margin-right:10px;white-space:nowrap;}
+  #navstrip .sep{color:#999;margin-right:10px;}
+  #wrap{max-width:900px;margin:12px auto;background:#fff;border:1px solid #999;padding:14px 18px 26px;}
+  .breadcrumb{font-size:11px;color:#555;margin-bottom:10px;}
+  h1.page-title{font-size:19px;border-bottom:3px solid #1B3358;padding-bottom:6px;margin:0 0 4px;}
+  p.page-desc{font-size:12.5px;color:#444;margin:0 0 10px;}
+  h2.blk{background:#1B3358;color:#fff;font-size:13px;padding:5px 9px;margin:22px 0 8px;}
+  h3.blk2{border-left:5px solid #1B3358;padding-left:7px;font-size:13px;margin:16px 0 6px;}
+  table.dat{border-collapse:collapse;width:100%;font-size:12px;margin-bottom:12px;}
+  table.dat th,table.dat td{border:1px solid #999;padding:4px 6px;text-align:left;}
+  table.dat th{background:#DCE4EC;}
+  table.dat tr:nth-child(even) td{background:#F7F9FB;}
+  .note{background:#FFF9DB;border:1px dashed #C9AF52;padding:6px 9px;font-size:11.5px;color:#665500;margin:8px 0;}
+  .warn{background:#FDECEA;border:1px solid #E8482F;border-left:6px solid #E8482F;padding:9px 11px;font-size:12px;color:#8A2116;margin:10px 0;}
+  .ok{background:#EAF6EC;border:1px dashed #6FA97B;padding:6px 9px;font-size:11.5px;color:#2C5233;margin:8px 0;}
+  pre.codes{
+    background:#12203a;color:#7CFC9A;border-left:5px solid #1B3358;
+    padding:9px 12px;font-family:"MS Gothic","Osaka-Mono",monospace;
+    font-size:12.5px;line-height:1.6;letter-spacing:1px;margin:6px 0 12px;
+    columns:4;column-gap:18px;
+  }
+  pre.codes.one{columns:1;}
+  code{font-family:"MS Gothic","Osaka-Mono",monospace;background:#F0F2F5;padding:0 3px;font-size:12px;}
+  #toc{background:#F4F6F8;border:1px solid #ccc;padding:8px 12px;font-size:12px;margin-bottom:16px;}
+  #toc .hd{font-weight:bold;margin-bottom:4px;}
+  #toc ul{margin:0;padding-left:18px;}
+  #ftr{max-width:900px;margin:0 auto 30px;text-align:center;font-size:10.5px;color:#666;}
+  @media (max-width:640px){ pre.codes{columns:2;} }
+
+  /* ===== スマートフォン対応 ===== */
+  img{max-width:100%;}
+  @media (max-width:640px){
+    #wrap{margin:0;border-left:none;border-right:none;padding:12px 10px 20px;}
+    #navstrip{overflow-x:auto;white-space:nowrap;}
+    #sidebar{float:none !important;width:auto !important;margin:0 0 12px !important;}
+    table.dat,table.race,table.mat,table.tsukumo,table.info,table.setting{display:block;overflow-x:auto;}
+    .part-card{flex-direction:column;}
+    .part-img{width:auto !important;border-right:none !important;border-bottom:1px solid #999;min-height:90px;}
+    .map-img,.course-img{width:100% !important;}
+    #toc ul,.toc-box ol,ul.buy{columns:1 !important;}
+    #route-nav{flex-direction:column;}
+    h2.chap .tgt{float:none;display:inline-block;margin-left:6px;}
+  }
+</style>
+</head>
+<body>
+
+<div id="siteband">
+  <span>ミニ四駆GB Let's&amp;Go!! 爆走攻略(非公式)</span>
+  <span><a href="index.html">トップへ戻る</a></span>
+</div>
+
+<div id="navstrip">
+  <a href="index.html">TOP</a><span class="sep">|</span>
+  <a href="about.html">このゲームについて</a><span class="sep">|</span>
+  <a href="chart.html">攻略チャート(RTA)</a><span class="sep">|</span>
+  <a href="walkthrough.html">攻略チャート(通常)</a><span class="sep">|</span>
+  <a href="parts.html">パーツ図鑑</a><span class="sep">|</span>
+  <a href="upgrade.html">パーツ強化について</a><span class="sep">|</span>
+  <a href="shops.html">取扱店</a><span class="sep">|</span>
+  <a href="towns.html">街・マップ</a><span class="sep">|</span>
+  <a href="characters.html">キャラ図鑑</a><span class="sep">|</span>
+  <a href="courses.html">コース</a><span class="sep">|</span>
+  <a href="events.html">大会一覧</a><span class="sep">|</span>
+  <a href="comm.html">通信について</a><span class="sep">|</span>
+  <a href="system.html">システム解説</a><span class="sep">|</span>
+  <a href="formula.html">計算式</a><span class="sep">|</span>
+  <a href="tips.html">小技・裏技</a><span class="sep">|</span>
+  <a href="glossary.html">用語集</a><span class="sep">|</span>
+  <a href="cheats.html">改造コード</a>
+</div>
+
+<div id="wrap">
+  <div class="breadcrumb"><a href="index.html">TOP</a> &gt; 改造コード</div>
+
+  <h1 class="page-title">改造コード</h1>
+  <p class="page-desc">ゲームシャーク形式の改造コードを2つだけ紹介します。通常プレイでは手に入らない幻のマシン「バックブレーダー」と、ゴールドパーツ中心の最強装備です。どちらもエミュレータで動作を確認しています(一部の補助コードを除く。各所に注記)。</p>
+
+  <div class="warn">
+    ⚠️ <b>使う前に必ずお読みください</b><br>
+    ・改造コードの使用は<b>自己責任</b>でお願いします。当サイトは結果について責任を負いません<br>
+    ・<b>セーブデータを必ずバックアップしてから</b>試してください。書き込み先はセーブデータ(SRAM)そのものです<br>
+    ・エミュレータでの使用を想定しています<br>
+    ・通信対戦では使わないでください
+  </div>
+
+  <div id="toc">
+    <div class="hd">目次</div>
+    <ul>
+      <li><a href="#howto">コードの入れ方</a></li>
+      <li><a href="#backblader">バックブレーダー入手</a></li>
+      <li><a href="#gold">ゴールドパーツ一式(最強装備)</a></li>
+    </ul>
+  </div>
+
+  <h2 class="blk" id="howto">■ コードの入れ方</h2>
+  <p>コードはすべて<b>ゲームシャーク形式の8桁</b>です。読み方は次のとおりです。</p>
+  <table class="dat">
+    <tr><th>桁</th><th>意味</th><th>例 <code>802A80A2</code></th></tr>
+    <tr><td>1〜2桁目</td><td>コードの種類(<code>80</code>=セーブ領域への書き込み)</td><td><code>80</code></td></tr>
+    <tr><td>3〜4桁目</td><td>書き込む値</td><td><code>2A</code></td></tr>
+    <tr><td>5〜8桁目</td><td>アドレス(下位バイトが先)</td><td><code>80A2</code> → <code>$A280</code></td></tr>
+  </table>
+  <ul>
+    <li><b>mGBA</b>:Tools → Cheats で、コードの種類に「GameShark」を選んで入力。複数行まとめて入力できます。</li>
+    <li><b>ManicEmu(iOS)</b>:1つのトグルに多くの行を入れると一部が無視されます。<b>2行程度ずつ別のトグルに分けて</b>登録してください。</li>
+  </ul>
+  <div class="ok">✅ どちらのコードも、<b>書き込んだあとにコードをOFFにして、じたくでセーブ</b>すれば値がセーブデータに残ります。以後はコードなしで使えます。</div>
+  <div class="note">対象はマシン枠1(最初の1台目)です。</div>
+
+  <h2 class="blk" id="backblader">■ バックブレーダー入手</h2>
+  <p>バックブレーダーは、発売当時に雑誌の企画で配布されたマシンで、通常プレイでは入手できません。ROM内には専用のグラフィックと性能データがそろっており、<b>ボディ補正は全12ボディ中で最高</b>です。</p>
+  <table class="dat">
+    <tr><th>項目</th><th>空力</th><th>安定</th><th>DF</th><th>直線</th><th>コーナー</th><th>坂</th><th>発熱軽減</th></tr>
+    <tr><td>バックブレーダー</td><td>+4</td><td>+4</td><td>+4</td><td>+2</td><td>+2</td><td>+2</td><td>15</td></tr>
+    <tr><td>(参考)プロトセイバーEVO</td><td>+2</td><td>+4</td><td>+4</td><td>+2</td><td>+2</td><td>+2</td><td>10</td></tr>
+  </table>
+
+  <h3 class="blk2">① ボディを書き換える(2行)</h3>
+  <pre class="codes one">802A80A2
+800181A2</pre>
+
+  <h3 class="blk2">② マシン名も「バックブレーダー」にする(11行)</h3>
+  <pre class="codes">80E510A0
+804A11A0
+805312A0
+80E713A0
+807514A0
+800B15A0
+80DB16A0
+800B17A0
+800018A0
+803B19A0
+803B1AA0</pre>
+
+  <h3 class="blk2">③ 性能もバックブレーダーにする(10行)</h3>
+  <p>①だけでは見た目(名前・グラフィック)が変わるだけです。本来の性能も反映させるには、次の10行も入れてください。</p>
+  <div class="note">③はROMの性能データから組み立てたコードで、①②ほど実際の動作確認ができていません。うまくいかない場合は①②だけで使ってください。</div>
+  <pre class="codes">808493A2
+800494A2
+800495A2
+800496A2
+800097A2
+800498A2
+800F99A2
+80049AA2
+80029BA2
+80009CA2</pre>
+
+  <h3 class="blk2">使い方</h3>
+  <ol>
+    <li>セーブデータをバックアップする</li>
+    <li>上のコードをすべてONにして、じたくの「ミニよんく」を開く</li>
+    <li>マシンがバックブレーダーになったのを確認したら、コードをOFFにする</li>
+    <li>じたくでセーブする</li>
+  </ol>
+
+  <h2 class="blk" id="gold">■ ゴールドパーツ一式(最強装備)</h2>
+  <p>マシン枠1の装備を、ゴールドパーツを中心とした最強の組み合わせに書き換えます。</p>
+  <table class="dat">
+    <tr><th>部位</th><th>パーツ</th></tr>
+    <tr><td>バンパー</td><td>ゴールドバンパー(ローラー:ゴールドローラーS×2)</td></tr>
+    <tr><td>サイド</td><td>ゴールドサイド(ローラー:ゴールドローラーL×2)</td></tr>
+    <tr><td>ウイング</td><td>ゴールドウイング</td></tr>
+    <tr><td>でんち</td><td>ゴールドでんち</td></tr>
+    <tr><td>モーター</td><td>Qスペシャルモーター(発熱度・消費電気は0)</td></tr>
+    <tr><td>タイヤ</td><td>前:QゴムタイヤS／後:QゴムタイヤL</td></tr>
+    <tr><td>オプション</td><td>メガチャージャー×2</td></tr>
+  </table>
+  <div class="note">タイヤだけゴールドではなくQゴムタイヤなのは、<b>ゴールドタイヤがオフロードに対応していない</b>ためです。オン・オフ両対応のタイヤでいちばんグリップ力が高いのがQゴムタイヤです。</div>
+
+  <h3 class="blk2">装備コード(88行)</h3>
+  <pre class="codes">803A20A0
+800021A0
+800823A0
+804824A0
+80DC33A0
+809134A0
+809F35A0
+805A36A0
+80A240A0
+800041A0
+800843A0
+800C44A0
+80B453A0
+801E54A0
+804655A0
+80A260A0
+800061A0
+800863A0
+800C64A0
+80B473A0
+801E74A0
+804675A0
+800580A0
+800181A0
+800783A0
+804184A0
+80C893A0
+805F94A0
+8071A0A0
+8000A1A0
+8008A3A0
+8043A4A0
+80DCB3A0
+809BB4A0
+809AB5A0
+805FB6A0
+80A3C0A0
+8000C1A0
+8008C3A0
+800CC4A0
+80B4D3A0
+801ED4A0
+8046D5A0
+80A3E0A0
+8000E1A0
+8008E3A0
+800CE4A0
+80B4F3A0
+801EF4A0
+8046F5A0
+800600A1
+800101A1
+800703A1
+804104A1
+80C813A1
+805F14A1
+801D20A1
+800021A1
+800823A1
+804124A1
+80DC33A1
+804B34A1
+80A435A1
+808236A1
+80DCE0A1
+8000E1A1
+8008E3A1
+8087E4A1
+80EBF4A1
+80C8F5A1
+8000F6A1
+8000F7A1
+80C000A2
+800001A2
+800803A2
+809B04A2
+80E113A2
+80A014A2
+80EC20A2
+800021A2
+800723A2
+800424A2
+80D233A2
+80EC40A2
+800041A2
+800743A2
+800444A2
+80D253A2</pre>
+
+  <h3 class="blk2">(おまけ)パーツ年齢を固定する(18行)</h3>
+  <p>装備したパーツが劣化しないようにします。モーターだけは、いちばん性能が出る<b>年齢10</b>で固定しています(→<a href="formula.html#effective">計算式の経年</a>)。こちらはONにしたまま使います。</p>
+  <pre class="codes">800027A0
+800047A0
+800067A0
+800087A0
+8000A7A0
+8000C7A0
+8000E7A0
+800007A1
+800027A1
+800047A1
+800067A1
+800087A1
+8000A7A1
+8000C7A1
+800AE7A1
+800007A2
+800027A2
+800047A2</pre>
+  <div class="ok">✅ 装備コード＋年齢固定で、コーナーMAXより安定度、坂MAXより総ダウンフォースが大きくなるため<b>コースアウトしません</b>(→<a href="formula.html#crash">コースアウト判定</a>)。モーターの発熱度・電池消費も0になるので、故障や電池切れも起きません。この状態でアダルトカップの制覇を確認しています。</div>
+
+</div>
+
+<div id="ftr">
+  © 2026 ミニ四駆GB Let's&amp;Go!! 爆走攻略(非公式) ／ 「ミニ四駆」はタミヤ株式会社の登録商標です。
+</div>
+
+</body>
+</html>

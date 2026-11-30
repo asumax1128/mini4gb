@@ -1,0 +1,17 @@
+# ROM・セーブ（絶対に公開しない）
+*.gb
+*.gbc
+*.sav
+*.sgm
+*.state
+
+# 解析資料・ツール・制作メモ（サイトには不要）
+*.py
+*.json
+*.md
+claude/
+tools/
+
+# 攻略本の写真・スキャン置き場
+scans/
+photos/

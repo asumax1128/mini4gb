@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>計算式・解析データ - ミニ四駆GB Let's&amp;Go!! 爆走攻略</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ミニ四駆GB Let's&Go!!のROM解析で確定した計算式。速度・安定度・ダウンフォースの式、経年、コースアウト判定、相手マシンのモデルを解説。">
+<style>
+  *{box-sizing:border-box;}
+  body{margin:0;background:#EDEDED;color:#111;font-family:"MS PGothic","Hiragino Kaku Gothic ProN",sans-serif;font-size:13px;}
+  a{color:#0000EE;}
+  a:visited{color:#551A8B;}
+  a:hover{color:#CC0000;}
+  #siteband{background:#1B3358;color:#fff;padding:6px 14px;font-size:11px;display:flex;justify-content:space-between;}
+  #siteband a{color:#cfe0f5;margin-left:10px;}
+  #navstrip{background:#fff;border-bottom:2px solid #1B3358;padding:8px 14px;font-size:12px;font-weight:bold;}
+  #navstrip a{margin-right:10px;white-space:nowrap;}
+  #navstrip .sep{color:#999;margin-right:10px;}
+  #wrap{max-width:900px;margin:12px auto;background:#fff;border:1px solid #999;padding:14px 18px 26px;}
+  .breadcrumb{font-size:11px;color:#555;margin-bottom:10px;}
+  h1.page-title{font-size:19px;border-bottom:3px solid #1B3358;padding-bottom:6px;margin:0 0 4px;}
+  p.page-desc{font-size:12.5px;color:#444;margin:0 0 10px;}
+  h2.blk{background:#1B3358;color:#fff;font-size:13px;padding:5px 9px;margin:22px 0 8px;}
+  h3.blk2{border-left:5px solid #1B3358;padding-left:7px;font-size:13px;margin:16px 0 6px;}
+  table.dat{border-collapse:collapse;width:100%;font-size:12px;margin-bottom:12px;}
+  table.dat th,table.dat td{border:1px solid #999;padding:4px 6px;text-align:left;}
+  table.dat th{background:#DCE4EC;}
+  table.dat tr:nth-child(even) td{background:#F7F9FB;}
+  .note{background:#FFF9DB;border:1px dashed #C9AF52;padding:6px 9px;font-size:11.5px;color:#665500;margin:8px 0;}
+  .ok{background:#EAF6EC;border:1px dashed #6FA97B;padding:6px 9px;font-size:11.5px;color:#2C5233;margin:8px 0;}
+  pre.fml{
+    background:#F4F6F8;border:1px solid #C3CCD6;border-left:5px solid #1B3358;
+    padding:9px 11px;font-family:"MS Gothic","Osaka-Mono",monospace;
+    font-size:12px;line-height:1.65;overflow-x:auto;margin:8px 0 12px;color:#12203a;
+  }
+  code{font-family:"MS Gothic","Osaka-Mono",monospace;background:#F0F2F5;padding:0 3px;font-size:12px;}
+  #toc{background:#F4F6F8;border:1px solid #ccc;padding:8px 12px;font-size:12px;margin-bottom:16px;}
+  #toc .hd{font-weight:bold;margin-bottom:4px;}
+  #toc ul{margin:0;padding-left:18px;columns:2;}
+  #ftr{max-width:900px;margin:0 auto 30px;text-align:center;font-size:10.5px;color:#666;}
+
+  /* ===== スマートフォン対応 ===== */
+  img{max-width:100%;}
+  @media (max-width:640px){
+    #wrap{margin:0;border-left:none;border-right:none;padding:12px 10px 20px;}
+    #navstrip{overflow-x:auto;white-space:nowrap;}
+    #sidebar{float:none !important;width:auto !important;margin:0 0 12px !important;}
+    table.dat,table.race,table.mat,table.tsukumo,table.info,table.setting{display:block;overflow-x:auto;}
+    .part-card{flex-direction:column;}
+    .part-img{width:auto !important;border-right:none !important;border-bottom:1px solid #999;min-height:90px;}
+    .map-img,.course-img{width:100% !important;}
+    #toc ul,.toc-box ol,ul.buy{columns:1 !important;}
+    #route-nav{flex-direction:column;}
+    h2.chap .tgt{float:none;display:inline-block;margin-left:6px;}
+  }
+</style>
+</head>
+<body>
+
+<div id="siteband">
+  <span>ミニ四駆GB Let's&amp;Go!! 爆走攻略(非公式)</span>
+  <span><a href="index.html">トップへ戻る</a></span>
+</div>
+
+<div id="navstrip">
+  <a href="index.html">TOP</a><span class="sep">|</span>
+  <a href="about.html">このゲームについて</a><span class="sep">|</span>
+  <a href="chart.html">攻略チャート(RTA)</a><span class="sep">|</span>
+  <a href="walkthrough.html">攻略チャート(通常)</a><span class="sep">|</span>
+  <a href="parts.html">パーツ図鑑</a><span class="sep">|</span>
+  <a href="upgrade.html">パーツ強化について</a><span class="sep">|</span>
+  <a href="shops.html">取扱店</a><span class="sep">|</span>
+  <a href="towns.html">街・マップ</a><span class="sep">|</span>
+  <a href="characters.html">キャラ図鑑</a><span class="sep">|</span>
+  <a href="courses.html">コース</a><span class="sep">|</span>
+  <a href="events.html">大会一覧</a><span class="sep">|</span>
+  <a href="comm.html">通信について</a><span class="sep">|</span>
+  <a href="system.html">システム解説</a><span class="sep">|</span>
+  <a href="formula.html">計算式</a><span class="sep">|</span>
+  <a href="tips.html">小技・裏技</a><span class="sep">|</span>
+  <a href="glossary.html">用語集</a><span class="sep">|</span>
+  <a href="cheats.html">改造コード</a>
+</div>
+
+<div id="wrap">
+  <div class="breadcrumb"><a href="index.html">TOP</a> &gt; 計算式・解析データ</div>
+
+  <h1 class="page-title">計算式・解析データ</h1>
+  <p class="page-desc">マシンの表示ステータスがどう決まっているのか、ROMを解析して確定させた計算式をまとめたページです。「なぜこのパーツを選ぶのか」を数字で確かめたい方向けの内容になっています。読まなくても攻略はできます——遊ぶうえでの実用的な結論は<a href="system.html">システム解説</a>と<a href="tips.html">小技・裏技</a>にまとめてあります。</p>
+
+  <div class="note">🔬 このページの内容は、市販の攻略本には載っていない独自解析の結果です。実走記録との照合で<b>重さ・安定度・ダウンフォース・空力・発熱は全機体で誤差ゼロ</b>を確認していますが、速度3種のみ±1の誤差が残っています(→<a href="#accuracy">検証状況</a>)。誤りを見つけた場合は随時修正します。</div>
+
+  <div id="toc">
+    <div class="hd">目次</div>
+    <ul>
+      <li><a href="#unit">内部単位のしくみ</a></li>
+      <li><a href="#speed">速度3種の計算式</a></li>
+      <li><a href="#stability">安定度・総ダウンフォース</a></li>
+      <li><a href="#effective">パーツの実効値と経年</a></li>
+      <li><a href="#bodylv">ボディレベル補正</a></li>
+      <li><a href="#tiresize">タイヤ径の補正</a></li>
+      <li><a href="#rollersize">ローラー径の補正</a></li>
+      <li><a href="#mount">マウント則</a></li>
+      <li><a href="#misc">摩擦力・発熱度・電池消費</a></li>
+      <li><a href="#crash">コースアウト判定</a></li>
+      <li><a href="#cap">レース中の速度上限</a></li>
+      <li><a href="#accel">加速度とスタートダッシュ</a></li>
+      <li><a href="#wear">パーツ摩耗</a></li>
+      <li><a href="#foe">相手マシンのモデル</a></li>
+      <li><a href="#accuracy">検証状況</a></li>
+    </ul>
+  </div>
+
+  <h2 class="blk" id="unit">■ 内部単位のしくみ</h2>
+  <p>まず最初に押さえておくと、以降の式がすべて理解しやすくなります。<b>ゲーム内部では、速度は表示値の約2倍の整数で管理されています。</b></p>
+  <pre class="fml">内部速度 = 表示値 × 2 + 1</pre>
+  <div class="ok">✅ これが分かると、これまで「謎の仕様」とされてきたものが一気に説明できます。<br>
+  ・タイヤ径の「2.5刻み」 → 内部では ±5 の整数<br>
+  ・ボディLv補正の「Lv%÷20」 → 内部では「Lv%÷10」<br>
+  ・ローラー径の「±5」 → 内部では ±10<br>
+  <b>小数や「切り上げ」に見えていたものは、すべて内部が2倍整数だったことの現れでした。</b></div>
+
+  <h2 class="blk" id="speed">■ 速度3種の計算式</h2>
+  <p>直線・コーナー・坂のMAXスピードは、次の式で計算できます。まず共通の変数を用意します。</p>
+  <pre class="fml">lv   = floor(ボディLv% ÷ 20)          ← Lv0%なら0、Lv100%なら5
+w    = ボディの重さ + 全パーツの重さ − アンチウェイト等の減量
+grip = (前タイヤの実効グリップ + 後タイヤの実効グリップ) ÷ 2
+pw   = でんちの実効パワー   + オプションパーツのパワー上昇
+rot  = モーターの実効回転数 + オプションパーツの回転上昇
+trq  = モーターの実効トルク + オプションパーツのトルク上昇
+aero = バンパー/サイド/ウイング/リヤーの空力性能の合計(＝総空力)</pre>
+  <p>この変数を使って、3つの速度が決まります。<code>b3</code> <code>b5</code> <code>b7</code> はボディごとの固有補正値です。</p>
+  <pre class="fml">直線MAX     = floor(277 + grip + pw + rot + aero÷2 − w÷2 + b7÷2 + lv)
+コーナーMAX = floor(277 + grip + pw + trq          − w÷2 + b3÷2 + lv + ローラー補正)
+坂MAX       = floor(341 + grip + pw + trq          − w÷2 + b5÷2 + lv)</pre>
+  <p>ここから、セッティングで押さえておきたい性質が読み取れます。</p>
+  <table class="dat">
+    <tr><th>要素</th><th>効く先</th></tr>
+    <tr><td>グリップ力(タイヤ)</td><td>直線・コーナー・坂の<b>すべて</b>にそのまま加算</td></tr>
+    <tr><td>パワー(でんち)</td><td>直線・コーナー・坂の<b>すべて</b>にそのまま加算</td></tr>
+    <tr><td>回転数(モーター)</td><td><b>直線のみ</b></td></tr>
+    <tr><td>トルク(モーター)</td><td><b>コーナーと坂</b>(直線には効かない)</td></tr>
+    <tr><td>空力性能</td><td><b>直線のみ</b>。しかも合計値の<b>半分</b>だけ加算</td></tr>
+    <tr><td>重さ</td><td>すべてから <b>重さ÷2</b> を減算(＝1wtごとに-5相当)</td></tr>
+  </table>
+  <div class="note">オプションパーツの3種類は、この表のどこに乗るかで使い分けます。<br>
+  <b>ブースタ系</b>(回転上昇)＝直線のみ／<b>ターボ系</b>(トルク上昇)＝コーナーと坂／<b>チャージャー系</b>(パワー上昇)＝全部。<br>
+  全部に効くチャージャー系が基本的に一番強い、ということが式から分かります。</div>
+
+  <h2 class="blk" id="stability">■ 安定度・総ダウンフォース</h2>
+  <p>コースアウトを防ぐ2つの数値も、同じように計算できます。</p>
+  <pre class="fml">総ダウンフォース = 196 + b2 + lv + 外装4枠のDFの合計
+総空力           = aero
+
+フロント安定度 = 167 + b1 + lv
+               + バンパー本体の安定度 + ウイング本体の安定度
+               + 前ローラーの安定度(左右あっても1本ぶん)
+               + 20 ← リヤーを装備している場合
+
+リヤー安定度   = 167 + b1 + lv
+               + サイド本体 + ウイング本体 + リヤー本体の安定度
+               + 後ローラーの安定度(左右あっても1本ぶん)</pre>
+  <div class="ok">✅ <b>リヤーを1つ載せるだけで、フロント安定度が無条件で+20されます。</b>フロントが足りないときの最も安い解決策です。</div>
+  <div class="note">⚠️ <b>ローラーの安定度は、左右2本つけても1本ぶんしか加算されません。</b>ここを2倍で見積もると安定度を16〜71も過大評価してしまい、コースアウト判定を読み違えます。左右に付ける意味は摩擦力側にあります。</div>
+
+  <h2 class="blk" id="effective">■ パーツの実効値と経年</h2>
+  <p>パーツ表に載っている数値(定格)は、そのまま使われるわけではありません。パーツ年齢に応じた「経年係数」を掛けた<b>実効値</b>が計算に入ります。</p>
+  <pre class="fml">実効値 = 定格 × 経年係数 ÷ 256 + 1
+
+※ 発熱度だけは経年しない。定格をそのまま使う</pre>
+  <p>経年係数の変化パターンは7種類あり、パーツごとにどの表を使うかが決まっています。代表的な性質は次のとおりです。</p>
+  <table class="dat">
+    <tr><th>表</th><th>性質</th><th>主なパーツ</th></tr>
+    <tr><td>表1</td><td><b>係数255で固定＝劣化しない</b></td><td>ミニモーター、アルカリでんち、外装・ローラー(年齢0〜60)</td></tr>
+    <tr><td>表3</td><td><b>新品が177(定格の69%)から始まる</b>。年齢10で100%に達する</td><td>ダッシュ系モーター全般</td></tr>
+  </table>
+  <div class="ok">✅ <b>「新品のダッシュ系モーターは、実は本来の69%の性能しか出ていない」</b>ということです。買ったばかりのモーターより、慣らし済みの下位モーターのほうが速いことがあります。大会の予選レースは、この慣らし1本ぶんとしてちょうど機能します。</div>
+  <div class="note">レース中にもパーツ年齢は進みます。長いレースでは、2周目の後半で速度上限がわずかに下がることが実測で確認されています。タイム計測をするときは、経年しない表1のパーツで固めるか、年齢を進めた状態で測ってください。</div>
+
+  <h2 class="blk" id="bodylv">■ ボディレベル補正</h2>
+  <p>ボディレベルは<b>そのボディで5勝するごとに10%上昇</b>します。補正値は次の式で、<b>整数に切り捨て</b>られます。</p>
+  <pre class="fml">補正値 = floor(ボディLv% ÷ 20)</pre>
+  <table class="dat">
+    <tr><th>ボディLv</th><th>0%</th><th>20%</th><th>40%</th><th>60%</th><th>80%</th><th>100%</th></tr>
+    <tr><td>補正値</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+  </table>
+  <p>この値が<b>直線・コーナー・坂・総DF・前後の安定度すべてに、そのまま加算</b>されます。</p>
+  <div class="note">⚠️ ボディレベルは<b>そのボディ個体に紐づいています。</b>同じ機体を買い直すと0%に戻ってしまいます。最大で各項目5の差になるため、僅差の相手では勝敗が変わります。<b>マシンの買い直しは避けてください。</b></div>
+
+  <h2 class="blk" id="tiresize">■ タイヤ径の補正</h2>
+  <p>前後のタイヤ径を S=0 / L=1 として合計した値(0〜2)で補正が決まります。</p>
+  <table class="dat">
+    <tr><th>前 / 後</th><th>直線</th><th>コーナー</th><th>坂</th><th>安定度</th></tr>
+    <tr><td>S / S</td><td>−2</td><td>+3</td><td>+3</td><td>0</td></tr>
+    <tr><td><b>S / L</b>(基準)</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+    <tr><td>L / S</td><td>0</td><td>0</td><td>0</td><td><b>−5</b></td></tr>
+    <tr><td>L / L</td><td>+3</td><td>−2</td><td>−2</td><td><b>−5</b></td></tr>
+  </table>
+  <div class="ok">✅ <b>「前S・後L」が補正ゼロの基準です。</b>コーナー重視なら前後Sにすると+3(安定度は減りません)。<b>前タイヤをLにするのは避けてください</b>——安定度−5はコースアウト判定に直撃します。</div>
+  <div class="note">⚠️ ゴムタイヤはSもLも重さ50です。<b>重さの表示だけではS/Lを区別できません。</b>検証するときは必ず装備画面で確認してください(この取り違えが原因で、過去に「リヤーやウイングのローラーに速度補正がある」と誤結論したことがあります)。</div>
+
+  <h2 class="blk" id="rollersize">■ ローラー径の補正</h2>
+  <p>ローラーの「大きさ」を、無し=0 ＜ S=1 ＜ L=2 という判定値で比べます。</p>
+  <pre class="fml">前の判定値 = 左右のバンパーローラーのうち小さいほう
+後の判定値 = 左右のサイド／ウイング／リヤーローラーのうち小さいほう
+
+   前 ≠ 後  →  コーナーMAX +5
+   前 ＞ 後  →  直線MAX  −5</pre>
+  <div class="ok">✅ 式の形から、最適解が1つに決まります。<b>「後ローラーをL、前ローラーをS」にすると、前≠後で+5を得つつ、前＞後にはならないので−5を回避できます。</b>重さも変わらず、デメリットがありません。</div>
+  <p>なお、サイド・ウイング・リヤーのローラーはすべて「後」として同列に扱われます。この補正は坂・安定度・DF・摩擦には影響せず、+5/−5で頭打ちになります(何本つけても加算されません)。</p>
+
+  <h2 class="blk" id="mount">■ マウント則</h2>
+  <p>バンパー・サイド・リヤー・マウント系ウイングには、共通の条件があります。</p>
+  <pre class="fml">これらのパーツは、「同じ側にローラーが付いているときだけ」
+本体の安定度が加算される</pre>
+  <div class="note">⚠️ <b>マウント系ウイング(ハイマウント／かへんマウント／Vマウント／ワンダーマウント等)は、ローラーを付けないと本体の安定度が丸ごと死にます。</b>装備していないのと同じ扱いです。<br>
+  一方、通常のウイング(ローラーが装着できないタイプ)は無条件で加算されます。</div>
+  <p>関連する仕様として、<b>ローラーが無い側の摩擦力は250固定</b>になります(摩擦力は低いほど良いので、これはかなり不利な値です)。</p>
+
+  <h2 class="blk" id="misc">■ 摩擦力・発熱度・電池消費</h2>
+  <pre class="fml">摩擦力   = ローラーの実効摩擦(前後のうち小さいほうが適用される)
+発熱度   = max(8, モーターの定格発熱 − ボディの軽減 − 冷却パーツの軽減)
+電池消費 = max(8, モーターの消費電気 − でんちの容量 + OPの消費増 − OPの消費減)</pre>
+  <div class="ok">✅ <b>発熱度・電池消費とも、下限は8です。</b>冷却パーツを盛っても8より下がりません。逆に言えば、発熱を8まで落とせればそれ以上の冷却は無駄になります。</div>
+  <table class="dat">
+    <tr><th>冷却パーツ</th><th>軽減量</th></tr>
+    <tr><td>ほうねつフィン</td><td>15</td></tr>
+    <tr><td>れいきゃくファン</td><td>25</td></tr>
+    <tr><td>ペルチェクーラー</td><td>35</td></tr>
+    <tr><td>すいれいクーラー</td><td>51</td></tr>
+  </table>
+
+  <h2 class="blk" id="crash">■ コースアウト判定</h2>
+  <p>このゲームで最も誤解されやすい部分です。攻略本などに書かれている条件は、<b>「コースアウトする条件」ではなく「抽選が発生する条件」</b>でした。</p>
+  <pre class="fml">コーナーに入るたびに：
+  安定度 ＜ コーナーMAX  → 乱数を2個引き、小さいほうが10以下ならコースアウト
+  安定度 ≧ コーナーMAX  → 乱数を引かない。絶対に落ちない
+
+坂も同じ形：
+  総ダウンフォース ＜ 坂MAX  → 抽選が発生
+  総ダウンフォース ≧ 坂MAX  → 絶対に落ちない</pre>
+  <div class="ok">✅ <b>安定度をコーナーMAX以上、総DFを坂MAX以上にしておけば、コースアウトは絶対に起こりません。</b>これは確率ではなく確定です。セッティングの目標が明快になります。</div>
+  <div class="note">⚠️ 逆に、<b>基準を下回ったからといって必ず落ちるわけでもありません。</b>1回あたりの確率はおよそ8.4%です(極端に小さい乱数は棄却して引き直すため、実際は2〜3個引かれます)。<br>
+  たとえばオーバル2周(8コーナー)を無事故で完走できる確率は約50%、という計算になります。「たまに落ちる」のはこの仕組みによるものです。<br>
+  なお、判定にフロント・リヤーどちらの安定度が使われているかは<b>まだ特定できていません</b>(左右のうち低いほう、という説が有力です)。</div>
+  <div class="ok">✅ 副次的な効果として、<b>安全な機体は乱数を一切消費しません。</b>これが、大会のコース抽選を22戦連続で予測できた理由でもあります。</div>
+
+  <h2 class="blk" id="cap">■ レース中の速度上限</h2>
+  <p>走行中は、区間の種類ごとに速度の上限が切り替わります(以下はすべて内部値です)。</p>
+  <table class="dat">
+    <tr><th>区間</th><th>上限</th></tr>
+    <tr><td>直線</td><td>直線MAX</td></tr>
+    <tr><td>コーナー</td><td>コーナーMAX</td></tr>
+    <tr><td><b>コーナー進入の1フレーム</b></td><td>コーナーMAX <b>− 摩擦力</b></td></tr>
+    <tr><td>坂(上り・下りとも)</td><td>坂MAX</td></tr>
+    <tr><td>バンク</td><td>坂MAX <b>+ 12</b></td></tr>
+    <tr><td>上り区間のフラグが立つ区間</td><td>上限から一律 <b>−256</b></td></tr>
+    <tr><td>スタート直後(約30フレーム)</td><td>直線MAX <b>+ 128</b></td></tr>
+  </table>
+  <div class="note">摩擦力が効くのは<b>コーナーに進入した1フレームだけ</b>です。区間全体で減速し続けるわけではありません。それでもコーナーの多いコースでは積み重なるため、摩擦力の低いローラーは価値があります。</div>
+
+  <h2 class="blk" id="accel">■ 加速度とスタートダッシュ</h2>
+  <pre class="fml">加速度 = floor((実効トルク − 1) ÷ 2)   ← 1フレームあたりの内部速度の上昇</pre>
+  <div class="note">⚠️ <b>オプションパーツのトルク上昇(ターボ系)は、加速度には影響しません。</b>最高速だけが上がります。加速度に効くのはモーター本体の実効トルクのみです。</div>
+  <p>スタートダッシュは実在し、開始直後に上限が+128されます。ただし<b>走行距離には寄与していない</b>ことが分かっており、これを加算してタイムを計算すると全コースで速すぎる結果になります。演出上の値とみられます。</p>
+
+  <h2 class="blk" id="wear">■ パーツ摩耗</h2>
+  <pre class="fml">モーター  Δ = max(8, 発熱度 − ボディの冷却)   × コース係数
+でんち    Δ = max(8, 電池消費 − ボディの補正) × コース係数
+外装・ローラー・タイヤ  Δ = Σ max(0, 接触の強さ − 耐久度)
+
+パーツ年齢は16bitで管理され、1年齢 = 256カウント</pre>
+  <h3 class="blk2">コース係数</h3>
+  <table class="dat">
+    <tr><th>コース</th><th>係数</th></tr>
+    <tr><td>ストレート</td><td><b>10</b></td></tr>
+    <tr><td>オーバル</td><td>28</td></tr>
+    <tr><td>コーナリング1</td><td>34〜35</td></tr>
+    <tr><td>コーナリング2</td><td>40</td></tr>
+    <tr><td>こうそく</td><td>41</td></tr>
+    <tr><td>オフロード2</td><td>41</td></tr>
+    <tr><td>オフロード1</td><td><b>42</b></td></tr>
+  </table>
+  <div class="ok">✅ <b>コース係数は機体の速度に依存しない、コースごとの定数です。</b>タイヤが摩耗して遅くなっても係数は変わりません。</div>
+  <h3 class="blk2">摩耗について分かっている性質</h3>
+  <table class="dat">
+    <tr><th>性質</th><th>内容</th></tr>
+    <tr><td>ストレートは壁を削らない</td><td>摩耗するのはタイヤとモーター・でんちだけ。外装・ローラーの摩耗はゼロ</td></tr>
+    <tr><td>耐久230以上で外装はほぼ無傷</td><td>ゴールド外装は220でこの境界の直前</td></tr>
+    <tr><td>ローラーが先に寿命を迎える</td><td>ローラーの耐久は最高180で、外装の安全圏(230)に届かない。装備では解決できない</td></tr>
+    <tr><td><b>左右のローラーは寿命が別</b></td><td>左は右の0.00〜0.64倍。オーバルでは左が一切削れない。<b>予備は右に厚く配分する</b></td></tr>
+    <tr><td>冷却パーツはモーターの寿命装備</td><td>すいれいクーラーで発熱40→8なら、劣化は約4.4分の1になる</td></tr>
+  </table>
+
+  <h2 class="blk" id="foe">■ 相手マシンのモデル</h2>
+  <p>対戦相手は、こちらとは全く違う簡略化されたモデルで動いています。</p>
+  <div class="ok">✅ <b>相手は上限速度に常時張り付いて走るだけです。</b>加速も摩擦も、実測では0.2フレーム未満の影響しかありませんでした。</div>
+  <pre class="fml">直線MAX     = 世代ごとの基礎値 + キャラごとの補正
+コーナーMAX = 世代ごとの基礎値 + キャラごとの補正
+坂MAX       = 世代ごとの基礎値 + キャラごとの補正
+バンク      = コーナーMAX + 128     ← 自機は坂MAX+12。別系統
+
+タイム = Σ(区間長 × 256 ÷ 上限) ÷ 60.4</pre>
+  <p>相手キャラは3つの層でできています。</p>
+  <table class="dat">
+    <tr><th>層</th><th>内容</th></tr>
+    <tr><td>装備</td><td><b>全キャラ共通。</b>大会の節目ごとに一斉更新される</td></tr>
+    <tr><td>補正3バイト</td><td>直線・コーナー・坂に個別加算。<b>キャラの個性はここだけ</b></td></tr>
+    <tr><td>安定度・DF</td><td>通常は「絶対に落ちない値」。落ちるキャラだけ低い値が設定されている</td></tr>
+  </table>
+  <div class="note">画面に表示される相手のマシン(JETカップのブラックセイバーなど)は<b>完全に見た目だけ</b>で、性能計算には反映されていません。内部では全キャラ・全レースでセイバー600固定です。</div>
+  <div class="ok">✅ <b>二郎丸が坂でよく落ちるのは、彼の総ダウンフォースが0に設定されているからです。</b>気のせいではなく仕様です。終盤では大神研究所のJ(坂だけ落ちる)、スプリングカップのカイ(コーナーでも坂でも落ちる)など、落ちる相手が増えていきます。</div>
+
+  <h3 class="blk2">草レースの相手は進行度で強化される</h3>
+  <p>草レースの相手は、名前が変わらないまま<b>中身が最新の大会のレコードに差し替わります。</b></p>
+  <table class="dat">
+    <tr><th>時点</th><th>補正</th><th>中身の正体</th></tr>
+    <tr><td>第1章</td><td>0 / 0 / 0</td><td>本来のしょうた</td></tr>
+    <tr><td>佐上模型店の前</td><td>85 / 5 / 5</td><td>ウインターカップの豪</td></tr>
+    <tr><td>スプリングカップ後</td><td>84 / 24 / 14</td><td>スプリングカップのリョウ</td></tr>
+  </table>
+  <div class="note">装備世代もモーターも更新されるため、<b>進行が進むほど草レースは割に合わなくなります。</b>ボディレベル稼ぎに使うなら早い段階がおすすめです。</div>
+
+  <h2 class="blk" id="accuracy">■ 検証状況</h2>
+  <p>実走11章ぶんのスペック表と突き合わせた結果です。</p>
+  <table class="dat">
+    <tr><th>項目</th><th>精度</th></tr>
+    <tr><td>重さ</td><td><b>誤差ゼロ</b>(全機体)</td></tr>
+    <tr><td>フロント／リヤー安定度</td><td><b>誤差ゼロ</b>(全機体)</td></tr>
+    <tr><td>総ダウンフォース</td><td><b>誤差ゼロ</b>(全機体)</td></tr>
+    <tr><td>総空力</td><td><b>誤差ゼロ</b>(全機体)</td></tr>
+    <tr><td>モーター発熱度</td><td><b>誤差ゼロ</b>(全機体)</td></tr>
+    <tr><td>直線／コーナー／坂MAX</td><td>±1(丸めの位置が未特定)</td></tr>
+    <tr><td>相手のタイム</td><td>誤差0.2フレーム</td></tr>
+    <tr><td>自機のタイム(シミュレータ)</td><td>誤差0.03秒未満(RMS 0.019秒)</td></tr>
+  </table>
+  <div class="ok">✅ <b>コースアウト判定(安定度・DF)とモーター寿命(発熱)は、誤差ゼロで計算できます。</b>セッティングの安全確認には十分な精度です。速度3種には±1の誤差が残っているため、僅差の勝敗判定だけは実走で確認する必要があります。</div>
+
+  <h3 class="blk2">まだ分かっていないこと</h3>
+  <ul>
+    <li>速度3種の±1(丸めの位置が特定できていない)</li>
+    <li>コーナー・坂の区間長を、コースデータから直接計算する式(現在は実測値のテーブルで代用)</li>
+    <li>コースアウト判定で参照される安定度が、4つのうちどれなのか</li>
+    <li>レッツ・ゴーボタン使用中に速度上限が増える、その増分の値</li>
+    <li>レッツ・ゴーボタン使用中にタイヤ摩耗が半減する理由</li>
+  </ul>
+
+</div>
+
+<div id="ftr">
+  © 2026 ミニ四駆GB Let's&amp;Go!! 爆走攻略(非公式) ／ 「ミニ四駆」はタミヤ株式会社の登録商標です。
+</div>
+
+</body>
+</html>

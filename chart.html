@@ -1,0 +1,1445 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>攻略チャート - ミニ四駆GB Let's&amp;Go!! 爆走攻略</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ミニ四駆GB Let's&Go!!のRTA(最速クリア)チャート。サイクロンマグナム編・ハリケーンソニック編・スピンコブラ編の3ルートを、買い物とセッティング付きで掲載。">
+<style>
+  *{box-sizing:border-box;}
+  body{margin:0;background:#EDEDED;color:#111;font-family:"MS PGothic","Hiragino Kaku Gothic ProN",sans-serif;font-size:13px;}
+  a{color:#0000EE;}
+  a:visited{color:#551A8B;}
+  a:hover{color:#CC0000;}
+  #siteband{background:#1B3358;color:#fff;padding:6px 14px;font-size:11px;display:flex;justify-content:space-between;}
+  #siteband a{color:#cfe0f5;margin-left:10px;}
+  #navstrip{background:#fff;border-bottom:2px solid #1B3358;padding:8px 14px;font-size:12px;font-weight:bold;}
+  #navstrip a{margin-right:10px;white-space:nowrap;}
+  #navstrip .sep{color:#999;margin-right:10px;}
+  #wrap{max-width:900px;margin:12px auto;background:#fff;border:1px solid #999;padding:14px 18px 26px;}
+  .breadcrumb{font-size:11px;color:#555;margin-bottom:10px;}
+  h1.page-title{font-size:19px;border-bottom:3px solid #1B3358;padding-bottom:6px;margin:0 0 4px;}
+  p.page-desc{font-size:12.5px;color:#444;margin:0 0 10px;}
+  .note{background:#FFF9DB;border:1px dashed #C9AF52;padding:6px 9px;font-size:11.5px;color:#665500;margin:8px 0;}
+  .toc-box{background:#F4F6F8;border:1px solid #ccc;padding:8px 12px;font-size:11.5px;margin-bottom:16px;}
+  .toc-box .hd{font-weight:bold;margin-bottom:4px;}
+  .toc-box ol{margin:0;padding-left:18px;columns:2;}
+  h2.chap{background:#1B3358;color:#fff;font-size:13px;padding:6px 9px;margin:26px 0 8px;}
+  h2.chap .tgt{float:right;background:#E8482F;padding:1px 8px;border-radius:3px;font-size:11px;}
+  h3.spot{border-left:5px solid #1B3358;padding-left:7px;font-size:12.5px;margin:14px 0 5px;background:#F4F6F8;padding-top:2px;padding-bottom:2px;}
+  ul.acts{margin:2px 0 8px;padding-left:20px;font-size:12.5px;}
+  ul.acts li{margin-bottom:2px;}
+  ul.buy{margin:2px 0 8px;padding-left:20px;font-size:12px;columns:2;}
+  ul.buy li{margin-bottom:1px;}
+  .sell{font-size:12px;color:#8a5a00;margin:2px 0 6px;}
+  table.race{border-collapse:collapse;width:100%;font-size:12px;margin:6px 0 10px;}
+  table.race th,table.race td{border:1px solid #999;padding:4px 6px;text-align:left;vertical-align:top;}
+  table.race th{background:#DCE4EC;}
+  table.race tr:nth-child(even) td{background:#F7F9FB;}
+  .boss{background:#FFF0E8 !important;font-weight:bold;}
+  #ftr{max-width:900px;margin:0 auto 30px;text-align:center;font-size:10.5px;color:#666;}
+  #route-nav{display:flex;gap:10px;margin-bottom:18px;}
+  #route-nav a{flex:1;text-align:center;background:#F4F6F8;border:1px solid #999;padding:8px;font-weight:bold;text-decoration:none;}
+  #route-nav a:hover{background:#DCE4EC;}
+  h2.route-hd{background:#3B6FB0;color:#fff;font-size:16px;padding:9px 12px;margin:30px 0 10px;border-left:8px solid #1B3358;}
+
+  /* ===== スマートフォン対応 ===== */
+  img{max-width:100%;}
+  @media (max-width:640px){
+    #wrap{margin:0;border-left:none;border-right:none;padding:12px 10px 20px;}
+    #navstrip{overflow-x:auto;white-space:nowrap;}
+    #sidebar{float:none !important;width:auto !important;margin:0 0 12px !important;}
+    table.dat,table.race,table.mat,table.tsukumo,table.info,table.setting{display:block;overflow-x:auto;}
+    .part-card{flex-direction:column;}
+    .part-img{width:auto !important;border-right:none !important;border-bottom:1px solid #999;min-height:90px;}
+    .map-img,.course-img{width:100% !important;}
+    #toc ul,.toc-box ol,ul.buy{columns:1 !important;}
+    #route-nav{flex-direction:column;}
+    h2.chap .tgt{float:none;display:inline-block;margin-left:6px;}
+  }
+</style>
+</head>
+<body>
+
+<div id="siteband">
+  <span>ミニ四駆GB Let's&amp;Go!! 爆走攻略(非公式)</span>
+  <span><a href="index.html">トップへ戻る</a></span>
+</div>
+
+<div id="navstrip">
+  <a href="index.html">TOP</a><span class="sep">|</span>
+  <a href="about.html">このゲームについて</a><span class="sep">|</span>
+  <a href="chart.html">攻略チャート(RTA)</a><span class="sep">|</span>
+  <a href="walkthrough.html">攻略チャート(通常)</a><span class="sep">|</span>
+  <a href="parts.html">パーツ図鑑</a><span class="sep">|</span>
+  <a href="upgrade.html">パーツ強化について</a><span class="sep">|</span>
+  <a href="shops.html">取扱店</a><span class="sep">|</span>
+  <a href="towns.html">街・マップ</a><span class="sep">|</span>
+  <a href="characters.html">キャラ図鑑</a><span class="sep">|</span>
+  <a href="courses.html">コース</a><span class="sep">|</span>
+  <a href="events.html">大会一覧</a><span class="sep">|</span>
+  <a href="comm.html">通信について</a><span class="sep">|</span>
+  <a href="system.html">システム解説</a><span class="sep">|</span>
+  <a href="formula.html">計算式</a><span class="sep">|</span>
+  <a href="tips.html">小技・裏技</a><span class="sep">|</span>
+  <a href="glossary.html">用語集</a><span class="sep">|</span>
+  <a href="cheats.html">改造コード</a>
+</div>
+
+<div id="wrap">
+  <div class="breadcrumb"><a href="index.html">TOP</a> &gt; 攻略チャート</div>
+
+  <h1 class="page-title">攻略チャート(RTAチャート Ver.5.00)</h1>
+  <p class="page-desc">オープニングからエンディング(サマーカップ優勝)までを最短ルートで進めるチャートです。初期マシンの選択によってサイクロンマグナム編・ハリケーンソニック編・スピンコブラ編の3ルートを掲載しています。サイクロンマグナム編・ハリケーンソニック編は管理人が過去に作成した個人チャートを元にしており、現在も見直し・修正中です。スピンコブラ編はROM解析で確定した計算式と実走記録をもとに構成しています。</p>
+  <div class="note">🚧 執筆中のチャートです。誤りが見つかり次第、随時修正していきます。目標タイムは無補正のプレイでの目安です(ハリケーンソニック編・スピンコブラ編は現時点で通しのRTAタイム未計測です)。</div>
+
+  <div id="route-nav">
+    <a href="#cyclone">🔵 サイクロンマグナム編</a>
+    <a href="#hurricane">🟠 ハリケーンソニック編</a>
+    <a href="#spincobra">🟢 スピンコブラ編</a>
+  </div>
+
+  <h2 class="route-hd" id="cyclone">🔵 サイクロンマグナム編</h2>
+
+  <div id="toc-cyclone" class="toc-box">
+    <div class="hd">章目次(サイクロンマグナム編)</div>
+    <ol>
+      <li><a href="#c1">オープニング〜まこと撃破</a></li>
+      <li><a href="#c2">JET模型店〜黒沢撃破</a></li>
+      <li><a href="#c3">東京へ〜藤吉撃破(タワー)</a></li>
+      <li><a href="#c4">土屋研究所〜鉄心撃破</a></li>
+      <li><a href="#c5">土屋模型店〜藤吉撃破(屋敷)</a></li>
+      <li><a href="#c6">ゴールド模型店〜リョウ撃破</a></li>
+      <li><a href="#c7">スピード模型店〜烈撃破(タワー)</a></li>
+      <li><a href="#c8">佐上模型店〜烈撃破(2戦目)</a></li>
+      <li><a href="#c9">大神研究所〜Ｊ撃破</a></li>
+      <li><a href="#c10">トイランド〜カイ撃破(タワー)</a></li>
+      <li><a href="#c11">大神学園〜学園滑走路(カイ)</a></li>
+      <li><a href="#c12">鍾乳洞〜レイ撃破</a></li>
+      <li><a href="#c13">最終決戦〜エンディング(豪)</a></li>
+    </ol>
+  </div>
+
+  <!-- 第1章 -->
+  <h2 class="chap" id="c1">第1章：オープニング〜まこと撃破<span class="tgt">目標 7:10</span></h2>
+  <h3 class="spot">学校</h3>
+  <ul class="acts">
+    <li>みんなの話をBボタンで飛ばす</li>
+    <li>家を経由しておもちゃのナガイへ(オート移動)</li>
+  </ul>
+  <h3 class="spot">おもちゃのナガイ</h3>
+  <ul class="acts">
+    <li>店員の話はBボタンでカット</li>
+    <li><b>サイクロンマグナム</b>を購入</li>
+    <li>学校へ移動</li>
+  </ul>
+  <h3 class="spot">学校</h3>
+  <ul class="acts">
+    <li>草レース前に左ローラーをフロント・サイドどちらも外す</li>
+    <li>まことに誘われるのでJET模型店を登録してレース場へ</li>
+  </ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>しょうた</td><td>変更なし</td></tr>
+    <tr><td>まもる</td><td>変更なし</td></tr>
+  </table>
+  <h3 class="spot">レース場</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>たくや</td><td>変更なし</td></tr>
+    <tr><td>ケンタ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>まこと(目標 7:10)</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>公園までダッシュして、公園からJET模型店へ移動</li></ul>
+
+  <!-- 第2章 -->
+  <h2 class="chap" id="c2">第2章：JET模型店〜黒沢撃破<span class="tgt">目標 19:00</span></h2>
+  <h3 class="spot">JET模型店(購入)</h3>
+  <ul class="buy">
+    <li>アルカリでんち</li><li>スポンジタイヤL×2</li><li>レブチューンモーター</li>
+    <li>スピードバンパー</li><li>エアロサイド</li><li>エアロウイングベータ</li>
+    <li>スムースローラーS×2</li><li>スタビライザーL×2</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts"><li>分解してセッティング。ローラーはフロントをLに</li><li>公園へ移動</li></ul>
+  <h3 class="spot">公園</h3>
+  <ul class="acts"><li>キャンセル技を使ってたくや→ケンタの順で草レース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>たくや</td><td>変更なし</td></tr>
+    <tr><td>ケンタ</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>黒沢に誘われるのでレース場へ移動</li></ul>
+  <h3 class="spot">レース場</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ロクカワ</td><td>変更なし</td></tr>
+    <tr><td>ティモタ</td><td>変更なし</td></tr>
+    <tr><td>マサ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>黒沢(目標 19:00)</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>バス停までダッシュ</li></ul>
+
+  <!-- 第3章 -->
+  <h2 class="chap" id="c3">第3章：東京へ〜藤吉撃破(ミニ四駆タワー)<span class="tgt">目標 33:00</span></h2>
+  <ul class="acts">
+    <li>バス停：バスに乗って東京へ</li>
+    <li>バス停(東京)：トイランド・スピード模型店・ミニ四駆タワーを登録してデパートへダッシュ</li>
+  </ul>
+  <h3 class="spot">デパート(購入)</h3>
+  <ul class="buy">
+    <li>マンガンでんちハイパー</li><li>ゴムタイヤS×2</li><li>スポンジタイヤS</li>
+    <li>Sダッシュモーター</li><li>かへんエアロバンパー</li><li>スピードサイド</li>
+    <li>スピードウイング</li><li>ハイスムースローラーS×2</li><li>ハイスムースローラーL×2</li>
+    <li>ほうねつフィン</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts"><li>分解してセッティング。ローラーはフロントL、ほうねつフィンはつけない</li><li>ミニ四駆タワーへ移動</li></ul>
+  <h3 class="spot">ミニ四駆タワー</h3>
+  <ul class="acts"><li>受付に話して予選突破</li><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ティモタ</td><td>変更なし</td></tr>
+    <tr><td>マサ</td><td>変更なし</td></tr>
+    <tr><td>まこと</td><td>変更なし</td></tr>
+    <tr><td>黒沢</td><td>変更なし</td></tr>
+    <tr class="boss"><td>藤吉(目標 33:00)</td><td>オフロードコースあり：変更なし／オフロードコースなし：フロントのゴムタイヤSをスポンジタイヤSに変更</td></tr>
+  </table>
+  <ul class="acts"><li>土屋博士に連れられて土屋研究所へ(オート移動)</li></ul>
+
+  <!-- 第4章 -->
+  <h2 class="chap" id="c4">第4章：土屋研究所〜鉄心撃破<span class="tgt">目標 35:30</span></h2>
+  <h3 class="spot">土屋研究所</h3>
+  <ul class="acts"><li>土屋博士の話をBボタンで飛ばす</li><li>鉄心のかまどへ(オート移動)</li></ul>
+  <h3 class="spot">鉄心のかまど</h3>
+  <ul class="acts"><li>鉄心の話をBボタンで飛ばす</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr class="boss"><td>鉄心(目標 35:30)</td><td>フロントのゴムタイヤSをスポンジタイヤSに変更(藤吉戦で既に変えていれば変更なし)</td></tr>
+  </table>
+  <ul class="acts"><li>土屋模型店へダッシュ</li></ul>
+
+  <!-- 第5章 -->
+  <h2 class="chap" id="c5">第5章：土屋模型店〜藤吉撃破(藤吉の屋敷)<span class="tgt">目標 49:00</span></h2>
+  <h3 class="spot">土屋模型店</h3>
+  <p class="sell">売却：ローラーS×2、シルバーパーツ、ゴムタイヤS</p>
+  <ul class="buy">
+    <li>ダッシュアルカリでんち</li><li>ネオゴムタイヤS×2</li><li>スペシャルモーター</li>
+    <li>ダウンフォースバンパー</li><li>エアロサイドマキシマム</li><li>ハイスピードウイング</li>
+    <li>セーフローラーS×2</li><li>セーフローラーL×2</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts">
+    <li>藤吉からの手紙が届いているので読む</li>
+    <li>分解してセッティング。ローラーはフロントL、オプションはつけない</li>
+    <li>バス停へ移動</li>
+  </ul>
+  <ul class="acts">
+    <li>バス停：バスに乗って風輪町へ</li>
+    <li>バス停(風輪町)：ゴールド模型店を登録して藤吉の屋敷へダッシュ</li>
+  </ul>
+  <h3 class="spot">藤吉の屋敷</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>しょうた</td><td>変更なし</td></tr>
+    <tr><td>まもる</td><td>変更なし</td></tr>
+    <tr><td>たくや</td><td>変更なし</td></tr>
+    <tr><td>ケンタ</td><td>コーナーリングコース1を選択</td></tr>
+    <tr class="boss"><td>藤吉(目標 49:00)</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>鷹羽レース場を経由登録してゴールド模型店へ移動</li></ul>
+
+  <!-- 第6章 -->
+  <h2 class="chap" id="c6">第6章：ゴールド模型店〜リョウ撃破<span class="tgt">目標 1:05:00</span></h2>
+  <h3 class="spot">ゴールド模型店(購入)</h3>
+  <ul class="buy">
+    <li>ロングパワー</li><li>ニッカドでんち</li><li>ネオゴムタイヤS×2</li><li>レストンタイヤL×2</li>
+    <li>マッハダッシュモーター</li><li>エアロバンパーセカンド</li><li>ツインアローサイド</li>
+    <li>アローウイング</li><li>EXスムースローラーS×2</li><li>ミドルスタビポールL×2</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts"><li>分解してセッティング。ローラーはフロントL、ネオゴムタイヤSをつける、オプションはつけない</li><li>鷹羽レース場へ移動</li></ul>
+  <h3 class="spot">鷹羽レース場</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>まもる</td><td>変更なし</td></tr>
+    <tr><td>たくや</td><td>ほうねつフィンをつける</td></tr>
+    <tr><td>ケンタ</td><td>コーナーリングコース1を選択</td></tr>
+    <tr><td>あや</td><td>変更なし</td></tr>
+    <tr><td>二郎丸</td><td>前後のネオゴムタイヤSをレストンタイヤLに変更</td></tr>
+    <tr class="boss"><td>リョウ(目標 1:05:00)</td><td>コーナーリングコース1を選択。<br>オフロードコースあり：ロングパワー→ニッカドでんちに変更、ほうねつフィンを外す、レストンタイヤL→ネオゴムタイヤSに変更<br>オフロードコースなし：ロングパワー→ニッカドでんちに変更、ほうねつフィンを外す</td></tr>
+  </table>
+  <ul class="acts"><li>東京のスピード模型店へ移動</li></ul>
+
+  <!-- 第7章 -->
+  <h2 class="chap" id="c7">第7章：スピード模型店〜烈撃破(ミニ四駆タワー)<span class="tgt">目標 1:21:30</span></h2>
+  <h3 class="spot">スピード模型店</h3>
+  <p class="sell">売却：ロングパワー、ネオゴムタイヤ×2(レストンタイヤ×2)</p>
+  <ul class="buy">
+    <li>リチウムでんち×4</li><li>ネオゴムタイヤS×2</li><li>Jダッシュモーター</li>
+    <li>スプラッシュバンパー</li><li>マッハスピードサイド</li><li>カナードウイング</li>
+    <li>GTローラーMk2 S×2</li><li>GTローラーMk2 L×2</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts">
+    <li>分解してセッティング。ローラーはフロントL、オプションはつけない</li>
+    <li>次の予選はスタートをミスするとクリアできないので注意して記録する</li>
+    <li>ミニ四駆タワーへ移動</li>
+  </ul>
+  <h3 class="spot">ミニ四駆タワー</h3>
+  <ul class="acts"><li>受付に話して予選突破(スタート注意！)</li><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>二郎丸</td><td>オフロードコース2を選択。変更なし。<br>(オフロードコース2が1コース目：ピットイン不要／2コース目：1コース後にほうねつフィンをつける／3コース目：2コース後にほうねつフィンをつける)</td></tr>
+    <tr><td>まこと</td><td>ほうねつフィンをつける(二郎丸戦でつけていれば変更なし)</td></tr>
+    <tr><td>豪</td><td>コーナーリングコース1を選択、電池交換</td></tr>
+    <tr><td>藤吉</td><td>変更なし</td></tr>
+    <tr><td>リョウ</td><td>コーナーリングコース1を選択、電池交換</td></tr>
+    <tr class="boss"><td>烈(目標 1:21:30)</td><td>電池交換</td></tr>
+  </table>
+  <ul class="acts"><li>風輪町のバス停へ移動</li></ul>
+
+  <!-- 第8章 -->
+  <h2 class="chap" id="c8">第8章：佐上模型店〜烈撃破(2戦目)<span class="tgt">目標 1:35:30</span></h2>
+  <ul class="acts">
+    <li>バス停(風輪町)：烈と豪の家へダッシュ</li>
+    <li>烈と豪の家：豪と話して佐上模型店へダッシュ</li>
+  </ul>
+  <h3 class="spot">佐上模型店</h3>
+  <p class="sell">売却：シルバーパーツ、リチウムでんち×3</p>
+  <ul class="buy">
+    <li>スパークアルカリでんち</li><li>SPゴムタイヤS×2</li><li>Uダッシュモーター</li>
+    <li>アローバンパー×2</li><li>ウイングサイド×2</li><li>ロングアローウイング</li>
+    <li>リニアローラーS×2</li><li>リニアローラーL×2</li><li>れいきゃくファン×2</li>
+    <li>スーパーチャージャー×3</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts">
+    <li>分解してセッティング。ローラーはフロントL、オプションの前にスーパーチャージャー</li>
+    <li>コーナーリングコース1でテスト走行を1回してモーターのパーツ年齢を上げる</li>
+    <li>佐上模型店へ移動</li>
+  </ul>
+  <h3 class="spot">佐上模型店(レース)</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>二郎丸</td><td>変更なし</td></tr>
+    <tr><td>ジュン</td><td>れいきゃくファンをつける</td></tr>
+    <tr><td>豪</td><td>コーナーリングコース1を選択</td></tr>
+    <tr><td>リョウ</td><td>コーナーリングコース1を選択</td></tr>
+    <tr class="boss"><td>烈(目標 1:35:30)</td><td>バンパー、サイドを交換</td></tr>
+  </table>
+  <ul class="acts"><li>自宅へ移動</li></ul>
+
+  <!-- 第9章 -->
+  <h2 class="chap" id="c9">第9章：大神研究所〜Ｊ撃破<span class="tgt">目標 1:51:00</span></h2>
+  <ul class="acts">
+    <li>自宅：大神博士からの手紙が届いているので読む。バス停へ</li>
+    <li>バス停：バスに乗って大神ラボラトリへ</li>
+    <li>バス停(大神ラボラトリ)：大神研究所までダッシュ</li>
+    <li>大神研究所：大神博士の話を聞いて大神模型店へダッシュ</li>
+  </ul>
+  <h3 class="spot">大神模型店(購入)</h3>
+  <ul class="buy">
+    <li>アルカリでんちMAX×2</li><li>SPゴムタイヤS×2</li><li>ちょうでんどうモーター</li>
+    <li>スプラッシュバンパー2×2</li><li>ツインアローサイド2×2</li><li>かへんウイング</li>
+    <li>ハイブリッドローラーS×2</li><li>ハイブリッドローラーL×2</li><li>メガリニヤブースター×2</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts"><li>分解してセッティング。ローラーはフロントL、スーパーチャージャーとメガリニヤブースターをつける</li><li>大神研究所へ移動</li></ul>
+  <h3 class="spot">大神研究所(レース)</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ピンク</td><td>変更なし</td></tr>
+    <tr><td>イエロー</td><td>メガリニヤブースターをれいきゃくファンに変更</td></tr>
+    <tr><td>レッド</td><td>変更なし</td></tr>
+    <tr><td>ホワイト</td><td>変更なし</td></tr>
+    <tr><td>グリーン</td><td>変更なし</td></tr>
+    <tr class="boss"><td>Ｊ(目標 1:51:00)</td><td>バンパー、サイド、電池交換。れいきゃくファンをメガリニヤブースターに変更</td></tr>
+  </table>
+  <ul class="acts"><li>トイランドへ移動</li></ul>
+
+  <!-- 第10章 -->
+  <h2 class="chap" id="c10">第10章：トイランド〜カイ撃破(ミニ四駆タワー)<span class="tgt">目標 2:11:00</span></h2>
+  <h3 class="spot">トイランド(東京)</h3>
+  <p class="sell">売却：アローバンパー、ウイングサイド、アルカリでんちMAX、スプラッシュバンパー2、ツインアローサイド2、れいきゃくファン</p>
+  <ul class="buy">
+    <li>ロングパワーボンバー×2</li><li>SPゴムタイヤS×6</li><li>メテオモーター</li>
+    <li>グレートアローバンパー×2</li><li>ウイングサイド2×2</li><li>フォーミュラウイング×2</li>
+    <li>ちょうでんじローラーS×3</li><li>ちょうでんじローラーL×3</li><li>ペルチェクーラー</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts"><li>分解してセッティング。ローラーはフロントL、オプションの前にスーパーチャージャー</li><li>ミニ四駆タワーへ移動</li></ul>
+  <h3 class="spot">ミニ四駆タワー</h3>
+  <ul class="acts"><li>受付に話して予選突破</li><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>二郎丸</td><td>ペルチェクーラーをつける</td></tr>
+    <tr><td>まこと</td><td>変更なし</td></tr>
+    <tr><td>藤吉</td><td>変更なし</td></tr>
+    <tr><td>リョウ</td><td>タイヤ交換、コーナーリングコース1を選択</td></tr>
+    <tr><td>Ｊ</td><td>変更なし</td></tr>
+    <tr><td>豪</td><td>コーナーリングコース1を選択。バンパー、サイド、ウイング、タイヤ、電池、右ローラーを交換</td></tr>
+    <tr><td>烈</td><td>変更なし</td></tr>
+    <tr class="boss"><td>カイ(目標 2:11:00)</td><td>ペルチェクーラーをメガリニヤブースターに変更</td></tr>
+  </table>
+  <ul class="acts"><li>バス停へ移動</li></ul>
+
+  <!-- 第11章 -->
+  <h2 class="chap" id="c11">第11章：大神学園〜学園滑走路(カイ)</h2>
+  <ul class="acts">
+    <li>バス停：バスに乗って大神学園へ</li>
+    <li>バス停(大神学園)：校舎までダッシュ</li>
+    <li>大神学園：カイと話して学園レース場へ(オート移動)</li>
+    <li>学園レース場：登録だけして学園購買部へ移動</li>
+  </ul>
+  <h3 class="spot">学園購買部</h3>
+  <p class="sell">売却：ペルチェクーラー以外すべて</p>
+  <ul class="buy">
+    <li>ダークパワー×5</li><li>QゴムタイヤS×6</li><li>ライトニングモーター</li>
+    <li>オイルスライドダンパー</li><li>ダークサイド×2</li><li>ダークウイング</li>
+    <li>セーフローラーガンマS×3</li><li>セーフローラーガンマL×3</li><li>メガチャージャー×2</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts">
+    <li>そうこからパーツを17個捨てる(ミドルスタビポールLの1個目まで捨てる)</li>
+    <li>分解してセッティング。ローラーはフロントL、オプションの前にメガチャージャー</li>
+    <li>学園レース場へ移動</li>
+  </ul>
+  <h3 class="spot">学園レース場</h3>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ピンク</td><td>変更なし</td></tr>
+    <tr><td>イエロー</td><td>オプション後ろをペルチェクーラーに変更</td></tr>
+    <tr><td>ホワイト</td><td>変更なし</td></tr>
+    <tr><td>レッド</td><td>電池交換</td></tr>
+  </table>
+  <ul class="acts"><li>学園滑走路へ移動</li></ul>
+  <h3 class="spot">学園滑走路</h3>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>カイ</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>大神研究所へ移動</li></ul>
+
+  <!-- 第12章 -->
+  <h2 class="chap" id="c12">第12章：鍾乳洞〜レイ撃破<span class="tgt">目標 2:36:30</span></h2>
+  <ul class="acts"><li>大神研究所：大神博士の話を聞いて鍾乳洞へダッシュ</li></ul>
+  <h3 class="spot">鍾乳洞</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ピンク</td><td>変更なし</td></tr>
+    <tr><td>イエロー</td><td>タイヤ、電池交換</td></tr>
+    <tr><td>レッド</td><td>変更なし</td></tr>
+    <tr><td>黒沢</td><td>サイド、タイヤ、電池、右ローラーを交換</td></tr>
+    <tr><td>ゲン</td><td>変更なし</td></tr>
+    <tr class="boss"><td>レイ(目標 2:36:30)</td><td>電池交換</td></tr>
+  </table>
+  <ul class="acts"><li>鍾乳洞に入りなおしてトイランドへ移動</li></ul>
+
+  <!-- 第13章 -->
+  <h2 class="chap" id="c13">第13章：最終決戦〜エンディング(豪)<span class="tgt">目標 3:06:00</span></h2>
+  <h3 class="spot">トイランド</h3>
+  <p class="sell">売却：メガチャージャー以外すべて</p>
+  <ul class="buy">
+    <li>ロングパワーギガント×3</li><li>QゴムタイヤS×10</li><li>サンダーモーター</li>
+    <li>フォーミュラーバンパー×2</li><li>Vサイド×2</li><li>Vウイング×2</li>
+    <li>セーフスタビローラーS×5</li><li>セーフスタビローラーL×5</li><li>すいれいクーラー</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts"><li>分解してセッティング。ローラーはフロントL、オプションの前にメガチャージャー</li><li>ミニ四駆タワーへ移動</li></ul>
+  <h3 class="spot">ミニ四駆タワー(最終決戦)</h3>
+  <ul class="acts"><li>受付に話して予選突破</li><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>二郎丸</td><td>オプション後ろをすいれいクーラーに変更</td></tr>
+    <tr><td>ピンク</td><td>変更なし</td></tr>
+    <tr><td>まこと</td><td>変更なし</td></tr>
+    <tr><td>イエロー</td><td>変更なし</td></tr>
+    <tr><td>レッド</td><td>タイヤ、電池交換</td></tr>
+    <tr><td>藤吉</td><td>右ローラーを交換</td></tr>
+    <tr><td>リョウ</td><td>バンパー、サイド、ウイング、タイヤを交換</td></tr>
+    <tr><td>カイ</td><td>変更なし</td></tr>
+    <tr><td>Ｊ</td><td>変更なし</td></tr>
+    <tr><td>ゲン</td><td>タイヤ、電池交換</td></tr>
+    <tr><td>烈</td><td>コーナーリングコース1を選択、全ローラーを交換</td></tr>
+    <tr><td>レイ</td><td>タイヤ交換</td></tr>
+    <tr class="boss"><td>豪(目標 3:06:00)</td><td>コーナーリングコース1を選択</td></tr>
+  </table>
+  <p style="text-align:center;font-weight:bold;margin-top:16px;">— エンディング —</p>
+
+  <h2 class="route-hd" id="hurricane">🟠 ハリケーンソニック編</h2>
+  <p class="page-desc">初期マシンに「ハリケーンソニック」を選んだ場合のルートです。対戦相手の並び・開催地はサイクロンマグナム編と共通ですが、マシン性能の違いによりセッティングの中身が異なります。</p>
+
+  <div id="toc-hurricane" class="toc-box">
+    <div class="hd">章目次(ハリケーンソニック編)</div>
+    <ol>
+      <li><a href="#hc1">オープニング〜まこと撃破</a></li>
+      <li><a href="#hc2">JET模型店〜黒沢撃破</a></li>
+      <li><a href="#hc3">東京へ〜藤吉撃破(タワー)</a></li>
+      <li><a href="#hc4">土屋研究所〜鉄心撃破</a></li>
+      <li><a href="#hc5">土屋模型店〜藤吉撃破(屋敷)</a></li>
+      <li><a href="#hc6">ゴールド模型店〜リョウ撃破</a></li>
+      <li><a href="#hc7">スピード模型店〜烈撃破(タワー)</a></li>
+      <li><a href="#hc8">佐上模型店〜烈撃破(2戦目)</a></li>
+      <li><a href="#hc9">大神研究所〜Ｊ撃破</a></li>
+      <li><a href="#hc10">トイランド〜カイ撃破(タワー)</a></li>
+      <li><a href="#hc11">大神学園〜学園滑走路(カイ)</a></li>
+      <li><a href="#hc12">鍾乳洞〜レイ撃破</a></li>
+      <li><a href="#hc13">最終決戦〜エンディング(豪)</a></li>
+    </ol>
+  </div>
+
+  <!-- ハリケーンソニック編 第1章 -->
+  <h2 class="chap" id="hc1">第1章：オープニング〜まこと撃破</h2>
+  <h3 class="spot">学校</h3>
+  <ul class="acts">
+    <li>みんなの話をBボタンで飛ばす</li>
+    <li>家を経由しておもちゃのナガイへ(オート移動)</li>
+  </ul>
+  <h3 class="spot">おもちゃのナガイ</h3>
+  <ul class="acts">
+    <li>店員の話はBボタンでカット</li>
+    <li><b>ハリケーンソニック</b>、スポンジタイヤS、スポンジタイヤLを購入</li>
+    <li>学校へ移動</li>
+  </ul>
+  <h3 class="spot">学校</h3>
+  <ul class="acts">
+    <li>スポンジタイヤSをフロント、Lをリヤーにセッティングして草レース</li>
+  </ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>まもる</td><td>変更なし</td></tr>
+    <tr><td>しょうた</td><td>変更なし</td></tr>
+  </table>
+  <div class="note">サイクロンマグナム編と違い、まもるからでも勝てるルートです。</div>
+  <ul class="acts"><li>まことに誘われるのでJET模型店を登録してレース場へ</li></ul>
+  <h3 class="spot">レース場</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>たくや</td><td>変更なし</td></tr>
+    <tr><td>ケンタ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>まこと</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>公園を経由登録してJET模型店へ移動</li></ul>
+
+  <!-- ハリケーンソニック編 第2章 -->
+  <h2 class="chap" id="hc2">第2章：JET模型店〜黒沢撃破</h2>
+  <h3 class="spot">JET模型店(購入)</h3>
+  <ul class="buy">
+    <li>アルカリでんち</li><li>レブチューンモーター</li><li>スピードバンパー</li>
+    <li>エアロサイド</li><li>エアロウイングベータ</li><li>スタビライザーS×2</li>
+    <li>スタビライザーL×2</li>
+  </ul>
+  <h3 class="spot">公園</h3>
+  <ul class="acts">
+    <li>分解してセッティング。購入したパーツに全部交換。ローラーはバンパー側にS、サイドにL(直線スピードが伸びるため)</li>
+    <li>キャンセル技を使ってたくや→ケンタの順で草レース(1番目にケンタと対戦になった場合は、キャンセルしてたくやを先に持ってくる)</li>
+  </ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>たくや</td><td>変更なし</td></tr>
+    <tr><td>ケンタ</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>黒沢に誘われるのでレース場へ移動(今後、基本的にはオーバルコースを選ぶ)</li></ul>
+  <h3 class="spot">レース場</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ロクカワ</td><td>変更なし</td></tr>
+    <tr><td>ティモタ</td><td>変更なし</td></tr>
+    <tr><td>マサ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>黒沢</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>バス停までダッシュ</li></ul>
+
+  <!-- ハリケーンソニック編 第3章 -->
+  <h2 class="chap" id="hc3">第3章：東京へ〜藤吉撃破(ミニ四駆タワー)</h2>
+  <ul class="acts">
+    <li>バス停：バスに乗って東京へ</li>
+    <li>バス停(東京)：トイランド・スピード模型店・ミニ四駆タワーを登録してデパートへダッシュ</li>
+  </ul>
+  <h3 class="spot">デパート(購入)</h3>
+  <p class="sell">売却：ツールボックス内のパーツを全て</p>
+  <ul class="buy">
+    <li>マンガンでんちハイパー</li><li>Sダッシュモーター</li><li>かへんエアロバンパー</li>
+    <li>スピードサイド</li><li>スピードウイング</li><li>ほうねつフィン</li>
+  </ul>
+  <ul class="acts"><li>ほうねつフィン以外のパーツを交換(ローラー・タイヤは変更なしでOK)</li><li>ミニ四駆タワーへ移動</li></ul>
+  <h3 class="spot">ミニ四駆タワー</h3>
+  <ul class="acts"><li>受付に話して予選突破(27秒を切る)</li><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ティモタ</td><td>変更なし</td></tr>
+    <tr><td>マサ</td><td>変更なし</td></tr>
+    <tr><td>まこと</td><td>変更なし</td></tr>
+    <tr><td>黒沢</td><td>変更なし</td></tr>
+    <tr class="boss"><td>藤吉</td><td>2コース目がコーナリングコースに固定</td></tr>
+  </table>
+  <ul class="acts"><li>土屋博士に連れられて土屋研究所へ(オート移動)</li></ul>
+
+  <!-- ハリケーンソニック編 第4章 -->
+  <h2 class="chap" id="hc4">第4章：土屋研究所〜鉄心撃破</h2>
+  <h3 class="spot">土屋研究所</h3>
+  <ul class="acts"><li>土屋博士の話をBボタンで飛ばす</li><li>鉄心のかまどへ(オート移動)</li></ul>
+  <h3 class="spot">鉄心のかまど</h3>
+  <ul class="acts"><li>鉄心の話をBボタンで飛ばす</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr class="boss"><td>鉄心</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>土屋模型店へダッシュ</li></ul>
+
+  <!-- ハリケーンソニック編 第5章 -->
+  <h2 class="chap" id="hc5">第5章：土屋模型店〜藤吉撃破(藤吉の屋敷)</h2>
+  <h3 class="spot">土屋模型店</h3>
+  <p class="sell">売却：ほうねつフィン以外すべて</p>
+  <ul class="buy">
+    <li>ダッシュアルカリでんち</li><li>ネオゴムタイヤS</li><li>ネオゴムタイヤL</li>
+    <li>スペシャルモーター</li><li>ダウンフォースバンパー</li><li>エアロサイドマキシマム</li>
+    <li>ハイスピードウイング</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts">
+    <li>自宅に帰り、藤吉からの手紙が届いているので読む</li>
+    <li>バス停へ移動</li>
+  </ul>
+  <ul class="acts">
+    <li>バス停：バスに乗って風輪町へ</li>
+    <li>バス停(風輪町)：藤吉の屋敷へダッシュ</li>
+  </ul>
+  <h3 class="spot">藤吉の屋敷</h3>
+  <ul class="acts"><li>全員と話してセッティング(ほうねつフィン以外を入れ替え)、レース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>しょうた</td><td>変更なし</td></tr>
+    <tr><td>まもる</td><td>変更なし</td></tr>
+    <tr><td>たくや</td><td>変更なし</td></tr>
+    <tr><td>ケンタ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>藤吉</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>ゴールド模型店へ移動</li></ul>
+
+  <!-- ハリケーンソニック編 第6章 -->
+  <h2 class="chap" id="hc6">第6章：ゴールド模型店〜リョウ撃破</h2>
+  <h3 class="spot">ゴールド模型店(購入)</h3>
+  <ul class="buy">
+    <li>ロングパワー</li><li>ニッカドでんち</li><li>レストンタイヤL×2</li>
+    <li>マッハダッシュモーター</li><li>エアロバンパーセカンド</li><li>ツインアローサイド</li>
+    <li>アローウイング</li><li>ミドルスタビポールS×2</li><li>ミドルスタビポールL×2</li>
+  </ul>
+  <h3 class="spot">鷹羽レース場</h3>
+  <ul class="acts"><li>全員と話してセッティング(ニッカドでんち・レストンタイヤ・ほうねつフィン以外を交換)、レース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>まもる</td><td>勝利後、ほうねつフィンをつける</td></tr>
+    <tr><td>たくや</td><td>変更なし</td></tr>
+    <tr><td>ケンタ</td><td>スタートに失敗したら、ピットインでレストンタイヤに付け替えれば勝てる</td></tr>
+    <tr><td>あや</td><td>勝利後、フロント・リヤーのレストンタイヤLとニッカドでんちに交換</td></tr>
+    <tr><td>二郎丸</td><td>変更なし</td></tr>
+    <tr class="boss"><td>リョウ</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>東京のスピード模型店へ移動</li></ul>
+
+  <!-- ハリケーンソニック編 第7章 -->
+  <h2 class="chap" id="hc7">第7章：スピード模型店〜烈撃破(ミニ四駆タワー)</h2>
+  <h3 class="spot">スピード模型店</h3>
+  <p class="sell">売却：全て</p>
+  <ul class="buy">
+    <li>リチウムでんち×3</li><li>ネオゴムタイヤS</li><li>ネオゴムタイヤL</li>
+    <li>Jダッシュモーター</li><li>スプラッシュバンパー</li><li>マッハスピードサイド</li>
+    <li>カナードウイング</li><li>エレクトリックターボ</li>
+  </ul>
+  <h3 class="spot">ミニ四駆タワー</h3>
+  <ul class="acts">
+    <li>セッティング変更。エレクトリックターボをオプション前に装着し、ほうねつフィンは外す</li>
+    <li>受付に話して予選突破</li>
+    <li>予選突破後にほうねつフィンを装着</li>
+    <li>全員と話してレース</li>
+  </ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>二郎丸</td><td>コース6を選択。変更なし</td></tr>
+    <tr><td>まこと</td><td>勝利後、リチウムでんちを交換</td></tr>
+    <tr><td>豪</td><td>変更なし</td></tr>
+    <tr><td>藤吉</td><td>勝利後、リチウムでんちを交換</td></tr>
+    <tr><td>リョウ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>烈</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>風輪町のバス停へ移動</li></ul>
+
+  <!-- ハリケーンソニック編 第8章 -->
+  <h2 class="chap" id="hc8">第8章：佐上模型店〜烈撃破(2戦目)</h2>
+  <ul class="acts">
+    <li>バス停(風輪町)：烈と豪の家へダッシュ</li>
+    <li>烈と豪の家：話を聞いて佐上模型店へダッシュ</li>
+  </ul>
+  <h3 class="spot">佐上模型店</h3>
+  <ul class="acts"><li>全員と話すとレッツ・ゴーボタンが使えるようになる</li></ul>
+  <p class="sell">売却：全て</p>
+  <ul class="buy">
+    <li>スパークアルカリでんち</li><li>SPゴムタイヤS</li><li>SPゴムタイヤL</li>
+    <li>Uダッシュモーター</li><li>アローバンパー</li><li>ウイングサイド</li>
+    <li>ロングアローウイング</li><li>MAXスタビポールS×3</li><li>MAXスタビポールL×3</li>
+    <li>れいきゃくファン</li><li>スーパーチャージャー</li>
+  </ul>
+  <h3 class="spot">佐上模型店(レース)</h3>
+  <ul class="acts"><li>セッティング。スーパーチャージャーをオプション後ろにつける、オプション前はそのまま</li><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>二郎丸</td><td>コース5を選択。勝利後、オプション後ろをれいきゃくファンに変更(二郎丸戦はレッツ・ゴーボタンを使わないと勝てないことがある)</td></tr>
+    <tr><td>ジュン</td><td>変更なし</td></tr>
+    <tr><td>豪</td><td>変更なし</td></tr>
+    <tr><td>リョウ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>烈</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>自宅へ移動</li></ul>
+
+  <!-- ハリケーンソニック編 第9章 -->
+  <h2 class="chap" id="hc9">第9章：大神研究所〜Ｊ撃破</h2>
+  <ul class="acts">
+    <li>バス停：バスに乗って大神ラボラトリへ</li>
+    <li>大神研究所：大神博士の話を聞いて大神模型店へダッシュ</li>
+  </ul>
+  <h3 class="spot">大神模型店(購入)</h3>
+  <p class="sell">売却：未使用のローラー以外</p>
+  <ul class="buy">
+    <li>アルカリでんちMAX</li><li>オメガパワー</li><li>SPゴムタイヤS</li>
+    <li>SPゴムタイヤL</li><li>ちょうでんどうモーター</li><li>スポイラー</li>
+    <li>トライアングルサイド</li><li>かへんウイング</li><li>アンチウェイト</li>
+  </ul>
+  <h3 class="spot">大神研究所(レース)</h3>
+  <ul class="acts">
+    <li>セッティング。基本的に購入したものに交換。右側のローラーのみ未使用のものに変更、オプション後ろにアンチウェイト</li>
+    <li>全員と話してレース</li>
+  </ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ピンク</td><td>スピードコース1を選択。勝利後、アンチウェイトをれいきゃくファンに変更</td></tr>
+    <tr><td>イエロー</td><td>変更なし</td></tr>
+    <tr><td>レッド</td><td>変更なし</td></tr>
+    <tr><td>ホワイト</td><td>変更なし</td></tr>
+    <tr><td>グリーン</td><td>坂系・コーナー系のコースが多ければ、2コース目終了時点でオメガパワー・アンチウェイトに変更。勝利後、まだピットインしていなければ同様に変更</td></tr>
+    <tr class="boss"><td>Ｊ</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>トイランドへ移動</li></ul>
+
+  <!-- ハリケーンソニック編 第10章 -->
+  <h2 class="chap" id="hc10">第10章：トイランド〜カイ撃破(ミニ四駆タワー)</h2>
+  <h3 class="spot">トイランド(東京)</h3>
+  <p class="sell">売却：全て</p>
+  <ul class="buy">
+    <li>ロングパワーボンバー</li><li>SPゴムタイヤS×2</li><li>SPゴムタイヤL×2</li>
+    <li>メテオモーター</li><li>グレートアローバンパー×2</li><li>ウイングサイド2×2</li>
+    <li>フォーミュラーウイング×2</li><li>セーフローラーベータS×3</li><li>セーフローラーベータL×3</li>
+    <li>ペルチェクーラー</li>
+  </ul>
+  <h3 class="spot">ミニ四駆タワー</h3>
+  <ul class="acts">
+    <li>セッティング。オプションパーツはいじらずに、それ以外を交換</li>
+    <li>受付に話して予選突破</li>
+    <li>全員と話してレース。オプション後ろをペルチェクーラーに変更</li>
+  </ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>二郎丸</td><td>変更なし</td></tr>
+    <tr><td>まこと</td><td>変更なし</td></tr>
+    <tr><td>藤吉</td><td>変更なし</td></tr>
+    <tr><td>リョウ</td><td>レッツ・ゴーボタン使用。負けそうなら2コース終了後にペルチェクーラーをアンチウェイトに変更。勝利後、前後タイヤ・バンパー・サイド・ウイング・前後右ローラーを交換し、ペルチェクーラーに戻す</td></tr>
+    <tr><td>Ｊ</td><td>変更なし</td></tr>
+    <tr><td>豪</td><td>変更なし</td></tr>
+    <tr><td>烈</td><td>変更なし。勝利後、ペルチェクーラーをアンチウェイトに変更</td></tr>
+    <tr class="boss"><td>カイ</td><td>レッツ・ゴーボタン使用</td></tr>
+  </table>
+  <ul class="acts"><li>バス停へ移動</li></ul>
+
+  <!-- ハリケーンソニック編 第11章 -->
+  <h2 class="chap" id="hc11">第11章：大神学園〜学園滑走路(カイ)</h2>
+  <ul class="acts">
+    <li>バス停：バスに乗って大神学園へ</li>
+    <li>校舎・学園レース場を経由して学園購買部へ移動</li>
+  </ul>
+  <h3 class="spot">学園購買部</h3>
+  <p class="sell">売却：ペルチェクーラー以外すべて</p>
+  <ul class="buy">
+    <li>ダークパワー×6</li><li>QゴムタイヤS×2</li><li>QゴムタイヤL×2</li>
+    <li>ライトニングモーター</li><li>オイルスライドバンパー</li><li>ダークサイド×2</li>
+    <li>ダークウイング</li><li>セーフローラーガンマS×3</li><li>セーフローラーガンマL×3</li>
+    <li>メガチャージャー</li>
+  </ul>
+  <h3 class="spot">学園レース場</h3>
+  <ul class="acts">
+    <li>セッティング。コース7(ゼロヨンコース)を選択。オプション前にメガチャージャー、後ろはアンチウェイトのまま</li>
+    <li>全員と話してレース</li>
+  </ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ピンク</td><td>2コース終了後、アンチウェイトをペルチェクーラーに変更</td></tr>
+    <tr><td>イエロー</td><td>変更なし</td></tr>
+    <tr><td>ホワイト</td><td>変更なし</td></tr>
+    <tr><td>レッド</td><td>勝利後、ダークパワーを新しいものに交換</td></tr>
+  </table>
+  <ul class="acts"><li>学園滑走路へ移動</li></ul>
+  <h3 class="spot">学園滑走路</h3>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>カイ</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>大神研究所へ移動</li></ul>
+
+  <!-- ハリケーンソニック編 第12章 -->
+  <h2 class="chap" id="hc12">第12章：鍾乳洞〜レイ撃破</h2>
+  <ul class="acts"><li>大神研究所：大神博士の話を聞いて鍾乳洞へダッシュ</li></ul>
+  <h3 class="spot">鍾乳洞</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ピンク</td><td>勝利後、ダークパワーを新しいものに交換</td></tr>
+    <tr><td>イエロー</td><td>変更なし</td></tr>
+    <tr><td>レッド</td><td>坂系・コーナー系が多ければ、前後タイヤ・サイド・前後右ローラー・電池を途中でピットインして交換。勝利後まだ交換していなければ同様に交換</td></tr>
+    <tr><td>黒沢</td><td>変更なし</td></tr>
+    <tr><td>ゲン</td><td>3コース目が坂系ならレース前に新しいダークパワーに交換。勝利後、ダークパワーを新しいものに交換(すでに交換していても)</td></tr>
+    <tr class="boss"><td>レイ</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>鍾乳洞に入りなおしてトイランドへ移動</li></ul>
+
+  <!-- ハリケーンソニック編 第13章 -->
+  <h2 class="chap" id="hc13">第13章：最終決戦〜エンディング(豪)</h2>
+  <h3 class="spot">トイランド</h3>
+  <p class="sell">売却：全て</p>
+  <ul class="buy">
+    <li>ロングパワーギガント×3</li><li>QゴムタイヤS×4</li><li>QゴムタイヤL×4</li>
+    <li>サンダーモーター</li><li>フォーミュラーバンパー×2</li><li>Vサイド×2</li>
+    <li>Vウイング×2</li><li>セーフスタビローラーS×4</li><li>セーフスタビローラーL×4</li>
+    <li>すいれいクーラー</li>
+  </ul>
+  <h3 class="spot">ミニ四駆タワー(最終決戦)</h3>
+  <ul class="acts">
+    <li>セッティング。予選前はオプション後ろに何もつけない</li>
+    <li>受付に話して予選突破</li>
+    <li>全員と話してレース。オプション後ろをすいれいクーラーに変更</li>
+  </ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>二郎丸</td><td>まれにレッツ・ゴーボタンでコースアウトしてくれる。変更なし</td></tr>
+    <tr><td>ピンク</td><td>変更なし</td></tr>
+    <tr><td>まこと</td><td>変更なし</td></tr>
+    <tr><td>イエロー</td><td>変更なし</td></tr>
+    <tr><td>レッド</td><td>勝利後、前後タイヤ・前後右ローラー・電池を交換</td></tr>
+    <tr><td>藤吉</td><td>変更なし</td></tr>
+    <tr><td>リョウ</td><td>一旦休憩できるが、そのまま進めてよい</td></tr>
+    <tr><td>カイ</td><td>勝利後、バンパー・サイド・ウイング・前後右ローラー・電池を交換</td></tr>
+    <tr><td>Ｊ</td><td>変更なし</td></tr>
+    <tr><td>ゲン</td><td>変更なし</td></tr>
+    <tr><td>烈</td><td>1コース終了後、前後タイヤを交換</td></tr>
+    <tr><td>レイ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>豪</td><td>苦戦するようならタイヤを交換</td></tr>
+  </table>
+  <p style="text-align:center;font-weight:bold;margin-top:16px;">— エンディング —</p>
+
+  <h2 class="route-hd" id="spincobra">🟢 スピンコブラ編</h2>
+  <p class="page-desc">初期マシンに「スピンコブラ」を選んだ場合のルートです。<b>RTAはサマーカップ優勝でエンディング(アダルトカップは含みません)。</b>ROM解析で確定した計算式(→<a href="system.html">システム解説</a>)と、管理人による実走記録をもとに構成しています。対戦相手の並び・開催地はサイクロンマグナム編/ハリケーンソニック編と共通ですが、章の区切り方が一部異なります(トイランド〜大神学園〜鍾乳洞を1章にまとめています)。</p>
+  <div class="note">🚧 各対戦相手の「TOTAL」「着差／備考」は、通しのRTAタイムではなく<b>そのレース1本ごとの実測値</b>です(計算式の検証データを兼ねています)。通しのRTAタイムはまだ計測していないため、他2ルートのような目標タイム(<span style="white-space:nowrap;">目標 X:XX</span>)はまだ付けていません。</div>
+
+  <h3 class="spot">スピンコブラの素性</h3>
+  <table class="race">
+    <tr><th>項目</th><th>値</th></tr>
+    <tr><td>ボディID</td><td><code>0121</code></td></tr>
+    <tr><td>シャーシ</td><td><b>スーパーFMシャーシ</b>(<code>012C</code>)</td></tr>
+    <tr><td>安定度補正</td><td>+4</td></tr>
+    <tr><td>コーナーMAX補正</td><td>+3</td></tr>
+    <tr><td>坂MAX補正</td><td>+2</td></tr>
+    <tr><td>直線MAX補正</td><td>0</td></tr>
+    <tr><td>ダウンフォース補正</td><td>0</td></tr>
+    <tr><td>発熱軽減</td><td>−5</td></tr>
+  </table>
+  <p>コーナー・坂寄りの機体。直線補正はゼロだが、唯一「発熱を5下げる」特性を持ち、モーター寿命で有利になる。</p>
+
+  <h3 class="spot">FMシャーシ由来の制約(最重要)</h3>
+  <p>オプション枠の割り当てが、サイクロンマグナム編・ハリケーンソニック編で使う<b>ワン／TZシャーシと逆</b>になる。</p>
+  <table class="race">
+    <tr><th>種別</th><th>ワン／TZ(サイクロン・ハリケーン)</th><th>スーパーFM(スピンコブラ)</th></tr>
+    <tr><td>ターボ系(<code>09</code>)</td><td>前</td><td>前</td></tr>
+    <tr><td>ブースタ系(<code>0A</code>)</td><td>後</td><td>後</td></tr>
+    <tr><td>汎用(<code>0B</code>・チャージャー/ウェイト等)</td><td>前後可</td><td>前後可</td></tr>
+    <tr><td>冷却系(<code>0C</code>)</td><td>後</td><td><b>前</b></td></tr>
+  </table>
+  <div class="note">
+    <b>第6章</b>：エレクトリックターボ(前専用)とほうねつフィン(FMでは前枠)が<b>排他</b>になる。ハリケーン編は前ターボ・後フィンで両立するが、スピンコブラは片方しか積めないため<b>フィンを優先</b>する(モーター寿命が2倍になるため。エレクトリックターボは購入しない)。<br>
+    <b>第7章以降</b>：スーパーチャージャーは<code>0B</code>汎用なので後ろに置ける。前を冷却専用にできるため、<b>冷却＋チャージャーは両立する</b>(問題なし)。
+  </div>
+
+  <div id="toc-spincobra" class="toc-box">
+    <div class="hd">章目次(スピンコブラ編)</div>
+    <ol>
+      <li><a href="#sc1">がっこう草〜おもちゃのナガイカップ</a></li>
+      <li><a href="#sc2">こうえん草〜JETカップ</a></li>
+      <li><a href="#sc3">オータムカップ〜てっしんのかまど</a></li>
+      <li><a href="#sc4">リッチマンカップ(藤吉の屋敷)</a></li>
+      <li><a href="#sc5">鷹羽レース</a></li>
+      <li><a href="#sc6">ウインターカップ</a></li>
+      <li><a href="#sc7">佐上模型店レース</a></li>
+      <li><a href="#sc8">大神研究所レース</a></li>
+      <li><a href="#sc9">スプリングカップ(ミニ四駆タワー)</a></li>
+      <li><a href="#sc10">大神学園〜学園滑走路〜鍾乳洞</a></li>
+      <li><a href="#sc11">サマーカップ〜エンディング</a></li>
+      <li><a href="#sc12">解析メモ：計算式・注意点</a></li>
+    </ol>
+  </div>
+
+  <!-- スピンコブラ編 第1章 -->
+  <h2 class="chap" id="sc1">第1章：がっこう草〜おもちゃのナガイカップ</h2>
+  <h3 class="spot">学校</h3>
+  <ul class="acts">
+    <li>みんなの話をBボタンで飛ばす</li>
+    <li>家を経由しておもちゃのナガイへ(オート移動)</li>
+  </ul>
+  <h3 class="spot">おもちゃのナガイ</h3>
+  <ul class="buy">
+    <li>スポンジタイヤS</li><li>スポンジタイヤL</li>
+  </ul>
+  <p class="sell">計300G</p>
+  <ul class="acts">
+    <li>店員の話はBボタンでカット</li>
+    <li>スピンコブラは購入済みなので、タイヤのみ購入</li>
+    <li>学校へ移動</li>
+  </ul>
+  <h3 class="spot">学校</h3>
+  <ul class="acts">
+    <li><b>タイヤ前後をスポンジタイヤS・Lに交換(必須。下記note参照)</b></li>
+    <li>まことに誘われるのでJET模型店を登録してレース場へ</li>
+  </ul>
+  <div class="note">購入直後のスピンコブラ(重さ43.6WT・直線217・コーナー220)では、おもちゃのナガイカップのまことに0.31秒届かない。タイヤ交換で直線224・コーナー227となり、逆転できる。<br>
+  <b>ミニモーターは経年表1(劣化しない)なので、そのまま使ってよい。</b>ハイパーミニモーターは経年表3で新品が定格の69%しかなく、初戦ではむしろ不利になる。</div>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>しょうた</td><td>変更なし</td></tr>
+    <tr><td>まもる</td><td>変更なし</td></tr>
+  </table>
+  <h3 class="spot">レース場</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>たくや</td><td>変更なし</td></tr>
+    <tr><td>ケンタ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>まこと</td><td>タイヤ交換済みなら勝てる。他は変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>公園までダッシュして、公園からJET模型店へ移動</li></ul>
+
+  <!-- スピンコブラ編 第2章 -->
+  <h2 class="chap" id="sc2">第2章：こうえん草〜JETカップ</h2>
+  <h3 class="spot">JET模型店(購入)</h3>
+  <ul class="buy">
+    <li>アルカリでんち</li><li>レブチューンモーター</li><li>スピードバンパー</li>
+    <li>エアロサイド</li><li>エアロウイングベータ</li>
+    <li>スタビライザーポールS×2</li><li>スタビライザーポールL×2</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts"><li>分解してセッティング(下記note参照)</li><li>公園へ移動</li></ul>
+  <div class="note"><b>サイクロン編の構成(スムースローラーS)だとフロント安定度が244で足りず、最適年齢でコーナーMAX248を下回りコースアウトする。</b>スタビライザーポールSに変更して254を確保すること(ハリケーン編と同じ構成でよい)。</div>
+  <h3 class="spot">公園</h3>
+  <ul class="acts"><li>キャンセル技を使ってたくやに連続で挑む。<b>こうえん草はコーナリング1固定・1コースなので、たくやに2回勝てばケンタと当たらずJETに進める</b></li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>たくや(1・2戦目)</td><td>変更なし</td></tr>
+    <tr><td>ケンタ(出現時のみ)</td><td>変更なし</td></tr>
+  </table>
+  <div class="note">アルカリでんちは経年表1でパワー66。PROバッテリーは表3で新品50なので、慣らし前は格下になる。</div>
+  <ul class="acts"><li>黒沢に誘われるのでレース場へ移動</li></ul>
+  <h3 class="spot">レース場</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ロクカワ</td><td>変更なし</td></tr>
+    <tr><td>ティモタ</td><td>変更なし</td></tr>
+    <tr><td>マサ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>黒沢</td><td>変更なし</td></tr>
+  </table>
+  <ul class="acts"><li>バス停までダッシュ</li></ul>
+
+  <!-- スピンコブラ編 第3章 -->
+  <h2 class="chap" id="sc3">第3章：オータムカップ〜てっしんのかまど</h2>
+  <ul class="acts">
+    <li>バス停：バスに乗って東京へ</li>
+    <li>バス停(東京)：トイランド・スピード模型店・ミニ四駆タワーを登録してデパートへダッシュ</li>
+  </ul>
+  <h3 class="spot">デパート(購入)</h3>
+  <ul class="buy">
+    <li>マンガンでんちハイパー</li><li>Sダッシュモーター</li><li>かへんエアロバンパー</li>
+    <li>スピードサイド</li><li>スピードウイング</li><li>ほうねつフィン</li>
+  </ul>
+  <div class="note">ほうねつフィンは<b>第5章で使うための先行購入</b>。この章ではまだ装備しない。</div>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts"><li>分解してセッティング。フィンは未装備のまま</li><li>ミニ四駆タワーへ移動</li></ul>
+  <h3 class="spot">ミニ四駆タワー</h3>
+  <ul class="acts"><li>受付に話して予選突破(コーナリング1を27.00秒以内。実走26.71秒)</li><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ティモタ</td><td>変更なし</td></tr>
+    <tr><td>マサ</td><td>変更なし</td></tr>
+    <tr><td>まこと</td><td>自分の1枠でオーバルを選ぶ(下記note)</td></tr>
+    <tr><td>黒沢</td><td>変更なし</td></tr>
+    <tr class="boss"><td>藤吉</td><td>自分の1枠でオーバルを選ぶ(下記note)</td></tr>
+  </table>
+  <div class="note">
+    この章の最難関は<b>予選</b>(コーナリング1を27秒以内。実走26.71秒でぎりぎり)。<br>
+    藤吉はコーナー補正89と高いが、相手側2枠がコーナリング1固定なので、自分の1枠でオーバルを選べば逆転できる。<br>
+    <b>オフロード1が初登場。</b> まこと戦のプールは <code>0 2 2</code> でオフロード1が出やすいが確定ではない。
+  </div>
+  <table class="race">
+    <tr><th>対戦相手</th><th>出たコース</th><th>TOTAL</th><th>着差</th></tr>
+    <tr><td>予選</td><td>コーナリング1</td><td>26.71</td><td>27.00以内で通過</td></tr>
+    <tr><td>ティモタ</td><td>—</td><td>—</td><td>勝利</td></tr>
+    <tr><td>マサ</td><td>オーバル×2</td><td>37.76</td><td>300以上</td></tr>
+    <tr><td>まこと</td><td>オーバル・オフロード1・オーバル</td><td>71.45</td><td>400以上</td></tr>
+    <tr><td>黒沢</td><td>オフロード1・オーバル・コーナリング1</td><td>78.76</td><td>250程度</td></tr>
+    <tr><td>藤吉</td><td>コーナリング1×2・オーバル</td><td>72.71</td><td>100程度</td></tr>
+  </table>
+  <ul class="acts"><li>土屋博士に連れられて土屋研究所へ(オート移動)</li></ul>
+  <h3 class="spot">鉄心のかまど</h3>
+  <ul class="acts"><li>鉄心の話をBボタンで飛ばす。<b>相手側2枠がオーバル固定なので、自分もオーバルを選べば全オーバルになる</b></li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr class="boss"><td>鉄心</td><td>オーバルを選ぶ</td></tr>
+  </table>
+  <table class="race">
+    <tr><th>対戦相手</th><th>出たコース</th><th>TOTAL</th><th>着差</th></tr>
+    <tr><td>鉄心</td><td>オーバル×3</td><td>58.60</td><td>150程度</td></tr>
+  </table>
+  <ul class="acts"><li>土屋模型店へダッシュ</li></ul>
+
+  <!-- スピンコブラ編 第4章 -->
+  <h2 class="chap" id="sc4">第4章：リッチマンカップ(藤吉の屋敷)</h2>
+  <h3 class="spot">土屋模型店(購入)</h3>
+  <ul class="buy">
+    <li>ダッシュアルカリでんち</li><li>ネオゴムタイヤS</li><li>ネオゴムタイヤL</li>
+    <li>スペシャルモーター</li><li>ダウンフォースバンパー</li><li>エアロサイドマキシマム</li>
+    <li>ハイスピードウイング</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts">
+    <li>藤吉からの手紙が届いているので読む</li>
+    <li>分解してセッティング</li>
+    <li>バス停へ移動</li>
+  </ul>
+  <ul class="acts">
+    <li>バス停：バスに乗って風輪町へ</li>
+    <li>バス停(風輪町)：ゴールド模型店を登録して藤吉の屋敷へダッシュ</li>
+  </ul>
+  <h3 class="spot">藤吉の屋敷</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>しょうた</td><td>変更なし</td></tr>
+    <tr><td>まもる</td><td>変更なし</td></tr>
+    <tr><td>たくや</td><td>変更なし</td></tr>
+    <tr><td>ケンタ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>藤吉</td><td>変更なし</td></tr>
+  </table>
+  <table class="race">
+    <tr><th>対戦相手</th><th>出たコース</th><th>TOTAL</th><th>着差</th></tr>
+    <tr><td>しょうた</td><td>コーナリング2・コーナリング1・オーバル</td><td>75.16</td><td>500程度</td></tr>
+    <tr><td>まもる</td><td>コーナリング2×2・オーバル</td><td>74.85</td><td>800程度</td></tr>
+    <tr><td>たくや</td><td>コーナリング2・オフロード1・オーバル</td><td>75.80</td><td>750程度</td></tr>
+    <tr><td>ケンタ</td><td>オーバル×3</td><td>54.96</td><td>150程度</td></tr>
+    <tr><td>藤吉</td><td>コーナリング2・オーバル・コーナリング1</td><td>71.56</td><td>100以上</td></tr>
+  </table>
+  <ul class="acts"><li>鷹羽レース場を経由登録してゴールド模型店へ移動</li></ul>
+
+  <!-- スピンコブラ編 第5章 -->
+  <h2 class="chap" id="sc5">第5章：鷹羽レース</h2>
+  <h3 class="spot">ゴールド模型店(購入)</h3>
+  <ul class="buy">
+    <li>ロングパワー</li><li>ニッカドでんち</li><li>レストンタイヤL×2</li>
+    <li>マッハダッシュモーター</li><li>エアロバンパーセカンド</li><li>ツインアローサイド</li>
+    <li>アローウイング</li><li>ミドルスタビポールS×2</li><li>ミドルスタビポールL×2</li>
+  </ul>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts"><li>分解してセッティング</li><li>鷹羽レース場へ移動</li></ul>
+  <h3 class="spot">鷹羽レース場</h3>
+  <ul class="acts"><li>全員と話してレース。下記のタイミングで装備を変更する</li></ul>
+  <table class="race">
+    <tr><th>時点</th><th>変更</th></tr>
+    <tr><td>まもる勝利後</td><td><b>ほうねつフィンを装備</b>(発熱29→14、モーター寿命が2倍になる)</td></tr>
+    <tr><td>ケンタ戦</td><td>スタートに失敗したら、ピットインでレストンタイヤに交換</td></tr>
+    <tr><td>あや勝利後</td><td>前後レストンタイヤ＋ニッカドでんちに交換</td></tr>
+  </table>
+  <table class="race">
+    <tr><th>対戦相手</th><th>出たコース</th><th>TOTAL</th><th>着差</th></tr>
+    <tr><td>まもる</td><td>コーナリング2・こうそく・オーバル</td><td>72.16</td><td>150程度</td></tr>
+    <tr><td>たくや</td><td>こうそく・オーバル・コーナリング2</td><td>68.75</td><td>450程度</td></tr>
+    <tr><td>ケンタ</td><td>コーナリング2・オーバル×2</td><td>60.85</td><td>100弱</td></tr>
+    <tr><td>あや</td><td>オーバル・コーナリング2×2</td><td>70.56</td><td>80程度</td></tr>
+    <tr><td>二郎丸</td><td>こうそく・オーバル・こうそく</td><td>64.21</td><td>150程度</td></tr>
+    <tr class="boss"><td>リョウ</td><td>オーバル・こうそく・オーバル</td><td>57.33</td><td>60程度</td></tr>
+  </table>
+  <div class="note">章の終盤で総DF371／坂MAX362。<b>総DFが1でも坂MAXを上回っていれば、坂でのコースアウトは起こらない</b>(閾値を超えていれば乱数は引かれない)ので、この状態で問題ない。マージンの大小はこの結果に影響しない。</div>
+  <ul class="acts"><li>東京のスピード模型店へ移動</li></ul>
+
+  <!-- スピンコブラ編 第6章 -->
+  <h2 class="chap" id="sc6">第6章：ウインターカップ</h2>
+  <h3 class="spot">スピード模型店(購入)</h3>
+  <ul class="buy">
+    <li>リチウムでんち×3</li><li>ネオゴムタイヤS</li><li>ネオゴムタイヤL</li>
+    <li>Jダッシュモーター</li><li>スプラッシュバンパー</li><li>マッハスピードサイド</li>
+    <li>カナードウイング</li>
+  </ul>
+  <div class="note"><b>エレクトリックターボは買わない。</b>FMシャーシではフィンと排他になるため。</div>
+  <h3 class="spot">自宅</h3>
+  <ul class="acts"><li>分解してセッティング。フィンなし(軽い状態)でミニ四駆タワーへ</li></ul>
+  <h3 class="spot">ミニ四駆タワー</h3>
+  <ul class="acts">
+    <li>受付に話して予選突破(オフロード1を26.00秒以内。実走25.93秒でぎりぎり)</li>
+    <li><b>予選通過後にほうねつフィンを装備</b></li>
+    <li>全員と話してレース</li>
+  </ul>
+  <p>実走記録(ボディLv50%・重さ56.2WT)：直線304／コーナー292／坂350、前安定338／後安定341、<b>総ダウンフォース401</b>(坂MAX350に対し余裕51)。</p>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>二郎丸</td><td><b>オフロード2を選ぶ</b>(選択メニュー6番目。下記note参照)</td></tr>
+    <tr><td>まこと</td><td>変更なし。勝利後リチウムでんちを交換</td></tr>
+    <tr><td>豪</td><td>変更なし</td></tr>
+    <tr><td>藤吉</td><td>変更なし。勝利後リチウムでんちを交換</td></tr>
+    <tr><td>リョウ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>烈</td><td>変更なし</td></tr>
+  </table>
+  <div class="note">二郎丸はDF0だが、<b>坂があれば必ず落ちるわけではない</b>(コースアウトは乱数判定であり、坂に入ったら100%落ちるわけではない)。ただし実測ではウインターカップのオフロード2を選んだ場合、繰り返し確実にコースアウトを確認している。</div>
+  <table class="race">
+    <tr><th>対戦相手</th><th>出たコース</th><th>TOTAL</th><th>着差</th></tr>
+    <tr><td>二郎丸</td><td>こうそく×2・オフロード2</td><td>73.13</td><td>—</td></tr>
+    <tr><td>まこと</td><td>オーバル・コーナリング1・コーナリング2</td><td>62.61</td><td>250</td></tr>
+    <tr><td>豪</td><td>オーバル×3</td><td>47.60</td><td>100</td></tr>
+    <tr><td>藤吉</td><td>こうそく・オーバル・コーナリング1</td><td>60.98</td><td>300</td></tr>
+    <tr><td>リョウ</td><td>オーバル・こうそく・オーバル</td><td>55.01</td><td>150</td></tr>
+    <tr><td>烈</td><td>こうそく・オーバル・コーナリング1</td><td>61.30</td><td>200</td></tr>
+  </table>
+  <ul class="acts"><li>風輪町のバス停へ移動</li></ul>
+
+  <!-- スピンコブラ編 第7章 -->
+  <h2 class="chap" id="sc7">第7章：佐上模型店レース</h2>
+  <ul class="acts">
+    <li>バス停(風輪町)：烈と豪の家へダッシュ</li>
+    <li>烈と豪の家：話を聞いて佐上模型店へダッシュ</li>
+  </ul>
+  <h3 class="spot">佐上模型店</h3>
+  <ul class="acts"><li>全員と話すと<b>レッツ・ゴーボタンが使えるようになる</b></li></ul>
+  <ul class="buy">
+    <li>スパークアルカリでんち</li><li>SPゴムタイヤS</li><li>SPゴムタイヤL</li>
+    <li>Uダッシュモーター</li><li>アローバンパー</li><li>ウイングサイド</li>
+    <li>ロングアローウイング</li><li>MAXスタビポールS×3</li><li>MAXスタビポールL×3</li>
+    <li>れいきゃくファン</li><li>スーパーチャージャー</li>
+  </ul>
+  <h3 class="spot">佐上模型店(レース)</h3>
+  <ul class="acts"><li>セッティング。全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>位置</th><th>内容</th></tr>
+    <tr><td>前</td><td>二郎丸戦は空 → 勝利後にれいきゃくファン</td></tr>
+    <tr><td>後</td><td>スーパーチャージャー</td></tr>
+  </table>
+  <div class="note">スーパーチャージャーは<code>0B</code>汎用なので後ろに置ける。<b>冷却＋チャージャーは両立する。</b>れいきゃくファンは冷却25で、発熱33→8(下限)まで落ちる。</div>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>二郎丸</td><td>こうそくかコーナリング2を選ぶ(モーター年齢を上げるため。下記note参照)。レツゴーを使わないと勝てないことがある</td></tr>
+    <tr><td>ジュン</td><td>変更なし</td></tr>
+    <tr><td>豪</td><td>変更なし</td></tr>
+    <tr><td>リョウ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>烈</td><td>変更なし</td></tr>
+  </table>
+  <div class="note"><b>二郎丸が最難関。</b>コーナリング2の方が安定する(コース係数は41対40でほぼ同じだが振れ幅が小さい)。</div>
+  <table class="race">
+    <tr><th>対戦相手</th><th>出たコース</th><th>TOTAL</th><th>備考</th></tr>
+    <tr><td>二郎丸</td><td>こうそく×2・オーバル</td><td>57.21</td><td>1コース目のみレツゴー使用</td></tr>
+    <tr><td>ジュン</td><td>こうそく・オーバル×2</td><td>51.11</td><td></td></tr>
+    <tr><td>豪</td><td>オーバル×3</td><td>44.31</td><td></td></tr>
+    <tr><td>リョウ</td><td>オーバル・こうそく・コーナリング1</td><td>56.30</td><td></td></tr>
+    <tr><td>烈</td><td>コーナリング2・コーナリング1・オーバル</td><td>57.73</td><td></td></tr>
+  </table>
+  <ul class="acts"><li>自宅へ移動</li></ul>
+
+  <!-- スピンコブラ編 第8章 -->
+  <h2 class="chap" id="sc8">第8章：大神研究所レース</h2>
+  <h3 class="spot">大神模型店(購入)</h3>
+  <ul class="buy">
+    <li>アルカリでんちMAX</li><li>オメガパワー</li><li>SPゴムタイヤS</li><li>SPゴムタイヤL</li>
+    <li>ちょうでんどうモーター</li><li>スポイラー</li><li>トライアングルサイド</li>
+    <li>かへんウイング</li><li>アンチウェイト</li>
+  </ul>
+  <h3 class="spot">大神研究所(レース)</h3>
+  <ul class="acts"><li>セッティング。全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>位置</th><th>内容</th></tr>
+    <tr><td>前</td><td>アンチウェイト → ピンク勝利後にれいきゃくファン</td></tr>
+    <tr><td>後</td><td>スーパーチャージャー → グリーン勝利後にアンチウェイト</td></tr>
+  </table>
+  <div class="note">アンチウェイトも<code>0B</code>汎用なので前後どちらでも可。制約なし。</div>
+  <p>実走記録(ボディLv10%・重さ62.6WT)：直線333／コーナー324／坂382、前安定379／後安定384、<b>総ダウンフォース424</b>(坂MAX382に対し余裕42)。</p>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ピンク</td><td><b>こうそくを選ぶ</b>(下記note参照)</td></tr>
+    <tr><td>イエロー</td><td>変更なし</td></tr>
+    <tr><td>レッド</td><td>変更なし</td></tr>
+    <tr><td>ホワイト</td><td>変更なし</td></tr>
+    <tr><td>グリーン</td><td>変更なし</td></tr>
+    <tr class="boss"><td>Ｊ</td><td>変更なし</td></tr>
+  </table>
+  <div class="note">ピンク戦の相手側プールは <code>0 1 2</code>。自分がこうそくを取ると、坂のあるオフロード1が3本中1本に抑えられる。</div>
+  <table class="race">
+    <tr><th>対戦相手</th><th>出たコース</th><th>TOTAL</th><th>備考</th></tr>
+    <tr><td>ピンク</td><td>こうそく・コーナリング1・オフロード1</td><td>62.93</td><td>全コースでレツゴー使用</td></tr>
+    <tr><td>イエロー</td><td>オフロード2・オーバル・コーナリング1</td><td>55.45</td><td></td></tr>
+    <tr><td>レッド</td><td>オーバル×2・コーナリング1</td><td>47.61</td><td></td></tr>
+    <tr><td>ホワイト</td><td>オーバル・コーナリング2×2</td><td>57.35</td><td>1・2コースで使用</td></tr>
+    <tr><td>グリーン</td><td>コーナリング1・オーバル・コーナリング1</td><td>51.73</td><td>1・2コースで使用</td></tr>
+    <tr><td>Ｊ</td><td>こうそく×2・オーバル</td><td>54.70</td><td></td></tr>
+  </table>
+  <ul class="acts"><li>トイランドへ移動</li></ul>
+
+  <!-- スピンコブラ編 第9章 -->
+  <h2 class="chap" id="sc9">第9章：スプリングカップ(ミニ四駆タワー)</h2>
+  <h3 class="spot">トイランド(東京・購入)</h3>
+  <ul class="buy">
+    <li>ロングパワーボンバー</li><li>SPゴムタイヤS×2</li><li>SPゴムタイヤL×2</li>
+    <li>メテオモーター</li><li>グレートアローバンパー×2</li><li>ウイングサイド2×2</li>
+    <li>フォーミュラーウイング×2</li><li>セーフローラーベータS×3</li><li>セーフローラーベータL×3</li>
+    <li>ペルチェクーラー</li>
+  </ul>
+  <h3 class="spot">ミニ四駆タワー</h3>
+  <ul class="acts">
+    <li>セッティング(ペルチェクーラーは未装備)</li>
+    <li>受付に話して予選突破(コーナリング2)</li>
+    <li><b>予選突破後にオプション前をペルチェクーラーに変更</b>(ペルチェクーラーは<code>0C</code>冷却なのでFMシャーシでは前枠のみ)</li>
+    <li>全員と話してレース</li>
+  </ul>
+  <div class="note">アンチウェイトは<code>0B</code>汎用なので、リョウ戦での入れ替えは前枠内で完結する。</div>
+  <p>実走記録(ボディLv20%・重さ64.8WT)：直線366／コーナー340／坂398／前390／後395／DF450。</p>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>二郎丸</td><td>変更なし</td></tr>
+    <tr><td>まこと</td><td>変更なし</td></tr>
+    <tr><td>藤吉</td><td>変更なし</td></tr>
+    <tr><td>リョウ</td><td>負けそうなら2コース終了後にペルチェクーラーをアンチウェイトに変更。勝利後は前後タイヤ・バンパー・サイド・ウイング・前後右ローラーを交換してクーラーに戻す</td></tr>
+    <tr><td>Ｊ</td><td>変更なし</td></tr>
+    <tr><td>豪</td><td>変更なし</td></tr>
+    <tr><td>烈</td><td>変更なし</td></tr>
+    <tr class="boss"><td>カイ</td><td>変更なし</td></tr>
+  </table>
+  <table class="race">
+    <tr><th>対戦相手</th><th>出たコース</th><th>TOTAL</th><th>備考</th></tr>
+    <tr><td>予選</td><td>コーナリング2</td><td>20.65</td><td></td></tr>
+    <tr><td>二郎丸</td><td>こうそく・オーバル・こうそく</td><td>58.71</td><td>1コース目で使用</td></tr>
+    <tr><td>まこと</td><td>オーバル・コーナリング1・コーナリング2</td><td>51.00</td><td></td></tr>
+    <tr><td>藤吉</td><td>オーバル・コーナリング2×2</td><td>53.58</td><td></td></tr>
+    <tr><td>リョウ</td><td>こうそく・オーバル・こうそく</td><td>51.41</td><td></td></tr>
+    <tr><td>Ｊ</td><td>コーナリング2・オーバル・オフロード2</td><td>53.30</td><td>1・2コースで使用</td></tr>
+    <tr><td>豪</td><td>オーバル・こうそく・オーバル</td><td>45.05</td><td></td></tr>
+    <tr><td>烈</td><td>オーバル・コーナリング2×2</td><td>53.16</td><td>1・2コースで使用</td></tr>
+    <tr><td>カイ</td><td>オーバル・コーナリング2×2</td><td>52.86</td><td>1・2コースで使用</td></tr>
+  </table>
+  <ul class="acts"><li>バス停へ移動</li></ul>
+
+  <!-- スピンコブラ編 第10章 -->
+  <h2 class="chap" id="sc10">第10章：大神学園〜学園滑走路〜鍾乳洞</h2>
+  <ul class="acts">
+    <li>バス停：バスに乗って大神学園へ</li>
+    <li>校舎・学園レース場を経由して学園購買部へ移動</li>
+  </ul>
+  <h3 class="spot">学園購買部(購入)</h3>
+  <ul class="buy">
+    <li>ダークパワー×6</li><li>QゴムタイヤS×2</li><li>QゴムタイヤL×2</li>
+    <li>ライトニングモーター</li><li>オイルスライドバンパー</li><li>ダークサイド×2</li>
+    <li>ダークウイング</li><li>セーフローラーガンマS×3</li><li>セーフローラーガンマL×3</li>
+    <li>メガチャージャー</li>
+  </ul>
+  <h3 class="spot">学園レース場</h3>
+  <ul class="acts"><li>セッティング。前にメガチャージャー、後ろはアンチウェイトのまま(<code>0B</code>汎用なので前でも問題ない)</li><li>全員と話してレース</li></ul>
+  <div class="note">
+    <b>基本的にコース7(ゼロヨンコース＝ストレート)を選ぶ。</b>全7コース中もっとも有利な選択肢。<br>
+    総距離640(最短)／コース係数10(最小)／外装・ローラーの摩耗ゼロ／タイヤの摩耗305(最小)。<br>
+    コーナーも坂もないため、<b>レツゴーで上限を外してもコースアウトしない。</b>
+  </div>
+  <p>実走記録(ボディLv30%・重さ70.2WT)：直線387／コーナー366／坂424／前後415／DF474。</p>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ピンク</td><td>変更なし</td></tr>
+    <tr><td>イエロー</td><td>変更なし</td></tr>
+    <tr><td>ホワイト</td><td>変更なし</td></tr>
+    <tr><td>レッド</td><td>変更なし</td></tr>
+  </table>
+  <table class="race">
+    <tr><th>レース</th><th>対戦相手</th><th>出たコース</th><th>TOTAL</th></tr>
+    <tr><td>大神学園</td><td>ピンク</td><td>オーバル・コーナリング1・<b>ストレート</b></td><td><b>34.05</b></td></tr>
+    <tr><td></td><td>イエロー</td><td>コーナリング2・オフロード2・<b>ストレート</b></td><td>43.05</td></tr>
+    <tr><td></td><td>ホワイト</td><td>オフロード1・コーナリング1・<b>ストレート</b></td><td>40.43</td></tr>
+    <tr><td></td><td>レッド</td><td>コーナリング2×2・<b>ストレート</b></td><td>42.78</td></tr>
+  </table>
+  <ul class="acts"><li>学園滑走路へ移動</li></ul>
+  <h3 class="spot">学園滑走路</h3>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>カイ</td><td>変更なし</td></tr>
+  </table>
+  <table class="race">
+    <tr><th>対戦相手</th><th>出たコース</th><th>TOTAL</th></tr>
+    <tr><td>カイ</td><td><b>ストレート×2</b>・コーナリング2</td><td><b>25.96</b></td></tr>
+  </table>
+  <div class="note"><b>ストレートが引けるレースは半分のタイムで終わる。</b>鍾乳洞では出ないので通常戦になる。</div>
+  <ul class="acts"><li>大神研究所へ移動</li></ul>
+  <h3 class="spot">鍾乳洞</h3>
+  <ul class="acts"><li>全員と話してレース</li></ul>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>ピンク</td><td>変更なし</td></tr>
+    <tr><td>イエロー</td><td>変更なし</td></tr>
+    <tr><td>レッド</td><td>変更なし</td></tr>
+    <tr><td>黒沢</td><td>変更なし</td></tr>
+    <tr><td>ゲン</td><td>3コース目が坂系なら、レース前に新しいダークパワーに交換</td></tr>
+    <tr class="boss"><td>レイ</td><td>変更なし</td></tr>
+  </table>
+  <table class="race">
+    <tr><th>対戦相手</th><th>出たコース</th><th>TOTAL</th></tr>
+    <tr><td>ピンク</td><td>オフロード1・コーナリング1・オーバル</td><td>49.20</td></tr>
+    <tr><td>イエロー</td><td>コーナリング2×2・オーバル</td><td>51.18</td></tr>
+    <tr><td>レッド</td><td>こうそく・オーバル・コーナリング2</td><td>50.61</td></tr>
+    <tr><td>黒沢</td><td>オーバル・コーナリング2×2</td><td>49.66</td></tr>
+    <tr><td>ゲン</td><td>オフロード2×2・オーバル</td><td>51.61</td></tr>
+    <tr><td>レイ</td><td>オフロード2×2・オーバル</td><td>51.15</td></tr>
+  </table>
+  <ul class="acts"><li>鍾乳洞に入りなおしてトイランドへ移動</li></ul>
+
+  <!-- スピンコブラ編 第11章 -->
+  <h2 class="chap" id="sc11">第11章：サマーカップ〜エンディング</h2>
+  <h3 class="spot">トイランド(第2段階・購入)</h3>
+  <ul class="buy">
+    <li>ロングパワーギガント×3</li><li>QゴムタイヤS×4</li><li>QゴムタイヤL×4</li>
+    <li>サンダーモーター</li><li>フォーミュラーバンパー×2</li><li>Vサイド×2</li>
+    <li>Vウイング×2</li><li>セーフスタビローラーS×4</li><li>セーフスタビローラーL×4</li>
+    <li>すいれいクーラー</li>
+  </ul>
+  <h3 class="spot">ミニ四駆タワー(最終決戦)</h3>
+  <ul class="acts">
+    <li>セッティング。予選前はオプション前に何もつけない</li>
+    <li>受付に話して予選突破(こうそくコース。通過ライン18.50秒に対し実走17.26秒)</li>
+    <li><b>予選突破後にオプション前をすいれいクーラーに変更</b>(冷却量51で発熱を下限8まで落とす)</li>
+    <li>対戦順：二郎丸→ピンク→まこと→イエロー→レッド→藤吉→リョウ→カイ→Ｊ→ゲン→烈→レイ→豪(13人)</li>
+  </ul>
+  <p>実走記録(ボディLv100%・重さ73.0WT)：直線409／コーナー376／坂434、前安定434／後安定439、<b>総ダウンフォース495</b>(坂MAX434を上回る＝坂は安全)、摩擦力60、発熱度41(すいれいクーラー装備で8まで低下)。</p>
+  <table class="race">
+    <tr><th>対戦相手</th><th>セッティング変更</th></tr>
+    <tr><td>二郎丸</td><td>変更なし(まれに高速コースでレツゴーを使って自滅する)</td></tr>
+    <tr><td>ピンク</td><td>変更なし</td></tr>
+    <tr><td>まこと</td><td>変更なし</td></tr>
+    <tr><td>イエロー</td><td>変更なし</td></tr>
+    <tr><td>レッド</td><td>勝利後、前後タイヤ・前後右ローラー・電池を交換</td></tr>
+    <tr><td>藤吉</td><td>変更なし</td></tr>
+    <tr><td>リョウ</td><td>変更なし</td></tr>
+    <tr><td>カイ</td><td>勝利後、バンパー・サイド・ウイング・前後右ローラー・電池を交換</td></tr>
+    <tr><td>Ｊ</td><td>変更なし</td></tr>
+    <tr><td>ゲン</td><td>変更なし</td></tr>
+    <tr><td>烈</td><td>1コース終了後、前後タイヤを交換</td></tr>
+    <tr><td>レイ</td><td>変更なし</td></tr>
+    <tr class="boss"><td>豪</td><td>変更なし</td></tr>
+  </table>
+  <table class="race">
+    <tr><th>対戦相手</th><th>出たコース</th><th>TOTAL</th><th>レツゴー</th></tr>
+    <tr><td>二郎丸</td><td>コーナリング2・こうそく×2</td><td><b>2コース目で相手コースアウト</b></td><td>1コース目で使用</td></tr>
+    <tr><td>ピンク</td><td>コーナリング1・オーバル×2</td><td>38.95</td><td></td></tr>
+    <tr><td>まこと</td><td>コーナリング2・オーバル・オフロード2</td><td>48.11</td><td></td></tr>
+    <tr><td>イエロー</td><td>オーバル・コーナリング2・オーバル</td><td>41.53</td><td></td></tr>
+    <tr><td>レッド</td><td>コーナリング2・オフロード1・オーバル</td><td>48.76</td><td></td></tr>
+    <tr><td>藤吉</td><td>コーナリング1×2・オーバル</td><td>43.11</td><td></td></tr>
+    <tr><td>リョウ</td><td>こうそく・オーバル・こうそく</td><td>45.76</td><td></td></tr>
+    <tr><td>カイ</td><td>オーバル・コーナリング2×2</td><td>46.70</td><td>1・2コースで使用</td></tr>
+    <tr><td>Ｊ</td><td>オフロード2×2・オーバル</td><td>48.41</td><td></td></tr>
+    <tr><td>ゲン</td><td>こうそく・オフロード1・オーバル</td><td>47.28</td><td></td></tr>
+    <tr><td>烈</td><td>コーナリング1×2・オーバル</td><td>43.50</td><td></td></tr>
+    <tr><td>レイ</td><td>オーバル・こうそく・オフロード2</td><td>46.98</td><td>2コース目のみ使用</td></tr>
+    <tr class="boss"><td>豪</td><td>コーナリング2・こうそく・オーバル</td><td>46.80</td><td></td></tr>
+  </table>
+  <div class="note"><b>二郎丸は2コース目でコースアウトして自滅。</b>3コース目を走る必要すらなかった。</div>
+  <p style="text-align:center;font-weight:bold;margin-top:16px;">— サマーカップ優勝・エンディング —</p>
+
+  <!-- スピンコブラ編 解析メモ -->
+  <h2 class="chap" id="sc12">解析メモ：計算式・注意点</h2>
+
+  <h3 class="spot">ボディLvは個体依存(買い直すとリセット)</h3>
+  <p>ボディLvは<b>そのボディ個体に紐づく</b>ため、マシンを買い直すと0%に戻る。同一装備でもLv差で速度・安定度が変わるので、スピンコブラは買い直さず使い続けること。</p>
+  <table class="race">
+    <tr><th>ボディLv</th><th>直線</th><th>コーナー</th><th>坂</th><th>DF</th><th>前安定</th></tr>
+    <tr><td>0%</td><td>325</td><td>304</td><td>362</td><td>409</td><td>359</td></tr>
+    <tr><td>50%</td><td>327</td><td>306</td><td>364</td><td>411</td><td>361</td></tr>
+    <tr><td>100%</td><td>330</td><td>309</td><td>367</td><td>414</td><td>364</td></tr>
+  </table>
+  <div class="note">各項目で最大5の差が出る。僅差の相手(二郎丸など)では勝敗が変わりうる。実際、Lv0%の状態で二郎丸戦に敗北した記録がある。<b>買い直しは避けること。</b></div>
+
+  <h3 class="spot">モーターの慣らし</h3>
+  <p>ダッシュ系モーターはすべて経年表3で、<b>新品は定格の69%</b>。年齢10で100%に達する。大会の予選は慣らし1本ぶんとして機能する(オータム・ウインター)。</p>
+  <table class="race">
+    <tr><th>項目</th><th>内容</th></tr>
+    <tr><td>1コースあたりの年齢上昇</td><td>max(8, 発熱度) × コース係数 ÷ 256</td></tr>
+    <tr><td>発熱度</td><td>モーター定格発熱 − ボディ冷却(スピンコブラは5) − 冷却パーツ</td></tr>
+    <tr><td>冷却パーツ</td><td>ほうねつフィン −15／れいきゃくファン −25</td></tr>
+  </table>
+
+  <h3 class="spot">コース係数</h3>
+  <table class="race">
+    <tr><th>コース</th><th>係数</th></tr>
+    <tr><td>ストレート</td><td>10</td></tr>
+    <tr><td>オーバル</td><td>28</td></tr>
+    <tr><td>コーナリング1</td><td>34〜35</td></tr>
+    <tr><td>コーナリング2</td><td>40</td></tr>
+    <tr><td>こうそく</td><td>41</td></tr>
+    <tr><td>オフロード2</td><td>41</td></tr>
+    <tr><td>オフロード1</td><td>42</td></tr>
+  </table>
+
+  <h3 class="spot">コースアウトの条件</h3>
+  <div class="note">
+    コーナー：<b>安定度がコーナーMAX以上なら乱数を一切引かず、絶対に落ちない。</b>安定度がコーナーMAX未満のときだけ、コーナーに入るたびに乱数を2個引き、小さいほうが10以下だとコースアウトする(棄却込みで実質2〜3回抽選、確率は約8.4%)。<br>
+    坂：<b>総ダウンフォースが坂MAX以上なら絶対に落ちない。</b>総ダウンフォースが坂MAX未満のときだけ、同様の抽選が発生する。<br>
+    つまり「マージンを確保していれば絶対に安全」なのは確定しているが、「マージンを割ったら必ず落ちる」わけではなく、割った量に関わらず1回あたり約8.4%の確率判定になる。本チャートのセッティングは、安定度・総DFを基準値以上に保つことを基本方針としており、そこから外れる区間(第6章のオフロード2など)は実測で繰り返し発生を確認したうえで記載している。<br>
+    なお、判定にフロント・リヤーどちらの安定度(あるいは左右どちらか)が使われているかは、この解析時点(v20)でも未確定。
+  </div>
+
+  <h3 class="spot">ボディLv補正の式</h3>
+  <p>補正値 = floor(ボディLv% ÷ 20)。直線・コーナー・坂・DF・前後安定度のすべてに、この値がそのまま加算される(Lv0%で0、Lv100%で5)。</p>
+
+  <h3 class="spot">アンチウェイト</h3>
+  <p>重さ−1.0相当(内部−10)。速度3種すべてに+0.5相当の効果。<code>0B</code>汎用枠なので前後どちらにも置ける。</p>
+
+  <h3 class="spot">草レースの相手は進行度で強化される</h3>
+  <p>草レースの相手は見た目の名前が変わらないまま、<b>中身が最新大会のレコードに差し替わる。</b>ボディLv稼ぎに使うなら早い段階で。進むほど割に合わなくなる。</p>
+  <table class="race">
+    <tr><th>時点</th><th>補正</th><th>正体</th></tr>
+    <tr><td>第1章</td><td>0/0/0</td><td>本来のしょうた</td></tr>
+    <tr><td>佐上模型店前</td><td>85/5/5</td><td>ウインターカップの豪</td></tr>
+    <tr><td>スプリング後</td><td>84/24/14</td><td>スプリングカップのリョウ</td></tr>
+  </table>
+
+  <h3 class="spot">計算式の検証状況</h3>
+  <p>全11章の実走スペックと突き合わせた結果。</p>
+  <table class="race">
+    <tr><th>項目</th><th>精度</th></tr>
+    <tr><td>重さ</td><td>完全一致(全機体)</td></tr>
+    <tr><td>フロント／リヤー安定度</td><td>完全一致(全機体)</td></tr>
+    <tr><td>総ダウンフォース</td><td>完全一致(全機体)</td></tr>
+    <tr><td>総空力</td><td>完全一致(全機体)</td></tr>
+    <tr><td>モーター発熱度</td><td>完全一致(全機体)</td></tr>
+    <tr><td>直線／コーナー／坂MAX</td><td>±1(丸めの誤差)</td></tr>
+  </table>
+  <div class="note">コースアウト判定(安定度・DF)とモーター寿命(発熱)は誤差ゼロで計算できる。速度は±1の誤差があるため、僅差の勝敗判定には実走確認が必要。</div>
+
+</div>
+
+<div id="ftr">
+  © 2026 ミニ四駆GB Let's&amp;Go!! 爆走攻略(非公式) ／ 「ミニ四駆」はタミヤ株式会社の登録商標です。
+</div>
+
+</body>
+</html>
