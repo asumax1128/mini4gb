@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>RTA紙芝居(サイクロンマグナム編) - ミニ四駆GB Let's&amp;Go!! 爆走攻略</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ミニ四駆GB Let's&Go!!のRTA(サイクロンマグナム編)を、スタートからエンディングまでの必須会話・場面のスクリーンショット571枚でたどる紙芝居ページ。">
+<style>
+  *{box-sizing:border-box;}
+  body{margin:0;background:#EDEDED;color:#111;font-family:"MS PGothic","Hiragino Kaku Gothic ProN",sans-serif;font-size:13px;}
+  a{color:#0000EE;}
+  a:visited{color:#551A8B;}
+  a:hover{color:#CC0000;}
+  #siteband{background:#1B3358;color:#fff;padding:6px 14px;font-size:11px;display:flex;justify-content:space-between;}
+  #siteband a{color:#cfe0f5;margin-left:10px;}
+  #navstrip{background:#fff;border-bottom:2px solid #1B3358;padding:8px 14px;font-size:12px;font-weight:bold;}
+  #navstrip a{margin-right:10px;white-space:nowrap;}
+  #navstrip .sep{color:#999;margin-right:10px;}
+  #wrap{max-width:900px;margin:12px auto;background:#fff;border:1px solid #999;padding:14px 18px 26px;}
+  .breadcrumb{font-size:11px;color:#555;margin-bottom:10px;}
+  h1.page-title{font-size:19px;border-bottom:3px solid #1B3358;padding-bottom:6px;margin:0 0 4px;}
+  p.page-desc{font-size:12.5px;color:#444;margin:0 0 10px;}
+  .note{background:#FFF9DB;border:1px dashed #C9AF52;padding:6px 9px;font-size:11.5px;color:#665500;margin:8px 0;}
+  .toc-box{background:#F4F6F8;border:1px solid #ccc;padding:8px 12px;font-size:11.5px;margin-bottom:16px;}
+  .toc-box .hd{font-weight:bold;margin-bottom:4px;}
+  .toc-box ol{margin:0;padding-left:18px;columns:2;}
+  h2.chap{background:#1B3358;color:#fff;font-size:13px;padding:6px 9px;margin:26px 0 8px;}
+  h2.chap .tgt{float:right;background:#E8482F;padding:1px 8px;border-radius:3px;font-size:11px;}
+  h3.spot{border-left:5px solid #1B3358;padding-left:7px;font-size:12.5px;margin:14px 0 5px;background:#F4F6F8;padding-top:2px;padding-bottom:2px;}
+  ul.acts{margin:2px 0 8px;padding-left:20px;font-size:12.5px;}
+  ul.acts li{margin-bottom:2px;}
+  ul.buy{margin:2px 0 8px;padding-left:20px;font-size:12px;columns:2;}
+  ul.buy li{margin-bottom:1px;}
+  .sell{font-size:12px;color:#8a5a00;margin:2px 0 6px;}
+  table.race{border-collapse:collapse;width:100%;font-size:12px;margin:6px 0 10px;}
+  table.race th,table.race td{border:1px solid #999;padding:4px 6px;text-align:left;vertical-align:top;}
+  table.race th{background:#DCE4EC;}
+  table.race tr:nth-child(even) td{background:#F7F9FB;}
+  .boss{background:#FFF0E8 !important;font-weight:bold;}
+  #ftr{max-width:900px;margin:0 auto 30px;text-align:center;font-size:10.5px;color:#666;}
+  #route-nav{display:flex;gap:10px;margin-bottom:18px;}
+  #route-nav a{flex:1;text-align:center;background:#F4F6F8;border:1px solid #999;padding:8px;font-weight:bold;text-decoration:none;}
+  #route-nav a:hover{background:#DCE4EC;}
+  h2.route-hd{background:#3B6FB0;color:#fff;font-size:16px;padding:9px 12px;margin:30px 0 10px;border-left:8px solid #1B3358;}
+
+  /* ===== スマートフォン対応 ===== */
+  img{max-width:100%;}
+  @media (max-width:640px){
+    #wrap{margin:0;border-left:none;border-right:none;padding:12px 10px 20px;}
+    #navstrip{overflow-x:auto;white-space:nowrap;}
+    #sidebar{float:none !important;width:auto !important;margin:0 0 12px !important;}
+    table.dat,table.race,table.mat,table.tsukumo,table.info,table.setting{display:block;overflow-x:auto;}
+    .part-card{flex-direction:column;}
+    .part-img{width:auto !important;border-right:none !important;border-bottom:1px solid #999;min-height:90px;}
+    .map-img,.course-img{width:100% !important;}
+    #toc ul,.toc-box ol,ul.buy{columns:1 !important;}
+    #route-nav{flex-direction:column;}
+    h2.chap .tgt{float:none;display:inline-block;margin-left:6px;}
+  }
+
+  .story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:6px 0 14px;}
+  .story-grid figure{margin:0;}
+  .story-grid img{width:100%;display:block;border:1px solid #999;image-rendering:pixelated;background:#000;}
+  .story-grid figcaption{font-size:10.5px;color:#666;text-align:right;margin-top:2px;}
+  @media (max-width:640px){.story-grid{grid-template-columns:repeat(2,1fr);gap:7px;}}
+</style>
+
+</head>
+<body>
+
+<div id="siteband">
+  <span>ミニ四駆GB Let's&amp;Go!! 爆走攻略(非公式)</span>
+  <span><a href="index.html">トップへ戻る</a></span>
+</div>
+
+<div id="navstrip">
+  <a href="index.html">TOP</a><span class="sep">|</span>
+  <a href="about.html">このゲームについて</a><span class="sep">|</span>
+  <a href="chart.html">攻略チャート(RTA)</a><span class="sep">|</span>
+  <a href="rta-story.html">RTA紙芝居</a><span class="sep">|</span>
+  <a href="walkthrough.html">攻略チャート(通常)</a><span class="sep">|</span>
+  <a href="parts.html">パーツ図鑑</a><span class="sep">|</span>
+  <a href="upgrade.html">パーツ強化について</a><span class="sep">|</span>
+  <a href="shops.html">取扱店</a><span class="sep">|</span>
+  <a href="towns.html">街・マップ</a><span class="sep">|</span>
+  <a href="characters.html">キャラ図鑑</a><span class="sep">|</span>
+  <a href="courses.html">コース</a><span class="sep">|</span>
+  <a href="events.html">大会一覧</a><span class="sep">|</span>
+  <a href="comm.html">通信について</a><span class="sep">|</span>
+  <a href="system.html">システム解説</a><span class="sep">|</span>
+  <a href="formula.html">計算式</a><span class="sep">|</span>
+  <a href="tips.html">小技・裏技</a><span class="sep">|</span>
+  <a href="glossary.html">用語集</a><span class="sep">|</span>
+  <a href="cheats.html">改造コード</a>
+</div>
+
+
+<div id="wrap">
+  <div class="breadcrumb"><a href="index.html">TOP</a> &gt; <a href="chart.html">攻略チャート(RTA)</a> &gt; RTA紙芝居</div>
+
+  <h1 class="page-title">RTA紙芝居(サイクロンマグナム編)</h1>
+  <p class="page-desc">RTA(最速クリア)プレイのスタートからエンディングまで、最低限必要な会話と場面をスクリーンショットでたどる紙芝居です。全1,450枚のスクリーンショットから、画面が切り替わる場面571枚を抜粋して、攻略チャート(RTA)の章立てに沿って並べました。進め方やセッティングの解説は<a href="chart.html#cyclone">攻略チャート(RTA)サイクロンマグナム編</a>をご覧ください。</p>
+  <div class="note">📖 会話の流れを確認するためのページです。画像は場面ごとに抜粋しているため、実際のプレイではこの間に移動やレースが入ります。</div>
+
+  <div class="toc-box">
+    <div class="hd">章目次</div>
+    <ol>
+      <li><a href="#s1">第1章：オープニング〜まこと撃破</a>（37枚）</li>
+      <li><a href="#s2">第2章：JET模型店〜黒沢撃破</a>（32枚）</li>
+      <li><a href="#s3">第3章：東京へ〜藤吉撃破(ミニ四駆タワー)</a>（47枚）</li>
+      <li><a href="#s4">第4章：土屋研究所〜鉄心撃破</a>（8枚）</li>
+      <li><a href="#s5">第5章：土屋模型店〜藤吉撃破(藤吉の屋敷)</a>（36枚）</li>
+      <li><a href="#s6">第6章：ゴールド模型店〜リョウ撃破</a>（44枚）</li>
+      <li><a href="#s7">第7章：スピード模型店〜烈撃破(ミニ四駆タワー)</a>（54枚）</li>
+      <li><a href="#s8">第8章：佐上模型店〜烈撃破(2戦目)</a>（47枚）</li>
+      <li><a href="#s9">第9章：大神研究所〜Ｊ撃破</a>（47枚）</li>
+      <li><a href="#s10">第10章：トイランド〜カイ撃破(ミニ四駆タワー)</a>（61枚）</li>
+      <li><a href="#s11">第11章：大神学園〜学園滑走路(カイ)</a>（43枚）</li>
+      <li><a href="#s12">第12章：鍾乳洞〜レイ撃破</a>（34枚）</li>
+      <li><a href="#s13">第13章：最終決戦〜エンディング(豪)</a>（81枚）</li>
+    </ol>
+  </div>
+
+  <h2 class="chap" id="s1">第1章：オープニング〜まこと撃破<span class="tgt">目標 7:10</span></h2>
+  <div class="story-grid">
+    <figure><img src="images/rta/rta_001.png" alt="RTA紙芝居 第1章 シーン1" loading="lazy"><figcaption>#1</figcaption></figure>
+    <figure><img src="images/rta/rta_002.png" alt="RTA紙芝居 第1章 シーン2" loading="lazy"><figcaption>#2</figcaption></figure>
+    <figure><img src="images/rta/rta_003.png" alt="RTA紙芝居 第1章 シーン3" loading="lazy"><figcaption>#3</figcaption></figure>
+    <figure><img src="images/rta/rta_004.png" alt="RTA紙芝居 第1章 シーン4" loading="lazy"><figcaption>#4</figcaption></figure>
+    <figure><img src="images/rta/rta_005.png" alt="RTA紙芝居 第1章 シーン5" loading="lazy"><figcaption>#5</figcaption></figure>
+    <figure><img src="images/rta/rta_006.png" alt="RTA紙芝居 第1章 シーン6" loading="lazy"><figcaption>#6</figcaption></figure>
+    <figure><img src="images/rta/rta_007.png" alt="RTA紙芝居 第1章 シーン7" loading="lazy"><figcaption>#7</figcaption></figure>
+    <figure><img src="images/rta/rta_008.png" alt="RTA紙芝居 第1章 シーン8" loading="lazy"><figcaption>#8</figcaption></figure>
+    <figure><img src="images/rta/rta_009.png" alt="RTA紙芝居 第1章 シーン9" loading="lazy"><figcaption>#9</figcaption></figure>
+    <figure><img src="images/rta/rta_010.png" alt="RTA紙芝居 第1章 シーン10" loading="lazy"><figcaption>#10</figcaption></figure>
+    <figure><img src="images/rta/rta_011.png" alt="RTA紙芝居 第1章 シーン11" loading="lazy"><figcaption>#11</figcaption></figure>
+    <figure><img src="images/rta/rta_012.png" alt="RTA紙芝居 第1章 シーン12" loading="lazy"><figcaption>#12</figcaption></figure>
+    <figure><img src="images/rta/rta_013.png" alt="RTA紙芝居 第1章 シーン13" loading="lazy"><figcaption>#13</figcaption></figure>
+    <figure><img src="images/rta/rta_014.png" alt="RTA紙芝居 第1章 シーン14" loading="lazy"><figcaption>#14</figcaption></figure>
+    <figure><img src="images/rta/rta_015.png" alt="RTA紙芝居 第1章 シーン15" loading="lazy"><figcaption>#15</figcaption></figure>
+    <figure><img src="images/rta/rta_016.png" alt="RTA紙芝居 第1章 シーン16" loading="lazy"><figcaption>#16</figcaption></figure>
+    <figure><img src="images/rta/rta_017.png" alt="RTA紙芝居 第1章 シーン17" loading="lazy"><figcaption>#17</figcaption></figure>
+    <figure><img src="images/rta/rta_018.png" alt="RTA紙芝居 第1章 シーン18" loading="lazy"><figcaption>#18</figcaption></figure>
+    <figure><img src="images/rta/rta_019.png" alt="RTA紙芝居 第1章 シーン19" loading="lazy"><figcaption>#19</figcaption></figure>
+    <figure><img src="images/rta/rta_020.png" alt="RTA紙芝居 第1章 シーン20" loading="lazy"><figcaption>#20</figcaption></figure>
+    <figure><img src="images/rta/rta_021.png" alt="RTA紙芝居 第1章 シーン21" loading="lazy"><figcaption>#21</figcaption></figure>
+    <figure><img src="images/rta/rta_022.png" alt="RTA紙芝居 第1章 シーン22" loading="lazy"><figcaption>#22</figcaption></figure>
+    <figure><img src="images/rta/rta_023.png" alt="RTA紙芝居 第1章 シーン23" loading="lazy"><figcaption>#23</figcaption></figure>
+    <figure><img src="images/rta/rta_024.png" alt="RTA紙芝居 第1章 シーン24" loading="lazy"><figcaption>#24</figcaption></figure>
+    <figure><img src="images/rta/rta_025.png" alt="RTA紙芝居 第1章 シーン25" loading="lazy"><figcaption>#25</figcaption></figure>
+    <figure><img src="images/rta/rta_026.png" alt="RTA紙芝居 第1章 シーン26" loading="lazy"><figcaption>#26</figcaption></figure>
+    <figure><img src="images/rta/rta_027.png" alt="RTA紙芝居 第1章 シーン27" loading="lazy"><figcaption>#27</figcaption></figure>
+    <figure><img src="images/rta/rta_028.png" alt="RTA紙芝居 第1章 シーン28" loading="lazy"><figcaption>#28</figcaption></figure>
+    <figure><img src="images/rta/rta_029.png" alt="RTA紙芝居 第1章 シーン29" loading="lazy"><figcaption>#29</figcaption></figure>
+    <figure><img src="images/rta/rta_030.png" alt="RTA紙芝居 第1章 シーン30" loading="lazy"><figcaption>#30</figcaption></figure>
+    <figure><img src="images/rta/rta_031.png" alt="RTA紙芝居 第1章 シーン31" loading="lazy"><figcaption>#31</figcaption></figure>
+    <figure><img src="images/rta/rta_032.png" alt="RTA紙芝居 第1章 シーン32" loading="lazy"><figcaption>#32</figcaption></figure>
+    <figure><img src="images/rta/rta_033.png" alt="RTA紙芝居 第1章 シーン33" loading="lazy"><figcaption>#33</figcaption></figure>
+    <figure><img src="images/rta/rta_034.png" alt="RTA紙芝居 第1章 シーン34" loading="lazy"><figcaption>#34</figcaption></figure>
+    <figure><img src="images/rta/rta_035.png" alt="RTA紙芝居 第1章 シーン35" loading="lazy"><figcaption>#35</figcaption></figure>
+    <figure><img src="images/rta/rta_036.png" alt="RTA紙芝居 第1章 シーン36" loading="lazy"><figcaption>#36</figcaption></figure>
+    <figure><img src="images/rta/rta_037.png" alt="RTA紙芝居 第1章 シーン37" loading="lazy"><figcaption>#37</figcaption></figure>
+  </div>
+  <h2 class="chap" id="s2">第2章：JET模型店〜黒沢撃破<span class="tgt">目標 19:00</span></h2>
+  <div class="story-grid">
+    <figure><img src="images/rta/rta_038.png" alt="RTA紙芝居 第2章 シーン38" loading="lazy"><figcaption>#38</figcaption></figure>
+    <figure><img src="images/rta/rta_039.png" alt="RTA紙芝居 第2章 シーン39" loading="lazy"><figcaption>#39</figcaption></figure>
+    <figure><img src="images/rta/rta_040.png" alt="RTA紙芝居 第2章 シーン40" loading="lazy"><figcaption>#40</figcaption></figure>
+    <figure><img src="images/rta/rta_041.png" alt="RTA紙芝居 第2章 シーン41" loading="lazy"><figcaption>#41</figcaption></figure>
+    <figure><img src="images/rta/rta_042.png" alt="RTA紙芝居 第2章 シーン42" loading="lazy"><figcaption>#42</figcaption></figure>
+    <figure><img src="images/rta/rta_043.png" alt="RTA紙芝居 第2章 シーン43" loading="lazy"><figcaption>#43</figcaption></figure>
+    <figure><img src="images/rta/rta_044.png" alt="RTA紙芝居 第2章 シーン44" loading="lazy"><figcaption>#44</figcaption></figure>
+    <figure><img src="images/rta/rta_045.png" alt="RTA紙芝居 第2章 シーン45" loading="lazy"><figcaption>#45</figcaption></figure>
+    <figure><img src="images/rta/rta_046.png" alt="RTA紙芝居 第2章 シーン46" loading="lazy"><figcaption>#46</figcaption></figure>
+    <figure><img src="images/rta/rta_047.png" alt="RTA紙芝居 第2章 シーン47" loading="lazy"><figcaption>#47</figcaption></figure>
+    <figure><img src="images/rta/rta_048.png" alt="RTA紙芝居 第2章 シーン48" loading="lazy"><figcaption>#48</figcaption></figure>
+    <figure><img src="images/rta/rta_049.png" alt="RTA紙芝居 第2章 シーン49" loading="lazy"><figcaption>#49</figcaption></figure>
+    <figure><img src="images/rta/rta_050.png" alt="RTA紙芝居 第2章 シーン50" loading="lazy"><figcaption>#50</figcaption></figure>
+    <figure><img src="images/rta/rta_051.png" alt="RTA紙芝居 第2章 シーン51" loading="lazy"><figcaption>#51</figcaption></figure>
+    <figure><img src="images/rta/rta_052.png" alt="RTA紙芝居 第2章 シーン52" loading="lazy"><figcaption>#52</figcaption></figure>
+    <figure><img src="images/rta/rta_053.png" alt="RTA紙芝居 第2章 シーン53" loading="lazy"><figcaption>#53</figcaption></figure>
+    <figure><img src="images/rta/rta_054.png" alt="RTA紙芝居 第2章 シーン54" loading="lazy"><figcaption>#54</figcaption></figure>
+    <figure><img src="images/rta/rta_055.png" alt="RTA紙芝居 第2章 シーン55" loading="lazy"><figcaption>#55</figcaption></figure>
+    <figure><img src="images/rta/rta_056.png" alt="RTA紙芝居 第2章 シーン56" loading="lazy"><figcaption>#56</figcaption></figure>
+    <figure><img src="images/rta/rta_057.png" alt="RTA紙芝居 第2章 シーン57" loading="lazy"><figcaption>#57</figcaption></figure>
+    <figure><img src="images/rta/rta_058.png" alt="RTA紙芝居 第2章 シーン58" loading="lazy"><figcaption>#58</figcaption></figure>
+    <figure><img src="images/rta/rta_059.png" alt="RTA紙芝居 第2章 シーン59" loading="lazy"><figcaption>#59</figcaption></figure>
+    <figure><img src="images/rta/rta_060.png" alt="RTA紙芝居 第2章 シーン60" loading="lazy"><figcaption>#60</figcaption></figure>
+    <figure><img src="images/rta/rta_061.png" alt="RTA紙芝居 第2章 シーン61" loading="lazy"><figcaption>#61</figcaption></figure>
+    <figure><img src="images/rta/rta_062.png" alt="RTA紙芝居 第2章 シーン62" loading="lazy"><figcaption>#62</figcaption></figure>
+    <figure><img src="images/rta/rta_063.png" alt="RTA紙芝居 第2章 シーン63" loading="lazy"><figcaption>#63</figcaption></figure>
+    <figure><img src="images/rta/rta_064.png" alt="RTA紙芝居 第2章 シーン64" loading="lazy"><figcaption>#64</figcaption></figure>
+    <figure><img src="images/rta/rta_065.png" alt="RTA紙芝居 第2章 シーン65" loading="lazy"><figcaption>#65</figcaption></figure>
+    <figure><img src="images/rta/rta_066.png" alt="RTA紙芝居 第2章 シーン66" loading="lazy"><figcaption>#66</figcaption></figure>
+    <figure><img src="images/rta/rta_067.png" alt="RTA紙芝居 第2章 シーン67" loading="lazy"><figcaption>#67</figcaption></figure>
+    <figure><img src="images/rta/rta_068.png" alt="RTA紙芝居 第2章 シーン68" loading="lazy"><figcaption>#68</figcaption></figure>
+    <figure><img src="images/rta/rta_069.png" alt="RTA紙芝居 第2章 シーン69" loading="lazy"><figcaption>#69</figcaption></figure>
+  </div>
+  <h2 class="chap" id="s3">第3章：東京へ〜藤吉撃破(ミニ四駆タワー)<span class="tgt">目標 33:00</span></h2>
+  <div class="story-grid">
+    <figure><img src="images/rta/rta_070.png" alt="RTA紙芝居 第3章 シーン70" loading="lazy"><figcaption>#70</figcaption></figure>
+    <figure><img src="images/rta/rta_071.png" alt="RTA紙芝居 第3章 シーン71" loading="lazy"><figcaption>#71</figcaption></figure>
+    <figure><img src="images/rta/rta_072.png" alt="RTA紙芝居 第3章 シーン72" loading="lazy"><figcaption>#72</figcaption></figure>
+    <figure><img src="images/rta/rta_073.png" alt="RTA紙芝居 第3章 シーン73" loading="lazy"><figcaption>#73</figcaption></figure>
+    <figure><img src="images/rta/rta_074.png" alt="RTA紙芝居 第3章 シーン74" loading="lazy"><figcaption>#74</figcaption></figure>
+    <figure><img src="images/rta/rta_075.png" alt="RTA紙芝居 第3章 シーン75" loading="lazy"><figcaption>#75</figcaption></figure>
+    <figure><img src="images/rta/rta_076.png" alt="RTA紙芝居 第3章 シーン76" loading="lazy"><figcaption>#76</figcaption></figure>
+    <figure><img src="images/rta/rta_077.png" alt="RTA紙芝居 第3章 シーン77" loading="lazy"><figcaption>#77</figcaption></figure>
+    <figure><img src="images/rta/rta_078.png" alt="RTA紙芝居 第3章 シーン78" loading="lazy"><figcaption>#78</figcaption></figure>
+    <figure><img src="images/rta/rta_079.png" alt="RTA紙芝居 第3章 シーン79" loading="lazy"><figcaption>#79</figcaption></figure>
+    <figure><img src="images/rta/rta_080.png" alt="RTA紙芝居 第3章 シーン80" loading="lazy"><figcaption>#80</figcaption></figure>
+    <figure><img src="images/rta/rta_081.png" alt="RTA紙芝居 第3章 シーン81" loading="lazy"><figcaption>#81</figcaption></figure>
+    <figure><img src="images/rta/rta_082.png" alt="RTA紙芝居 第3章 シーン82" loading="lazy"><figcaption>#82</figcaption></figure>
+    <figure><img src="images/rta/rta_083.png" alt="RTA紙芝居 第3章 シーン83" loading="lazy"><figcaption>#83</figcaption></figure>
+    <figure><img src="images/rta/rta_084.png" alt="RTA紙芝居 第3章 シーン84" loading="lazy"><figcaption>#84</figcaption></figure>
+    <figure><img src="images/rta/rta_085.png" alt="RTA紙芝居 第3章 シーン85" loading="lazy"><figcaption>#85</figcaption></figure>
+    <figure><img src="images/rta/rta_086.png" alt="RTA紙芝居 第3章 シーン86" loading="lazy"><figcaption>#86</figcaption></figure>
+    <figure><img src="images/rta/rta_087.png" alt="RTA紙芝居 第3章 シーン87" loading="lazy"><figcaption>#87</figcaption></figure>
+    <figure><img src="images/rta/rta_088.png" alt="RTA紙芝居 第3章 シーン88" loading="lazy"><figcaption>#88</figcaption></figure>
+    <figure><img src="images/rta/rta_089.png" alt="RTA紙芝居 第3章 シーン89" loading="lazy"><figcaption>#89</figcaption></figure>
+    <figure><img src="images/rta/rta_090.png" alt="RTA紙芝居 第3章 シーン90" loading="lazy"><figcaption>#90</figcaption></figure>
+    <figure><img src="images/rta/rta_091.png" alt="RTA紙芝居 第3章 シーン91" loading="lazy"><figcaption>#91</figcaption></figure>
+    <figure><img src="images/rta/rta_092.png" alt="RTA紙芝居 第3章 シーン92" loading="lazy"><figcaption>#92</figcaption></figure>
+    <figure><img src="images/rta/rta_093.png" alt="RTA紙芝居 第3章 シーン93" loading="lazy"><figcaption>#93</figcaption></figure>
+    <figure><img src="images/rta/rta_094.png" alt="RTA紙芝居 第3章 シーン94" loading="lazy"><figcaption>#94</figcaption></figure>
+    <figure><img src="images/rta/rta_095.png" alt="RTA紙芝居 第3章 シーン95" loading="lazy"><figcaption>#95</figcaption></figure>
+    <figure><img src="images/rta/rta_096.png" alt="RTA紙芝居 第3章 シーン96" loading="lazy"><figcaption>#96</figcaption></figure>
+    <figure><img src="images/rta/rta_097.png" alt="RTA紙芝居 第3章 シーン97" loading="lazy"><figcaption>#97</figcaption></figure>
+    <figure><img src="images/rta/rta_098.png" alt="RTA紙芝居 第3章 シーン98" loading="lazy"><figcaption>#98</figcaption></figure>
+    <figure><img src="images/rta/rta_099.png" alt="RTA紙芝居 第3章 シーン99" loading="lazy"><figcaption>#99</figcaption></figure>
+    <figure><img src="images/rta/rta_100.png" alt="RTA紙芝居 第3章 シーン100" loading="lazy"><figcaption>#100</figcaption></figure>
+    <figure><img src="images/rta/rta_101.png" alt="RTA紙芝居 第3章 シーン101" loading="lazy"><figcaption>#101</figcaption></figure>
+    <figure><img src="images/rta/rta_102.png" alt="RTA紙芝居 第3章 シーン102" loading="lazy"><figcaption>#102</figcaption></figure>
+    <figure><img src="images/rta/rta_103.png" alt="RTA紙芝居 第3章 シーン103" loading="lazy"><figcaption>#103</figcaption></figure>
+    <figure><img src="images/rta/rta_104.png" alt="RTA紙芝居 第3章 シーン104" loading="lazy"><figcaption>#104</figcaption></figure>
+    <figure><img src="images/rta/rta_105.png" alt="RTA紙芝居 第3章 シーン105" loading="lazy"><figcaption>#105</figcaption></figure>
+    <figure><img src="images/rta/rta_106.png" alt="RTA紙芝居 第3章 シーン106" loading="lazy"><figcaption>#106</figcaption></figure>
+    <figure><img src="images/rta/rta_107.png" alt="RTA紙芝居 第3章 シーン107" loading="lazy"><figcaption>#107</figcaption></figure>
+    <figure><img src="images/rta/rta_108.png" alt="RTA紙芝居 第3章 シーン108" loading="lazy"><figcaption>#108</figcaption></figure>
+    <figure><img src="images/rta/rta_109.png" alt="RTA紙芝居 第3章 シーン109" loading="lazy"><figcaption>#109</figcaption></figure>
+    <figure><img src="images/rta/rta_110.png" alt="RTA紙芝居 第3章 シーン110" loading="lazy"><figcaption>#110</figcaption></figure>
+    <figure><img src="images/rta/rta_111.png" alt="RTA紙芝居 第3章 シーン111" loading="lazy"><figcaption>#111</figcaption></figure>
+    <figure><img src="images/rta/rta_112.png" alt="RTA紙芝居 第3章 シーン112" loading="lazy"><figcaption>#112</figcaption></figure>
+    <figure><img src="images/rta/rta_113.png" alt="RTA紙芝居 第3章 シーン113" loading="lazy"><figcaption>#113</figcaption></figure>
+    <figure><img src="images/rta/rta_114.png" alt="RTA紙芝居 第3章 シーン114" loading="lazy"><figcaption>#114</figcaption></figure>
+    <figure><img src="images/rta/rta_115.png" alt="RTA紙芝居 第3章 シーン115" loading="lazy"><figcaption>#115</figcaption></figure>
+    <figure><img src="images/rta/rta_116.png" alt="RTA紙芝居 第3章 シーン116" loading="lazy"><figcaption>#116</figcaption></figure>
+  </div>
+  <h2 class="chap" id="s4">第4章：土屋研究所〜鉄心撃破<span class="tgt">目標 35:30</span></h2>
+  <div class="story-grid">
+    <figure><img src="images/rta/rta_117.png" alt="RTA紙芝居 第4章 シーン117" loading="lazy"><figcaption>#117</figcaption></figure>
+    <figure><img src="images/rta/rta_118.png" alt="RTA紙芝居 第4章 シーン118" loading="lazy"><figcaption>#118</figcaption></figure>
+    <figure><img src="images/rta/rta_119.png" alt="RTA紙芝居 第4章 シーン119" loading="lazy"><figcaption>#119</figcaption></figure>
+    <figure><img src="images/rta/rta_120.png" alt="RTA紙芝居 第4章 シーン120" loading="lazy"><figcaption>#120</figcaption></figure>
+    <figure><img src="images/rta/rta_121.png" alt="RTA紙芝居 第4章 シーン121" loading="lazy"><figcaption>#121</figcaption></figure>
+    <figure><img src="images/rta/rta_122.png" alt="RTA紙芝居 第4章 シーン122" loading="lazy"><figcaption>#122</figcaption></figure>
+    <figure><img src="images/rta/rta_123.png" alt="RTA紙芝居 第4章 シーン123" loading="lazy"><figcaption>#123</figcaption></figure>
+    <figure><img src="images/rta/rta_124.png" alt="RTA紙芝居 第4章 シーン124" loading="lazy"><figcaption>#124</figcaption></figure>
+  </div>
+  <h2 class="chap" id="s5">第5章：土屋模型店〜藤吉撃破(藤吉の屋敷)<span class="tgt">目標 49:00</span></h2>
+  <div class="story-grid">
+    <figure><img src="images/rta/rta_125.png" alt="RTA紙芝居 第5章 シーン125" loading="lazy"><figcaption>#125</figcaption></figure>
+    <figure><img src="images/rta/rta_126.png" alt="RTA紙芝居 第5章 シーン126" loading="lazy"><figcaption>#126</figcaption></figure>
+    <figure><img src="images/rta/rta_127.png" alt="RTA紙芝居 第5章 シーン127" loading="lazy"><figcaption>#127</figcaption></figure>
+    <figure><img src="images/rta/rta_128.png" alt="RTA紙芝居 第5章 シーン128" loading="lazy"><figcaption>#128</figcaption></figure>
+    <figure><img src="images/rta/rta_129.png" alt="RTA紙芝居 第5章 シーン129" loading="lazy"><figcaption>#129</figcaption></figure>
+    <figure><img src="images/rta/rta_130.png" alt="RTA紙芝居 第5章 シーン130" loading="lazy"><figcaption>#130</figcaption></figure>
+    <figure><img src="images/rta/rta_131.png" alt="RTA紙芝居 第5章 シーン131" loading="lazy"><figcaption>#131</figcaption></figure>
+    <figure><img src="images/rta/rta_132.png" alt="RTA紙芝居 第5章 シーン132" loading="lazy"><figcaption>#132</figcaption></figure>
+    <figure><img src="images/rta/rta_133.png" alt="RTA紙芝居 第5章 シーン133" loading="lazy"><figcaption>#133</figcaption></figure>
+    <figure><img src="images/rta/rta_134.png" alt="RTA紙芝居 第5章 シーン134" loading="lazy"><figcaption>#134</figcaption></figure>
+    <figure><img src="images/rta/rta_135.png" alt="RTA紙芝居 第5章 シーン135" loading="lazy"><figcaption>#135</figcaption></figure>
+    <figure><img src="images/rta/rta_136.png" alt="RTA紙芝居 第5章 シーン136" loading="lazy"><figcaption>#136</figcaption></figure>
+    <figure><img src="images/rta/rta_137.png" alt="RTA紙芝居 第5章 シーン137" loading="lazy"><figcaption>#137</figcaption></figure>
+    <figure><img src="images/rta/rta_138.png" alt="RTA紙芝居 第5章 シーン138" loading="lazy"><figcaption>#138</figcaption></figure>
+    <figure><img src="images/rta/rta_139.png" alt="RTA紙芝居 第5章 シーン139" loading="lazy"><figcaption>#139</figcaption></figure>
+    <figure><img src="images/rta/rta_140.png" alt="RTA紙芝居 第5章 シーン140" loading="lazy"><figcaption>#140</figcaption></figure>
+    <figure><img src="images/rta/rta_141.png" alt="RTA紙芝居 第5章 シーン141" loading="lazy"><figcaption>#141</figcaption></figure>
+    <figure><img src="images/rta/rta_142.png" alt="RTA紙芝居 第5章 シーン142" loading="lazy"><figcaption>#142</figcaption></figure>
+    <figure><img src="images/rta/rta_143.png" alt="RTA紙芝居 第5章 シーン143" loading="lazy"><figcaption>#143</figcaption></figure>
+    <figure><img src="images/rta/rta_144.png" alt="RTA紙芝居 第5章 シーン144" loading="lazy"><figcaption>#144</figcaption></figure>
+    <figure><img src="images/rta/rta_145.png" alt="RTA紙芝居 第5章 シーン145" loading="lazy"><figcaption>#145</figcaption></figure>
+    <figure><img src="images/rta/rta_146.png" alt="RTA紙芝居 第5章 シーン146" loading="lazy"><figcaption>#146</figcaption></figure>
+    <figure><img src="images/rta/rta_147.png" alt="RTA紙芝居 第5章 シーン147" loading="lazy"><figcaption>#147</figcaption></figure>
+    <figure><img src="images/rta/rta_148.png" alt="RTA紙芝居 第5章 シーン148" loading="lazy"><figcaption>#148</figcaption></figure>
+    <figure><img src="images/rta/rta_149.png" alt="RTA紙芝居 第5章 シーン149" loading="lazy"><figcaption>#149</figcaption></figure>
+    <figure><img src="images/rta/rta_150.png" alt="RTA紙芝居 第5章 シーン150" loading="lazy"><figcaption>#150</figcaption></figure>
+    <figure><img src="images/rta/rta_151.png" alt="RTA紙芝居 第5章 シーン151" loading="lazy"><figcaption>#151</figcaption></figure>
+    <figure><img src="images/rta/rta_152.png" alt="RTA紙芝居 第5章 シーン152" loading="lazy"><figcaption>#152</figcaption></figure>
+    <figure><img src="images/rta/rta_153.png" alt="RTA紙芝居 第5章 シーン153" loading="lazy"><figcaption>#153</figcaption></figure>
+    <figure><img src="images/rta/rta_154.png" alt="RTA紙芝居 第5章 シーン154" loading="lazy"><figcaption>#154</figcaption></figure>
+    <figure><img src="images/rta/rta_155.png" alt="RTA紙芝居 第5章 シーン155" loading="lazy"><figcaption>#155</figcaption></figure>
+    <figure><img src="images/rta/rta_156.png" alt="RTA紙芝居 第5章 シーン156" loading="lazy"><figcaption>#156</figcaption></figure>
+    <figure><img src="images/rta/rta_157.png" alt="RTA紙芝居 第5章 シーン157" loading="lazy"><figcaption>#157</figcaption></figure>
+    <figure><img src="images/rta/rta_158.png" alt="RTA紙芝居 第5章 シーン158" loading="lazy"><figcaption>#158</figcaption></figure>
+    <figure><img src="images/rta/rta_159.png" alt="RTA紙芝居 第5章 シーン159" loading="lazy"><figcaption>#159</figcaption></figure>
+    <figure><img src="images/rta/rta_160.png" alt="RTA紙芝居 第5章 シーン160" loading="lazy"><figcaption>#160</figcaption></figure>
+  </div>
+  <h2 class="chap" id="s6">第6章：ゴールド模型店〜リョウ撃破<span class="tgt">目標 1:05:00</span></h2>
+  <div class="story-grid">
+    <figure><img src="images/rta/rta_161.png" alt="RTA紙芝居 第6章 シーン161" loading="lazy"><figcaption>#161</figcaption></figure>
+    <figure><img src="images/rta/rta_162.png" alt="RTA紙芝居 第6章 シーン162" loading="lazy"><figcaption>#162</figcaption></figure>
+    <figure><img src="images/rta/rta_163.png" alt="RTA紙芝居 第6章 シーン163" loading="lazy"><figcaption>#163</figcaption></figure>
+    <figure><img src="images/rta/rta_164.png" alt="RTA紙芝居 第6章 シーン164" loading="lazy"><figcaption>#164</figcaption></figure>
+    <figure><img src="images/rta/rta_165.png" alt="RTA紙芝居 第6章 シーン165" loading="lazy"><figcaption>#165</figcaption></figure>
+    <figure><img src="images/rta/rta_166.png" alt="RTA紙芝居 第6章 シーン166" loading="lazy"><figcaption>#166</figcaption></figure>
+    <figure><img src="images/rta/rta_167.png" alt="RTA紙芝居 第6章 シーン167" loading="lazy"><figcaption>#167</figcaption></figure>
+    <figure><img src="images/rta/rta_168.png" alt="RTA紙芝居 第6章 シーン168" loading="lazy"><figcaption>#168</figcaption></figure>
+    <figure><img src="images/rta/rta_169.png" alt="RTA紙芝居 第6章 シーン169" loading="lazy"><figcaption>#169</figcaption></figure>
+    <figure><img src="images/rta/rta_170.png" alt="RTA紙芝居 第6章 シーン170" loading="lazy"><figcaption>#170</figcaption></figure>
+    <figure><img src="images/rta/rta_171.png" alt="RTA紙芝居 第6章 シーン171" loading="lazy"><figcaption>#171</figcaption></figure>
+    <figure><img src="images/rta/rta_172.png" alt="RTA紙芝居 第6章 シーン172" loading="lazy"><figcaption>#172</figcaption></figure>
+    <figure><img src="images/rta/rta_173.png" alt="RTA紙芝居 第6章 シーン173" loading="lazy"><figcaption>#173</figcaption></figure>
+    <figure><img src="images/rta/rta_174.png" alt="RTA紙芝居 第6章 シーン174" loading="lazy"><figcaption>#174</figcaption></figure>
+    <figure><img src="images/rta/rta_175.png" alt="RTA紙芝居 第6章 シーン175" loading="lazy"><figcaption>#175</figcaption></figure>
+    <figure><img src="images/rta/rta_176.png" alt="RTA紙芝居 第6章 シーン176" loading="lazy"><figcaption>#176</figcaption></figure>
+    <figure><img src="images/rta/rta_177.png" alt="RTA紙芝居 第6章 シーン177" loading="lazy"><figcaption>#177</figcaption></figure>
+    <figure><img src="images/rta/rta_178.png" alt="RTA紙芝居 第6章 シーン178" loading="lazy"><figcaption>#178</figcaption></figure>
+    <figure><img src="images/rta/rta_179.png" alt="RTA紙芝居 第6章 シーン179" loading="lazy"><figcaption>#179</figcaption></figure>
+    <figure><img src="images/rta/rta_180.png" alt="RTA紙芝居 第6章 シーン180" loading="lazy"><figcaption>#180</figcaption></figure>
+    <figure><img src="images/rta/rta_181.png" alt="RTA紙芝居 第6章 シーン181" loading="lazy"><figcaption>#181</figcaption></figure>
+    <figure><img src="images/rta/rta_182.png" alt="RTA紙芝居 第6章 シーン182" loading="lazy"><figcaption>#182</figcaption></figure>
+    <figure><img src="images/rta/rta_183.png" alt="RTA紙芝居 第6章 シーン183" loading="lazy"><figcaption>#183</figcaption></figure>
+    <figure><img src="images/rta/rta_184.png" alt="RTA紙芝居 第6章 シーン184" loading="lazy"><figcaption>#184</figcaption></figure>
+    <figure><img src="images/rta/rta_185.png" alt="RTA紙芝居 第6章 シーン185" loading="lazy"><figcaption>#185</figcaption></figure>
+    <figure><img src="images/rta/rta_186.png" alt="RTA紙芝居 第6章 シーン186" loading="lazy"><figcaption>#186</figcaption></figure>
+    <figure><img src="images/rta/rta_187.png" alt="RTA紙芝居 第6章 シーン187" loading="lazy"><figcaption>#187</figcaption></figure>
+    <figure><img src="images/rta/rta_188.png" alt="RTA紙芝居 第6章 シーン188" loading="lazy"><figcaption>#188</figcaption></figure>
+    <figure><img src="images/rta/rta_189.png" alt="RTA紙芝居 第6章 シーン189" loading="lazy"><figcaption>#189</figcaption></figure>
+    <figure><img src="images/rta/rta_190.png" alt="RTA紙芝居 第6章 シーン190" loading="lazy"><figcaption>#190</figcaption></figure>
+    <figure><img src="images/rta/rta_191.png" alt="RTA紙芝居 第6章 シーン191" loading="lazy"><figcaption>#191</figcaption></figure>
+    <figure><img src="images/rta/rta_192.png" alt="RTA紙芝居 第6章 シーン192" loading="lazy"><figcaption>#192</figcaption></figure>
+    <figure><img src="images/rta/rta_193.png" alt="RTA紙芝居 第6章 シーン193" loading="lazy"><figcaption>#193</figcaption></figure>
+    <figure><img src="images/rta/rta_194.png" alt="RTA紙芝居 第6章 シーン194" loading="lazy"><figcaption>#194</figcaption></figure>
+    <figure><img src="images/rta/rta_195.png" alt="RTA紙芝居 第6章 シーン195" loading="lazy"><figcaption>#195</figcaption></figure>
+    <figure><img src="images/rta/rta_196.png" alt="RTA紙芝居 第6章 シーン196" loading="lazy"><figcaption>#196</figcaption></figure>
+    <figure><img src="images/rta/rta_197.png" alt="RTA紙芝居 第6章 シーン197" loading="lazy"><figcaption>#197</figcaption></figure>
+    <figure><img src="images/rta/rta_198.png" alt="RTA紙芝居 第6章 シーン198" loading="lazy"><figcaption>#198</figcaption></figure>
+    <figure><img src="images/rta/rta_199.png" alt="RTA紙芝居 第6章 シーン199" loading="lazy"><figcaption>#199</figcaption></figure>
+    <figure><img src="images/rta/rta_200.png" alt="RTA紙芝居 第6章 シーン200" loading="lazy"><figcaption>#200</figcaption></figure>
+    <figure><img src="images/rta/rta_201.png" alt="RTA紙芝居 第6章 シーン201" loading="lazy"><figcaption>#201</figcaption></figure>
+    <figure><img src="images/rta/rta_202.png" alt="RTA紙芝居 第6章 シーン202" loading="lazy"><figcaption>#202</figcaption></figure>
+    <figure><img src="images/rta/rta_203.png" alt="RTA紙芝居 第6章 シーン203" loading="lazy"><figcaption>#203</figcaption></figure>
+    <figure><img src="images/rta/rta_204.png" alt="RTA紙芝居 第6章 シーン204" loading="lazy"><figcaption>#204</figcaption></figure>
+  </div>
+  <h2 class="chap" id="s7">第7章：スピード模型店〜烈撃破(ミニ四駆タワー)<span class="tgt">目標 1:21:30</span></h2>
+  <div class="story-grid">
+    <figure><img src="images/rta/rta_205.png" alt="RTA紙芝居 第7章 シーン205" loading="lazy"><figcaption>#205</figcaption></figure>
+    <figure><img src="images/rta/rta_206.png" alt="RTA紙芝居 第7章 シーン206" loading="lazy"><figcaption>#206</figcaption></figure>
+    <figure><img src="images/rta/rta_207.png" alt="RTA紙芝居 第7章 シーン207" loading="lazy"><figcaption>#207</figcaption></figure>
+    <figure><img src="images/rta/rta_208.png" alt="RTA紙芝居 第7章 シーン208" loading="lazy"><figcaption>#208</figcaption></figure>
+    <figure><img src="images/rta/rta_209.png" alt="RTA紙芝居 第7章 シーン209" loading="lazy"><figcaption>#209</figcaption></figure>
+    <figure><img src="images/rta/rta_210.png" alt="RTA紙芝居 第7章 シーン210" loading="lazy"><figcaption>#210</figcaption></figure>
+    <figure><img src="images/rta/rta_211.png" alt="RTA紙芝居 第7章 シーン211" loading="lazy"><figcaption>#211</figcaption></figure>
+    <figure><img src="images/rta/rta_212.png" alt="RTA紙芝居 第7章 シーン212" loading="lazy"><figcaption>#212</figcaption></figure>
+    <figure><img src="images/rta/rta_213.png" alt="RTA紙芝居 第7章 シーン213" loading="lazy"><figcaption>#213</figcaption></figure>
+    <figure><img src="images/rta/rta_214.png" alt="RTA紙芝居 第7章 シーン214" loading="lazy"><figcaption>#214</figcaption></figure>
+    <figure><img src="images/rta/rta_215.png" alt="RTA紙芝居 第7章 シーン215" loading="lazy"><figcaption>#215</figcaption></figure>
+    <figure><img src="images/rta/rta_216.png" alt="RTA紙芝居 第7章 シーン216" loading="lazy"><figcaption>#216</figcaption></figure>
+    <figure><img src="images/rta/rta_217.png" alt="RTA紙芝居 第7章 シーン217" loading="lazy"><figcaption>#217</figcaption></figure>
+    <figure><img src="images/rta/rta_218.png" alt="RTA紙芝居 第7章 シーン218" loading="lazy"><figcaption>#218</figcaption></figure>
+    <figure><img src="images/rta/rta_219.png" alt="RTA紙芝居 第7章 シーン219" loading="lazy"><figcaption>#219</figcaption></figure>
+    <figure><img src="images/rta/rta_220.png" alt="RTA紙芝居 第7章 シーン220" loading="lazy"><figcaption>#220</figcaption></figure>
+    <figure><img src="images/rta/rta_221.png" alt="RTA紙芝居 第7章 シーン221" loading="lazy"><figcaption>#221</figcaption></figure>
+    <figure><img src="images/rta/rta_222.png" alt="RTA紙芝居 第7章 シーン222" loading="lazy"><figcaption>#222</figcaption></figure>
+    <figure><img src="images/rta/rta_223.png" alt="RTA紙芝居 第7章 シーン223" loading="lazy"><figcaption>#223</figcaption></figure>
+    <figure><img src="images/rta/rta_224.png" alt="RTA紙芝居 第7章 シーン224" loading="lazy"><figcaption>#224</figcaption></figure>
+    <figure><img src="images/rta/rta_225.png" alt="RTA紙芝居 第7章 シーン225" loading="lazy"><figcaption>#225</figcaption></figure>
+    <figure><img src="images/rta/rta_226.png" alt="RTA紙芝居 第7章 シーン226" loading="lazy"><figcaption>#226</figcaption></figure>
+    <figure><img src="images/rta/rta_227.png" alt="RTA紙芝居 第7章 シーン227" loading="lazy"><figcaption>#227</figcaption></figure>
+    <figure><img src="images/rta/rta_228.png" alt="RTA紙芝居 第7章 シーン228" loading="lazy"><figcaption>#228</figcaption></figure>
+    <figure><img src="images/rta/rta_229.png" alt="RTA紙芝居 第7章 シーン229" loading="lazy"><figcaption>#229</figcaption></figure>
+    <figure><img src="images/rta/rta_230.png" alt="RTA紙芝居 第7章 シーン230" loading="lazy"><figcaption>#230</figcaption></figure>
+    <figure><img src="images/rta/rta_231.png" alt="RTA紙芝居 第7章 シーン231" loading="lazy"><figcaption>#231</figcaption></figure>
+    <figure><img src="images/rta/rta_232.png" alt="RTA紙芝居 第7章 シーン232" loading="lazy"><figcaption>#232</figcaption></figure>
+    <figure><img src="images/rta/rta_233.png" alt="RTA紙芝居 第7章 シーン233" loading="lazy"><figcaption>#233</figcaption></figure>
+    <figure><img src="images/rta/rta_234.png" alt="RTA紙芝居 第7章 シーン234" loading="lazy"><figcaption>#234</figcaption></figure>
+    <figure><img src="images/rta/rta_235.png" alt="RTA紙芝居 第7章 シーン235" loading="lazy"><figcaption>#235</figcaption></figure>
+    <figure><img src="images/rta/rta_236.png" alt="RTA紙芝居 第7章 シーン236" loading="lazy"><figcaption>#236</figcaption></figure>
+    <figure><img src="images/rta/rta_237.png" alt="RTA紙芝居 第7章 シーン237" loading="lazy"><figcaption>#237</figcaption></figure>
+    <figure><img src="images/rta/rta_238.png" alt="RTA紙芝居 第7章 シーン238" loading="lazy"><figcaption>#238</figcaption></figure>
+    <figure><img src="images/rta/rta_239.png" alt="RTA紙芝居 第7章 シーン239" loading="lazy"><figcaption>#239</figcaption></figure>
+    <figure><img src="images/rta/rta_240.png" alt="RTA紙芝居 第7章 シーン240" loading="lazy"><figcaption>#240</figcaption></figure>
+    <figure><img src="images/rta/rta_241.png" alt="RTA紙芝居 第7章 シーン241" loading="lazy"><figcaption>#241</figcaption></figure>
+    <figure><img src="images/rta/rta_242.png" alt="RTA紙芝居 第7章 シーン242" loading="lazy"><figcaption>#242</figcaption></figure>
+    <figure><img src="images/rta/rta_243.png" alt="RTA紙芝居 第7章 シーン243" loading="lazy"><figcaption>#243</figcaption></figure>
+    <figure><img src="images/rta/rta_244.png" alt="RTA紙芝居 第7章 シーン244" loading="lazy"><figcaption>#244</figcaption></figure>
+    <figure><img src="images/rta/rta_245.png" alt="RTA紙芝居 第7章 シーン245" loading="lazy"><figcaption>#245</figcaption></figure>
+    <figure><img src="images/rta/rta_246.png" alt="RTA紙芝居 第7章 シーン246" loading="lazy"><figcaption>#246</figcaption></figure>
+    <figure><img src="images/rta/rta_247.png" alt="RTA紙芝居 第7章 シーン247" loading="lazy"><figcaption>#247</figcaption></figure>
+    <figure><img src="images/rta/rta_248.png" alt="RTA紙芝居 第7章 シーン248" loading="lazy"><figcaption>#248</figcaption></figure>
+    <figure><img src="images/rta/rta_249.png" alt="RTA紙芝居 第7章 シーン249" loading="lazy"><figcaption>#249</figcaption></figure>
+    <figure><img src="images/rta/rta_250.png" alt="RTA紙芝居 第7章 シーン250" loading="lazy"><figcaption>#250</figcaption></figure>
+    <figure><img src="images/rta/rta_251.png" alt="RTA紙芝居 第7章 シーン251" loading="lazy"><figcaption>#251</figcaption></figure>
+    <figure><img src="images/rta/rta_252.png" alt="RTA紙芝居 第7章 シーン252" loading="lazy"><figcaption>#252</figcaption></figure>
+    <figure><img src="images/rta/rta_253.png" alt="RTA紙芝居 第7章 シーン253" loading="lazy"><figcaption>#253</figcaption></figure>
+    <figure><img src="images/rta/rta_254.png" alt="RTA紙芝居 第7章 シーン254" loading="lazy"><figcaption>#254</figcaption></figure>
+    <figure><img src="images/rta/rta_255.png" alt="RTA紙芝居 第7章 シーン255" loading="lazy"><figcaption>#255</figcaption></figure>
+    <figure><img src="images/rta/rta_256.png" alt="RTA紙芝居 第7章 シーン256" loading="lazy"><figcaption>#256</figcaption></figure>
+    <figure><img src="images/rta/rta_257.png" alt="RTA紙芝居 第7章 シーン257" loading="lazy"><figcaption>#257</figcaption></figure>
+    <figure><img src="images/rta/rta_258.png" alt="RTA紙芝居 第7章 シーン258" loading="lazy"><figcaption>#258</figcaption></figure>
+  </div>
+  <h2 class="chap" id="s8">第8章：佐上模型店〜烈撃破(2戦目)<span class="tgt">目標 1:35:30</span></h2>
+  <div class="story-grid">
+    <figure><img src="images/rta/rta_259.png" alt="RTA紙芝居 第8章 シーン259" loading="lazy"><figcaption>#259</figcaption></figure>
+    <figure><img src="images/rta/rta_260.png" alt="RTA紙芝居 第8章 シーン260" loading="lazy"><figcaption>#260</figcaption></figure>
+    <figure><img src="images/rta/rta_261.png" alt="RTA紙芝居 第8章 シーン261" loading="lazy"><figcaption>#261</figcaption></figure>
+    <figure><img src="images/rta/rta_262.png" alt="RTA紙芝居 第8章 シーン262" loading="lazy"><figcaption>#262</figcaption></figure>
+    <figure><img src="images/rta/rta_263.png" alt="RTA紙芝居 第8章 シーン263" loading="lazy"><figcaption>#263</figcaption></figure>
+    <figure><img src="images/rta/rta_264.png" alt="RTA紙芝居 第8章 シーン264" loading="lazy"><figcaption>#264</figcaption></figure>
+    <figure><img src="images/rta/rta_265.png" alt="RTA紙芝居 第8章 シーン265" loading="lazy"><figcaption>#265</figcaption></figure>
+    <figure><img src="images/rta/rta_266.png" alt="RTA紙芝居 第8章 シーン266" loading="lazy"><figcaption>#266</figcaption></figure>
+    <figure><img src="images/rta/rta_267.png" alt="RTA紙芝居 第8章 シーン267" loading="lazy"><figcaption>#267</figcaption></figure>
+    <figure><img src="images/rta/rta_268.png" alt="RTA紙芝居 第8章 シーン268" loading="lazy"><figcaption>#268</figcaption></figure>
+    <figure><img src="images/rta/rta_269.png" alt="RTA紙芝居 第8章 シーン269" loading="lazy"><figcaption>#269</figcaption></figure>
+    <figure><img src="images/rta/rta_270.png" alt="RTA紙芝居 第8章 シーン270" loading="lazy"><figcaption>#270</figcaption></figure>
+    <figure><img src="images/rta/rta_271.png" alt="RTA紙芝居 第8章 シーン271" loading="lazy"><figcaption>#271</figcaption></figure>
+    <figure><img src="images/rta/rta_272.png" alt="RTA紙芝居 第8章 シーン272" loading="lazy"><figcaption>#272</figcaption></figure>
+    <figure><img src="images/rta/rta_273.png" alt="RTA紙芝居 第8章 シーン273" loading="lazy"><figcaption>#273</figcaption></figure>
+    <figure><img src="images/rta/rta_274.png" alt="RTA紙芝居 第8章 シーン274" loading="lazy"><figcaption>#274</figcaption></figure>
+    <figure><img src="images/rta/rta_275.png" alt="RTA紙芝居 第8章 シーン275" loading="lazy"><figcaption>#275</figcaption></figure>
+    <figure><img src="images/rta/rta_276.png" alt="RTA紙芝居 第8章 シーン276" loading="lazy"><figcaption>#276</figcaption></figure>
+    <figure><img src="images/rta/rta_277.png" alt="RTA紙芝居 第8章 シーン277" loading="lazy"><figcaption>#277</figcaption></figure>
+    <figure><img src="images/rta/rta_278.png" alt="RTA紙芝居 第8章 シーン278" loading="lazy"><figcaption>#278</figcaption></figure>
+    <figure><img src="images/rta/rta_279.png" alt="RTA紙芝居 第8章 シーン279" loading="lazy"><figcaption>#279</figcaption></figure>
+    <figure><img src="images/rta/rta_280.png" alt="RTA紙芝居 第8章 シーン280" loading="lazy"><figcaption>#280</figcaption></figure>
+    <figure><img src="images/rta/rta_281.png" alt="RTA紙芝居 第8章 シーン281" loading="lazy"><figcaption>#281</figcaption></figure>
+    <figure><img src="images/rta/rta_282.png" alt="RTA紙芝居 第8章 シーン282" loading="lazy"><figcaption>#282</figcaption></figure>
+    <figure><img src="images/rta/rta_283.png" alt="RTA紙芝居 第8章 シーン283" loading="lazy"><figcaption>#283</figcaption></figure>
+    <figure><img src="images/rta/rta_284.png" alt="RTA紙芝居 第8章 シーン284" loading="lazy"><figcaption>#284</figcaption></figure>
+    <figure><img src="images/rta/rta_285.png" alt="RTA紙芝居 第8章 シーン285" loading="lazy"><figcaption>#285</figcaption></figure>
+    <figure><img src="images/rta/rta_286.png" alt="RTA紙芝居 第8章 シーン286" loading="lazy"><figcaption>#286</figcaption></figure>
+    <figure><img src="images/rta/rta_287.png" alt="RTA紙芝居 第8章 シーン287" loading="lazy"><figcaption>#287</figcaption></figure>
+    <figure><img src="images/rta/rta_288.png" alt="RTA紙芝居 第8章 シーン288" loading="lazy"><figcaption>#288</figcaption></figure>
+    <figure><img src="images/rta/rta_289.png" alt="RTA紙芝居 第8章 シーン289" loading="lazy"><figcaption>#289</figcaption></figure>
+    <figure><img src="images/rta/rta_290.png" alt="RTA紙芝居 第8章 シーン290" loading="lazy"><figcaption>#290</figcaption></figure>
+    <figure><img src="images/rta/rta_291.png" alt="RTA紙芝居 第8章 シーン291" loading="lazy"><figcaption>#291</figcaption></figure>
+    <figure><img src="images/rta/rta_292.png" alt="RTA紙芝居 第8章 シーン292" loading="lazy"><figcaption>#292</figcaption></figure>
+    <figure><img src="images/rta/rta_293.png" alt="RTA紙芝居 第8章 シーン293" loading="lazy"><figcaption>#293</figcaption></figure>
+    <figure><img src="images/rta/rta_294.png" alt="RTA紙芝居 第8章 シーン294" loading="lazy"><figcaption>#294</figcaption></figure>
+    <figure><img src="images/rta/rta_295.png" alt="RTA紙芝居 第8章 シーン295" loading="lazy"><figcaption>#295</figcaption></figure>
+    <figure><img src="images/rta/rta_296.png" alt="RTA紙芝居 第8章 シーン296" loading="lazy"><figcaption>#296</figcaption></figure>
+    <figure><img src="images/rta/rta_297.png" alt="RTA紙芝居 第8章 シーン297" loading="lazy"><figcaption>#297</figcaption></figure>
+    <figure><img src="images/rta/rta_298.png" alt="RTA紙芝居 第8章 シーン298" loading="lazy"><figcaption>#298</figcaption></figure>
+    <figure><img src="images/rta/rta_299.png" alt="RTA紙芝居 第8章 シーン299" loading="lazy"><figcaption>#299</figcaption></figure>
+    <figure><img src="images/rta/rta_300.png" alt="RTA紙芝居 第8章 シーン300" loading="lazy"><figcaption>#300</figcaption></figure>
+    <figure><img src="images/rta/rta_301.png" alt="RTA紙芝居 第8章 シーン301" loading="lazy"><figcaption>#301</figcaption></figure>
+    <figure><img src="images/rta/rta_302.png" alt="RTA紙芝居 第8章 シーン302" loading="lazy"><figcaption>#302</figcaption></figure>
+    <figure><img src="images/rta/rta_303.png" alt="RTA紙芝居 第8章 シーン303" loading="lazy"><figcaption>#303</figcaption></figure>
+    <figure><img src="images/rta/rta_304.png" alt="RTA紙芝居 第8章 シーン304" loading="lazy"><figcaption>#304</figcaption></figure>
+    <figure><img src="images/rta/rta_305.png" alt="RTA紙芝居 第8章 シーン305" loading="lazy"><figcaption>#305</figcaption></figure>
+  </div>
+  <h2 class="chap" id="s9">第9章：大神研究所〜Ｊ撃破<span class="tgt">目標 1:51:00</span></h2>
+  <div class="story-grid">
+    <figure><img src="images/rta/rta_306.png" alt="RTA紙芝居 第9章 シーン306" loading="lazy"><figcaption>#306</figcaption></figure>
+    <figure><img src="images/rta/rta_307.png" alt="RTA紙芝居 第9章 シーン307" loading="lazy"><figcaption>#307</figcaption></figure>
+    <figure><img src="images/rta/rta_308.png" alt="RTA紙芝居 第9章 シーン308" loading="lazy"><figcaption>#308</figcaption></figure>
+    <figure><img src="images/rta/rta_309.png" alt="RTA紙芝居 第9章 シーン309" loading="lazy"><figcaption>#309</figcaption></figure>
+    <figure><img src="images/rta/rta_310.png" alt="RTA紙芝居 第9章 シーン310" loading="lazy"><figcaption>#310</figcaption></figure>
+    <figure><img src="images/rta/rta_311.png" alt="RTA紙芝居 第9章 シーン311" loading="lazy"><figcaption>#311</figcaption></figure>
+    <figure><img src="images/rta/rta_312.png" alt="RTA紙芝居 第9章 シーン312" loading="lazy"><figcaption>#312</figcaption></figure>
+    <figure><img src="images/rta/rta_313.png" alt="RTA紙芝居 第9章 シーン313" loading="lazy"><figcaption>#313</figcaption></figure>
+    <figure><img src="images/rta/rta_314.png" alt="RTA紙芝居 第9章 シーン314" loading="lazy"><figcaption>#314</figcaption></figure>
+    <figure><img src="images/rta/rta_315.png" alt="RTA紙芝居 第9章 シーン315" loading="lazy"><figcaption>#315</figcaption></figure>
+    <figure><img src="images/rta/rta_316.png" alt="RTA紙芝居 第9章 シーン316" loading="lazy"><figcaption>#316</figcaption></figure>
+    <figure><img src="images/rta/rta_317.png" alt="RTA紙芝居 第9章 シーン317" loading="lazy"><figcaption>#317</figcaption></figure>
+    <figure><img src="images/rta/rta_318.png" alt="RTA紙芝居 第9章 シーン318" loading="lazy"><figcaption>#318</figcaption></figure>
+    <figure><img src="images/rta/rta_319.png" alt="RTA紙芝居 第9章 シーン319" loading="lazy"><figcaption>#319</figcaption></figure>
+    <figure><img src="images/rta/rta_320.png" alt="RTA紙芝居 第9章 シーン320" loading="lazy"><figcaption>#320</figcaption></figure>
+    <figure><img src="images/rta/rta_321.png" alt="RTA紙芝居 第9章 シーン321" loading="lazy"><figcaption>#321</figcaption></figure>
+    <figure><img src="images/rta/rta_322.png" alt="RTA紙芝居 第9章 シーン322" loading="lazy"><figcaption>#322</figcaption></figure>
+    <figure><img src="images/rta/rta_323.png" alt="RTA紙芝居 第9章 シーン323" loading="lazy"><figcaption>#323</figcaption></figure>
+    <figure><img src="images/rta/rta_324.png" alt="RTA紙芝居 第9章 シーン324" loading="lazy"><figcaption>#324</figcaption></figure>
+    <figure><img src="images/rta/rta_325.png" alt="RTA紙芝居 第9章 シーン325" loading="lazy"><figcaption>#325</figcaption></figure>
+    <figure><img src="images/rta/rta_326.png" alt="RTA紙芝居 第9章 シーン326" loading="lazy"><figcaption>#326</figcaption></figure>
+    <figure><img src="images/rta/rta_327.png" alt="RTA紙芝居 第9章 シーン327" loading="lazy"><figcaption>#327</figcaption></figure>
+    <figure><img src="images/rta/rta_328.png" alt="RTA紙芝居 第9章 シーン328" loading="lazy"><figcaption>#328</figcaption></figure>
+    <figure><img src="images/rta/rta_329.png" alt="RTA紙芝居 第9章 シーン329" loading="lazy"><figcaption>#329</figcaption></figure>
+    <figure><img src="images/rta/rta_330.png" alt="RTA紙芝居 第9章 シーン330" loading="lazy"><figcaption>#330</figcaption></figure>
+    <figure><img src="images/rta/rta_331.png" alt="RTA紙芝居 第9章 シーン331" loading="lazy"><figcaption>#331</figcaption></figure>
+    <figure><img src="images/rta/rta_332.png" alt="RTA紙芝居 第9章 シーン332" loading="lazy"><figcaption>#332</figcaption></figure>
+    <figure><img src="images/rta/rta_333.png" alt="RTA紙芝居 第9章 シーン333" loading="lazy"><figcaption>#333</figcaption></figure>
+    <figure><img src="images/rta/rta_334.png" alt="RTA紙芝居 第9章 シーン334" loading="lazy"><figcaption>#334</figcaption></figure>
+    <figure><img src="images/rta/rta_335.png" alt="RTA紙芝居 第9章 シーン335" loading="lazy"><figcaption>#335</figcaption></figure>
+    <figure><img src="images/rta/rta_336.png" alt="RTA紙芝居 第9章 シーン336" loading="lazy"><figcaption>#336</figcaption></figure>
+    <figure><img src="images/rta/rta_337.png" alt="RTA紙芝居 第9章 シーン337" loading="lazy"><figcaption>#337</figcaption></figure>
+    <figure><img src="images/rta/rta_338.png" alt="RTA紙芝居 第9章 シーン338" loading="lazy"><figcaption>#338</figcaption></figure>
+    <figure><img src="images/rta/rta_339.png" alt="RTA紙芝居 第9章 シーン339" loading="lazy"><figcaption>#339</figcaption></figure>
+    <figure><img src="images/rta/rta_340.png" alt="RTA紙芝居 第9章 シーン340" loading="lazy"><figcaption>#340</figcaption></figure>
+    <figure><img src="images/rta/rta_341.png" alt="RTA紙芝居 第9章 シーン341" loading="lazy"><figcaption>#341</figcaption></figure>
+    <figure><img src="images/rta/rta_342.png" alt="RTA紙芝居 第9章 シーン342" loading="lazy"><figcaption>#342</figcaption></figure>
+    <figure><img src="images/rta/rta_343.png" alt="RTA紙芝居 第9章 シーン343" loading="lazy"><figcaption>#343</figcaption></figure>
+    <figure><img src="images/rta/rta_344.png" alt="RTA紙芝居 第9章 シーン344" loading="lazy"><figcaption>#344</figcaption></figure>
+    <figure><img src="images/rta/rta_345.png" alt="RTA紙芝居 第9章 シーン345" loading="lazy"><figcaption>#345</figcaption></figure>
+    <figure><img src="images/rta/rta_346.png" alt="RTA紙芝居 第9章 シーン346" loading="lazy"><figcaption>#346</figcaption></figure>
+    <figure><img src="images/rta/rta_347.png" alt="RTA紙芝居 第9章 シーン347" loading="lazy"><figcaption>#347</figcaption></figure>
+    <figure><img src="images/rta/rta_348.png" alt="RTA紙芝居 第9章 シーン348" loading="lazy"><figcaption>#348</figcaption></figure>
+    <figure><img src="images/rta/rta_349.png" alt="RTA紙芝居 第9章 シーン349" loading="lazy"><figcaption>#349</figcaption></figure>
+    <figure><img src="images/rta/rta_350.png" alt="RTA紙芝居 第9章 シーン350" loading="lazy"><figcaption>#350</figcaption></figure>
+    <figure><img src="images/rta/rta_351.png" alt="RTA紙芝居 第9章 シーン351" loading="lazy"><figcaption>#351</figcaption></figure>
+    <figure><img src="images/rta/rta_352.png" alt="RTA紙芝居 第9章 シーン352" loading="lazy"><figcaption>#352</figcaption></figure>
+  </div>
+  <h2 class="chap" id="s10">第10章：トイランド〜カイ撃破(ミニ四駆タワー)<span class="tgt">目標 2:11:00</span></h2>
+  <div class="story-grid">
+    <figure><img src="images/rta/rta_353.png" alt="RTA紙芝居 第10章 シーン353" loading="lazy"><figcaption>#353</figcaption></figure>
+    <figure><img src="images/rta/rta_354.png" alt="RTA紙芝居 第10章 シーン354" loading="lazy"><figcaption>#354</figcaption></figure>
+    <figure><img src="images/rta/rta_355.png" alt="RTA紙芝居 第10章 シーン355" loading="lazy"><figcaption>#355</figcaption></figure>
+    <figure><img src="images/rta/rta_356.png" alt="RTA紙芝居 第10章 シーン356" loading="lazy"><figcaption>#356</figcaption></figure>
+    <figure><img src="images/rta/rta_357.png" alt="RTA紙芝居 第10章 シーン357" loading="lazy"><figcaption>#357</figcaption></figure>
+    <figure><img src="images/rta/rta_358.png" alt="RTA紙芝居 第10章 シーン358" loading="lazy"><figcaption>#358</figcaption></figure>
+    <figure><img src="images/rta/rta_359.png" alt="RTA紙芝居 第10章 シーン359" loading="lazy"><figcaption>#359</figcaption></figure>
+    <figure><img src="images/rta/rta_360.png" alt="RTA紙芝居 第10章 シーン360" loading="lazy"><figcaption>#360</figcaption></figure>
+    <figure><img src="images/rta/rta_361.png" alt="RTA紙芝居 第10章 シーン361" loading="lazy"><figcaption>#361</figcaption></figure>
+    <figure><img src="images/rta/rta_362.png" alt="RTA紙芝居 第10章 シーン362" loading="lazy"><figcaption>#362</figcaption></figure>
+    <figure><img src="images/rta/rta_363.png" alt="RTA紙芝居 第10章 シーン363" loading="lazy"><figcaption>#363</figcaption></figure>
+    <figure><img src="images/rta/rta_364.png" alt="RTA紙芝居 第10章 シーン364" loading="lazy"><figcaption>#364</figcaption></figure>
+    <figure><img src="images/rta/rta_365.png" alt="RTA紙芝居 第10章 シーン365" loading="lazy"><figcaption>#365</figcaption></figure>
+    <figure><img src="images/rta/rta_366.png" alt="RTA紙芝居 第10章 シーン366" loading="lazy"><figcaption>#366</figcaption></figure>
+    <figure><img src="images/rta/rta_367.png" alt="RTA紙芝居 第10章 シーン367" loading="lazy"><figcaption>#367</figcaption></figure>
+    <figure><img src="images/rta/rta_368.png" alt="RTA紙芝居 第10章 シーン368" loading="lazy"><figcaption>#368</figcaption></figure>
+    <figure><img src="images/rta/rta_369.png" alt="RTA紙芝居 第10章 シーン369" loading="lazy"><figcaption>#369</figcaption></figure>
+    <figure><img src="images/rta/rta_370.png" alt="RTA紙芝居 第10章 シーン370" loading="lazy"><figcaption>#370</figcaption></figure>
+    <figure><img src="images/rta/rta_371.png" alt="RTA紙芝居 第10章 シーン371" loading="lazy"><figcaption>#371</figcaption></figure>
+    <figure><img src="images/rta/rta_372.png" alt="RTA紙芝居 第10章 シーン372" loading="lazy"><figcaption>#372</figcaption></figure>
+    <figure><img src="images/rta/rta_373.png" alt="RTA紙芝居 第10章 シーン373" loading="lazy"><figcaption>#373</figcaption></figure>
+    <figure><img src="images/rta/rta_374.png" alt="RTA紙芝居 第10章 シーン374" loading="lazy"><figcaption>#374</figcaption></figure>
+    <figure><img src="images/rta/rta_375.png" alt="RTA紙芝居 第10章 シーン375" loading="lazy"><figcaption>#375</figcaption></figure>
+    <figure><img src="images/rta/rta_376.png" alt="RTA紙芝居 第10章 シーン376" loading="lazy"><figcaption>#376</figcaption></figure>
+    <figure><img src="images/rta/rta_377.png" alt="RTA紙芝居 第10章 シーン377" loading="lazy"><figcaption>#377</figcaption></figure>
+    <figure><img src="images/rta/rta_378.png" alt="RTA紙芝居 第10章 シーン378" loading="lazy"><figcaption>#378</figcaption></figure>
+    <figure><img src="images/rta/rta_379.png" alt="RTA紙芝居 第10章 シーン379" loading="lazy"><figcaption>#379</figcaption></figure>
+    <figure><img src="images/rta/rta_380.png" alt="RTA紙芝居 第10章 シーン380" loading="lazy"><figcaption>#380</figcaption></figure>
+    <figure><img src="images/rta/rta_381.png" alt="RTA紙芝居 第10章 シーン381" loading="lazy"><figcaption>#381</figcaption></figure>
+    <figure><img src="images/rta/rta_382.png" alt="RTA紙芝居 第10章 シーン382" loading="lazy"><figcaption>#382</figcaption></figure>
+    <figure><img src="images/rta/rta_383.png" alt="RTA紙芝居 第10章 シーン383" loading="lazy"><figcaption>#383</figcaption></figure>
+    <figure><img src="images/rta/rta_384.png" alt="RTA紙芝居 第10章 シーン384" loading="lazy"><figcaption>#384</figcaption></figure>
+    <figure><img src="images/rta/rta_385.png" alt="RTA紙芝居 第10章 シーン385" loading="lazy"><figcaption>#385</figcaption></figure>
+    <figure><img src="images/rta/rta_386.png" alt="RTA紙芝居 第10章 シーン386" loading="lazy"><figcaption>#386</figcaption></figure>
+    <figure><img src="images/rta/rta_387.png" alt="RTA紙芝居 第10章 シーン387" loading="lazy"><figcaption>#387</figcaption></figure>
+    <figure><img src="images/rta/rta_388.png" alt="RTA紙芝居 第10章 シーン388" loading="lazy"><figcaption>#388</figcaption></figure>
+    <figure><img src="images/rta/rta_389.png" alt="RTA紙芝居 第10章 シーン389" loading="lazy"><figcaption>#389</figcaption></figure>
+    <figure><img src="images/rta/rta_390.png" alt="RTA紙芝居 第10章 シーン390" loading="lazy"><figcaption>#390</figcaption></figure>
+    <figure><img src="images/rta/rta_391.png" alt="RTA紙芝居 第10章 シーン391" loading="lazy"><figcaption>#391</figcaption></figure>
+    <figure><img src="images/rta/rta_392.png" alt="RTA紙芝居 第10章 シーン392" loading="lazy"><figcaption>#392</figcaption></figure>
+    <figure><img src="images/rta/rta_393.png" alt="RTA紙芝居 第10章 シーン393" loading="lazy"><figcaption>#393</figcaption></figure>
+    <figure><img src="images/rta/rta_394.png" alt="RTA紙芝居 第10章 シーン394" loading="lazy"><figcaption>#394</figcaption></figure>
+    <figure><img src="images/rta/rta_395.png" alt="RTA紙芝居 第10章 シーン395" loading="lazy"><figcaption>#395</figcaption></figure>
+    <figure><img src="images/rta/rta_396.png" alt="RTA紙芝居 第10章 シーン396" loading="lazy"><figcaption>#396</figcaption></figure>
+    <figure><img src="images/rta/rta_397.png" alt="RTA紙芝居 第10章 シーン397" loading="lazy"><figcaption>#397</figcaption></figure>
+    <figure><img src="images/rta/rta_398.png" alt="RTA紙芝居 第10章 シーン398" loading="lazy"><figcaption>#398</figcaption></figure>
+    <figure><img src="images/rta/rta_399.png" alt="RTA紙芝居 第10章 シーン399" loading="lazy"><figcaption>#399</figcaption></figure>
+    <figure><img src="images/rta/rta_400.png" alt="RTA紙芝居 第10章 シーン400" loading="lazy"><figcaption>#400</figcaption></figure>
+    <figure><img src="images/rta/rta_401.png" alt="RTA紙芝居 第10章 シーン401" loading="lazy"><figcaption>#401</figcaption></figure>
+    <figure><img src="images/rta/rta_402.png" alt="RTA紙芝居 第10章 シーン402" loading="lazy"><figcaption>#402</figcaption></figure>
+    <figure><img src="images/rta/rta_403.png" alt="RTA紙芝居 第10章 シーン403" loading="lazy"><figcaption>#403</figcaption></figure>
+    <figure><img src="images/rta/rta_404.png" alt="RTA紙芝居 第10章 シーン404" loading="lazy"><figcaption>#404</figcaption></figure>
+    <figure><img src="images/rta/rta_405.png" alt="RTA紙芝居 第10章 シーン405" loading="lazy"><figcaption>#405</figcaption></figure>
+    <figure><img src="images/rta/rta_406.png" alt="RTA紙芝居 第10章 シーン406" loading="lazy"><figcaption>#406</figcaption></figure>
+    <figure><img src="images/rta/rta_407.png" alt="RTA紙芝居 第10章 シーン407" loading="lazy"><figcaption>#407</figcaption></figure>
+    <figure><img src="images/rta/rta_408.png" alt="RTA紙芝居 第10章 シーン408" loading="lazy"><figcaption>#408</figcaption></figure>
+    <figure><img src="images/rta/rta_409.png" alt="RTA紙芝居 第10章 シーン409" loading="lazy"><figcaption>#409</figcaption></figure>
+    <figure><img src="images/rta/rta_410.png" alt="RTA紙芝居 第10章 シーン410" loading="lazy"><figcaption>#410</figcaption></figure>
+    <figure><img src="images/rta/rta_411.png" alt="RTA紙芝居 第10章 シーン411" loading="lazy"><figcaption>#411</figcaption></figure>
+    <figure><img src="images/rta/rta_412.png" alt="RTA紙芝居 第10章 シーン412" loading="lazy"><figcaption>#412</figcaption></figure>
+    <figure><img src="images/rta/rta_413.png" alt="RTA紙芝居 第10章 シーン413" loading="lazy"><figcaption>#413</figcaption></figure>
+  </div>
+  <h2 class="chap" id="s11">第11章：大神学園〜学園滑走路(カイ)</h2>
+  <div class="story-grid">
+    <figure><img src="images/rta/rta_414.png" alt="RTA紙芝居 第11章 シーン414" loading="lazy"><figcaption>#414</figcaption></figure>
+    <figure><img src="images/rta/rta_415.png" alt="RTA紙芝居 第11章 シーン415" loading="lazy"><figcaption>#415</figcaption></figure>
+    <figure><img src="images/rta/rta_416.png" alt="RTA紙芝居 第11章 シーン416" loading="lazy"><figcaption>#416</figcaption></figure>
+    <figure><img src="images/rta/rta_417.png" alt="RTA紙芝居 第11章 シーン417" loading="lazy"><figcaption>#417</figcaption></figure>
+    <figure><img src="images/rta/rta_418.png" alt="RTA紙芝居 第11章 シーン418" loading="lazy"><figcaption>#418</figcaption></figure>
+    <figure><img src="images/rta/rta_419.png" alt="RTA紙芝居 第11章 シーン419" loading="lazy"><figcaption>#419</figcaption></figure>
+    <figure><img src="images/rta/rta_420.png" alt="RTA紙芝居 第11章 シーン420" loading="lazy"><figcaption>#420</figcaption></figure>
+    <figure><img src="images/rta/rta_421.png" alt="RTA紙芝居 第11章 シーン421" loading="lazy"><figcaption>#421</figcaption></figure>
+    <figure><img src="images/rta/rta_422.png" alt="RTA紙芝居 第11章 シーン422" loading="lazy"><figcaption>#422</figcaption></figure>
+    <figure><img src="images/rta/rta_423.png" alt="RTA紙芝居 第11章 シーン423" loading="lazy"><figcaption>#423</figcaption></figure>
+    <figure><img src="images/rta/rta_424.png" alt="RTA紙芝居 第11章 シーン424" loading="lazy"><figcaption>#424</figcaption></figure>
+    <figure><img src="images/rta/rta_425.png" alt="RTA紙芝居 第11章 シーン425" loading="lazy"><figcaption>#425</figcaption></figure>
+    <figure><img src="images/rta/rta_426.png" alt="RTA紙芝居 第11章 シーン426" loading="lazy"><figcaption>#426</figcaption></figure>
+    <figure><img src="images/rta/rta_427.png" alt="RTA紙芝居 第11章 シーン427" loading="lazy"><figcaption>#427</figcaption></figure>
+    <figure><img src="images/rta/rta_428.png" alt="RTA紙芝居 第11章 シーン428" loading="lazy"><figcaption>#428</figcaption></figure>
+    <figure><img src="images/rta/rta_429.png" alt="RTA紙芝居 第11章 シーン429" loading="lazy"><figcaption>#429</figcaption></figure>
+    <figure><img src="images/rta/rta_430.png" alt="RTA紙芝居 第11章 シーン430" loading="lazy"><figcaption>#430</figcaption></figure>
+    <figure><img src="images/rta/rta_431.png" alt="RTA紙芝居 第11章 シーン431" loading="lazy"><figcaption>#431</figcaption></figure>
+    <figure><img src="images/rta/rta_432.png" alt="RTA紙芝居 第11章 シーン432" loading="lazy"><figcaption>#432</figcaption></figure>
+    <figure><img src="images/rta/rta_433.png" alt="RTA紙芝居 第11章 シーン433" loading="lazy"><figcaption>#433</figcaption></figure>
+    <figure><img src="images/rta/rta_434.png" alt="RTA紙芝居 第11章 シーン434" loading="lazy"><figcaption>#434</figcaption></figure>
+    <figure><img src="images/rta/rta_435.png" alt="RTA紙芝居 第11章 シーン435" loading="lazy"><figcaption>#435</figcaption></figure>
+    <figure><img src="images/rta/rta_436.png" alt="RTA紙芝居 第11章 シーン436" loading="lazy"><figcaption>#436</figcaption></figure>
+    <figure><img src="images/rta/rta_437.png" alt="RTA紙芝居 第11章 シーン437" loading="lazy"><figcaption>#437</figcaption></figure>
+    <figure><img src="images/rta/rta_438.png" alt="RTA紙芝居 第11章 シーン438" loading="lazy"><figcaption>#438</figcaption></figure>
+    <figure><img src="images/rta/rta_439.png" alt="RTA紙芝居 第11章 シーン439" loading="lazy"><figcaption>#439</figcaption></figure>
+    <figure><img src="images/rta/rta_440.png" alt="RTA紙芝居 第11章 シーン440" loading="lazy"><figcaption>#440</figcaption></figure>
+    <figure><img src="images/rta/rta_441.png" alt="RTA紙芝居 第11章 シーン441" loading="lazy"><figcaption>#441</figcaption></figure>
+    <figure><img src="images/rta/rta_442.png" alt="RTA紙芝居 第11章 シーン442" loading="lazy"><figcaption>#442</figcaption></figure>
+    <figure><img src="images/rta/rta_443.png" alt="RTA紙芝居 第11章 シーン443" loading="lazy"><figcaption>#443</figcaption></figure>
+    <figure><img src="images/rta/rta_444.png" alt="RTA紙芝居 第11章 シーン444" loading="lazy"><figcaption>#444</figcaption></figure>
+    <figure><img src="images/rta/rta_445.png" alt="RTA紙芝居 第11章 シーン445" loading="lazy"><figcaption>#445</figcaption></figure>
+    <figure><img src="images/rta/rta_446.png" alt="RTA紙芝居 第11章 シーン446" loading="lazy"><figcaption>#446</figcaption></figure>
+    <figure><img src="images/rta/rta_447.png" alt="RTA紙芝居 第11章 シーン447" loading="lazy"><figcaption>#447</figcaption></figure>
+    <figure><img src="images/rta/rta_448.png" alt="RTA紙芝居 第11章 シーン448" loading="lazy"><figcaption>#448</figcaption></figure>
+    <figure><img src="images/rta/rta_449.png" alt="RTA紙芝居 第11章 シーン449" loading="lazy"><figcaption>#449</figcaption></figure>
+    <figure><img src="images/rta/rta_450.png" alt="RTA紙芝居 第11章 シーン450" loading="lazy"><figcaption>#450</figcaption></figure>
+    <figure><img src="images/rta/rta_451.png" alt="RTA紙芝居 第11章 シーン451" loading="lazy"><figcaption>#451</figcaption></figure>
+    <figure><img src="images/rta/rta_452.png" alt="RTA紙芝居 第11章 シーン452" loading="lazy"><figcaption>#452</figcaption></figure>
+    <figure><img src="images/rta/rta_453.png" alt="RTA紙芝居 第11章 シーン453" loading="lazy"><figcaption>#453</figcaption></figure>
+    <figure><img src="images/rta/rta_454.png" alt="RTA紙芝居 第11章 シーン454" loading="lazy"><figcaption>#454</figcaption></figure>
+    <figure><img src="images/rta/rta_455.png" alt="RTA紙芝居 第11章 シーン455" loading="lazy"><figcaption>#455</figcaption></figure>
+    <figure><img src="images/rta/rta_456.png" alt="RTA紙芝居 第11章 シーン456" loading="lazy"><figcaption>#456</figcaption></figure>
+  </div>
+  <h2 class="chap" id="s12">第12章：鍾乳洞〜レイ撃破<span class="tgt">目標 2:36:30</span></h2>
+  <div class="story-grid">
+    <figure><img src="images/rta/rta_457.png" alt="RTA紙芝居 第12章 シーン457" loading="lazy"><figcaption>#457</figcaption></figure>
+    <figure><img src="images/rta/rta_458.png" alt="RTA紙芝居 第12章 シーン458" loading="lazy"><figcaption>#458</figcaption></figure>
+    <figure><img src="images/rta/rta_459.png" alt="RTA紙芝居 第12章 シーン459" loading="lazy"><figcaption>#459</figcaption></figure>
+    <figure><img src="images/rta/rta_460.png" alt="RTA紙芝居 第12章 シーン460" loading="lazy"><figcaption>#460</figcaption></figure>
+    <figure><img src="images/rta/rta_461.png" alt="RTA紙芝居 第12章 シーン461" loading="lazy"><figcaption>#461</figcaption></figure>
+    <figure><img src="images/rta/rta_462.png" alt="RTA紙芝居 第12章 シーン462" loading="lazy"><figcaption>#462</figcaption></figure>
+    <figure><img src="images/rta/rta_463.png" alt="RTA紙芝居 第12章 シーン463" loading="lazy"><figcaption>#463</figcaption></figure>
+    <figure><img src="images/rta/rta_464.png" alt="RTA紙芝居 第12章 シーン464" loading="lazy"><figcaption>#464</figcaption></figure>
+    <figure><img src="images/rta/rta_465.png" alt="RTA紙芝居 第12章 シーン465" loading="lazy"><figcaption>#465</figcaption></figure>
+    <figure><img src="images/rta/rta_466.png" alt="RTA紙芝居 第12章 シーン466" loading="lazy"><figcaption>#466</figcaption></figure>
+    <figure><img src="images/rta/rta_467.png" alt="RTA紙芝居 第12章 シーン467" loading="lazy"><figcaption>#467</figcaption></figure>
+    <figure><img src="images/rta/rta_468.png" alt="RTA紙芝居 第12章 シーン468" loading="lazy"><figcaption>#468</figcaption></figure>
+    <figure><img src="images/rta/rta_469.png" alt="RTA紙芝居 第12章 シーン469" loading="lazy"><figcaption>#469</figcaption></figure>
+    <figure><img src="images/rta/rta_470.png" alt="RTA紙芝居 第12章 シーン470" loading="lazy"><figcaption>#470</figcaption></figure>
+    <figure><img src="images/rta/rta_471.png" alt="RTA紙芝居 第12章 シーン471" loading="lazy"><figcaption>#471</figcaption></figure>
+    <figure><img src="images/rta/rta_472.png" alt="RTA紙芝居 第12章 シーン472" loading="lazy"><figcaption>#472</figcaption></figure>
+    <figure><img src="images/rta/rta_473.png" alt="RTA紙芝居 第12章 シーン473" loading="lazy"><figcaption>#473</figcaption></figure>
+    <figure><img src="images/rta/rta_474.png" alt="RTA紙芝居 第12章 シーン474" loading="lazy"><figcaption>#474</figcaption></figure>
+    <figure><img src="images/rta/rta_475.png" alt="RTA紙芝居 第12章 シーン475" loading="lazy"><figcaption>#475</figcaption></figure>
+    <figure><img src="images/rta/rta_476.png" alt="RTA紙芝居 第12章 シーン476" loading="lazy"><figcaption>#476</figcaption></figure>
+    <figure><img src="images/rta/rta_477.png" alt="RTA紙芝居 第12章 シーン477" loading="lazy"><figcaption>#477</figcaption></figure>
+    <figure><img src="images/rta/rta_478.png" alt="RTA紙芝居 第12章 シーン478" loading="lazy"><figcaption>#478</figcaption></figure>
+    <figure><img src="images/rta/rta_479.png" alt="RTA紙芝居 第12章 シーン479" loading="lazy"><figcaption>#479</figcaption></figure>
+    <figure><img src="images/rta/rta_480.png" alt="RTA紙芝居 第12章 シーン480" loading="lazy"><figcaption>#480</figcaption></figure>
+    <figure><img src="images/rta/rta_481.png" alt="RTA紙芝居 第12章 シーン481" loading="lazy"><figcaption>#481</figcaption></figure>
+    <figure><img src="images/rta/rta_482.png" alt="RTA紙芝居 第12章 シーン482" loading="lazy"><figcaption>#482</figcaption></figure>
+    <figure><img src="images/rta/rta_483.png" alt="RTA紙芝居 第12章 シーン483" loading="lazy"><figcaption>#483</figcaption></figure>
+    <figure><img src="images/rta/rta_484.png" alt="RTA紙芝居 第12章 シーン484" loading="lazy"><figcaption>#484</figcaption></figure>
+    <figure><img src="images/rta/rta_485.png" alt="RTA紙芝居 第12章 シーン485" loading="lazy"><figcaption>#485</figcaption></figure>
+    <figure><img src="images/rta/rta_486.png" alt="RTA紙芝居 第12章 シーン486" loading="lazy"><figcaption>#486</figcaption></figure>
+    <figure><img src="images/rta/rta_487.png" alt="RTA紙芝居 第12章 シーン487" loading="lazy"><figcaption>#487</figcaption></figure>
+    <figure><img src="images/rta/rta_488.png" alt="RTA紙芝居 第12章 シーン488" loading="lazy"><figcaption>#488</figcaption></figure>
+    <figure><img src="images/rta/rta_489.png" alt="RTA紙芝居 第12章 シーン489" loading="lazy"><figcaption>#489</figcaption></figure>
+    <figure><img src="images/rta/rta_490.png" alt="RTA紙芝居 第12章 シーン490" loading="lazy"><figcaption>#490</figcaption></figure>
+  </div>
+  <h2 class="chap" id="s13">第13章：最終決戦〜エンディング(豪)<span class="tgt">目標 3:06:00</span></h2>
+  <div class="story-grid">
+    <figure><img src="images/rta/rta_491.png" alt="RTA紙芝居 第13章 シーン491" loading="lazy"><figcaption>#491</figcaption></figure>
+    <figure><img src="images/rta/rta_492.png" alt="RTA紙芝居 第13章 シーン492" loading="lazy"><figcaption>#492</figcaption></figure>
+    <figure><img src="images/rta/rta_493.png" alt="RTA紙芝居 第13章 シーン493" loading="lazy"><figcaption>#493</figcaption></figure>
+    <figure><img src="images/rta/rta_494.png" alt="RTA紙芝居 第13章 シーン494" loading="lazy"><figcaption>#494</figcaption></figure>
+    <figure><img src="images/rta/rta_495.png" alt="RTA紙芝居 第13章 シーン495" loading="lazy"><figcaption>#495</figcaption></figure>
+    <figure><img src="images/rta/rta_496.png" alt="RTA紙芝居 第13章 シーン496" loading="lazy"><figcaption>#496</figcaption></figure>
+    <figure><img src="images/rta/rta_497.png" alt="RTA紙芝居 第13章 シーン497" loading="lazy"><figcaption>#497</figcaption></figure>
+    <figure><img src="images/rta/rta_498.png" alt="RTA紙芝居 第13章 シーン498" loading="lazy"><figcaption>#498</figcaption></figure>
+    <figure><img src="images/rta/rta_499.png" alt="RTA紙芝居 第13章 シーン499" loading="lazy"><figcaption>#499</figcaption></figure>
+    <figure><img src="images/rta/rta_500.png" alt="RTA紙芝居 第13章 シーン500" loading="lazy"><figcaption>#500</figcaption></figure>
+    <figure><img src="images/rta/rta_501.png" alt="RTA紙芝居 第13章 シーン501" loading="lazy"><figcaption>#501</figcaption></figure>
+    <figure><img src="images/rta/rta_502.png" alt="RTA紙芝居 第13章 シーン502" loading="lazy"><figcaption>#502</figcaption></figure>
+    <figure><img src="images/rta/rta_503.png" alt="RTA紙芝居 第13章 シーン503" loading="lazy"><figcaption>#503</figcaption></figure>
+    <figure><img src="images/rta/rta_504.png" alt="RTA紙芝居 第13章 シーン504" loading="lazy"><figcaption>#504</figcaption></figure>
+    <figure><img src="images/rta/rta_505.png" alt="RTA紙芝居 第13章 シーン505" loading="lazy"><figcaption>#505</figcaption></figure>
+    <figure><img src="images/rta/rta_506.png" alt="RTA紙芝居 第13章 シーン506" loading="lazy"><figcaption>#506</figcaption></figure>
+    <figure><img src="images/rta/rta_507.png" alt="RTA紙芝居 第13章 シーン507" loading="lazy"><figcaption>#507</figcaption></figure>
+    <figure><img src="images/rta/rta_508.png" alt="RTA紙芝居 第13章 シーン508" loading="lazy"><figcaption>#508</figcaption></figure>
+    <figure><img src="images/rta/rta_509.png" alt="RTA紙芝居 第13章 シーン509" loading="lazy"><figcaption>#509</figcaption></figure>
+    <figure><img src="images/rta/rta_510.png" alt="RTA紙芝居 第13章 シーン510" loading="lazy"><figcaption>#510</figcaption></figure>
+    <figure><img src="images/rta/rta_511.png" alt="RTA紙芝居 第13章 シーン511" loading="lazy"><figcaption>#511</figcaption></figure>
+    <figure><img src="images/rta/rta_512.png" alt="RTA紙芝居 第13章 シーン512" loading="lazy"><figcaption>#512</figcaption></figure>
+    <figure><img src="images/rta/rta_513.png" alt="RTA紙芝居 第13章 シーン513" loading="lazy"><figcaption>#513</figcaption></figure>
+    <figure><img src="images/rta/rta_514.png" alt="RTA紙芝居 第13章 シーン514" loading="lazy"><figcaption>#514</figcaption></figure>
+    <figure><img src="images/rta/rta_515.png" alt="RTA紙芝居 第13章 シーン515" loading="lazy"><figcaption>#515</figcaption></figure>
+    <figure><img src="images/rta/rta_516.png" alt="RTA紙芝居 第13章 シーン516" loading="lazy"><figcaption>#516</figcaption></figure>
+    <figure><img src="images/rta/rta_517.png" alt="RTA紙芝居 第13章 シーン517" loading="lazy"><figcaption>#517</figcaption></figure>
+    <figure><img src="images/rta/rta_518.png" alt="RTA紙芝居 第13章 シーン518" loading="lazy"><figcaption>#518</figcaption></figure>
+    <figure><img src="images/rta/rta_519.png" alt="RTA紙芝居 第13章 シーン519" loading="lazy"><figcaption>#519</figcaption></figure>
+    <figure><img src="images/rta/rta_520.png" alt="RTA紙芝居 第13章 シーン520" loading="lazy"><figcaption>#520</figcaption></figure>
+    <figure><img src="images/rta/rta_521.png" alt="RTA紙芝居 第13章 シーン521" loading="lazy"><figcaption>#521</figcaption></figure>
+    <figure><img src="images/rta/rta_522.png" alt="RTA紙芝居 第13章 シーン522" loading="lazy"><figcaption>#522</figcaption></figure>
+    <figure><img src="images/rta/rta_523.png" alt="RTA紙芝居 第13章 シーン523" loading="lazy"><figcaption>#523</figcaption></figure>
+    <figure><img src="images/rta/rta_524.png" alt="RTA紙芝居 第13章 シーン524" loading="lazy"><figcaption>#524</figcaption></figure>
+    <figure><img src="images/rta/rta_525.png" alt="RTA紙芝居 第13章 シーン525" loading="lazy"><figcaption>#525</figcaption></figure>
+    <figure><img src="images/rta/rta_526.png" alt="RTA紙芝居 第13章 シーン526" loading="lazy"><figcaption>#526</figcaption></figure>
+    <figure><img src="images/rta/rta_527.png" alt="RTA紙芝居 第13章 シーン527" loading="lazy"><figcaption>#527</figcaption></figure>
+    <figure><img src="images/rta/rta_528.png" alt="RTA紙芝居 第13章 シーン528" loading="lazy"><figcaption>#528</figcaption></figure>
+    <figure><img src="images/rta/rta_529.png" alt="RTA紙芝居 第13章 シーン529" loading="lazy"><figcaption>#529</figcaption></figure>
+    <figure><img src="images/rta/rta_530.png" alt="RTA紙芝居 第13章 シーン530" loading="lazy"><figcaption>#530</figcaption></figure>
+    <figure><img src="images/rta/rta_531.png" alt="RTA紙芝居 第13章 シーン531" loading="lazy"><figcaption>#531</figcaption></figure>
+    <figure><img src="images/rta/rta_532.png" alt="RTA紙芝居 第13章 シーン532" loading="lazy"><figcaption>#532</figcaption></figure>
+    <figure><img src="images/rta/rta_533.png" alt="RTA紙芝居 第13章 シーン533" loading="lazy"><figcaption>#533</figcaption></figure>
+    <figure><img src="images/rta/rta_534.png" alt="RTA紙芝居 第13章 シーン534" loading="lazy"><figcaption>#534</figcaption></figure>
+    <figure><img src="images/rta/rta_535.png" alt="RTA紙芝居 第13章 シーン535" loading="lazy"><figcaption>#535</figcaption></figure>
+    <figure><img src="images/rta/rta_536.png" alt="RTA紙芝居 第13章 シーン536" loading="lazy"><figcaption>#536</figcaption></figure>
+    <figure><img src="images/rta/rta_537.png" alt="RTA紙芝居 第13章 シーン537" loading="lazy"><figcaption>#537</figcaption></figure>
+    <figure><img src="images/rta/rta_538.png" alt="RTA紙芝居 第13章 シーン538" loading="lazy"><figcaption>#538</figcaption></figure>
+    <figure><img src="images/rta/rta_539.png" alt="RTA紙芝居 第13章 シーン539" loading="lazy"><figcaption>#539</figcaption></figure>
+    <figure><img src="images/rta/rta_540.png" alt="RTA紙芝居 第13章 シーン540" loading="lazy"><figcaption>#540</figcaption></figure>
+    <figure><img src="images/rta/rta_541.png" alt="RTA紙芝居 第13章 シーン541" loading="lazy"><figcaption>#541</figcaption></figure>
+    <figure><img src="images/rta/rta_542.png" alt="RTA紙芝居 第13章 シーン542" loading="lazy"><figcaption>#542</figcaption></figure>
+    <figure><img src="images/rta/rta_543.png" alt="RTA紙芝居 第13章 シーン543" loading="lazy"><figcaption>#543</figcaption></figure>
+    <figure><img src="images/rta/rta_544.png" alt="RTA紙芝居 第13章 シーン544" loading="lazy"><figcaption>#544</figcaption></figure>
+    <figure><img src="images/rta/rta_545.png" alt="RTA紙芝居 第13章 シーン545" loading="lazy"><figcaption>#545</figcaption></figure>
+    <figure><img src="images/rta/rta_546.png" alt="RTA紙芝居 第13章 シーン546" loading="lazy"><figcaption>#546</figcaption></figure>
+    <figure><img src="images/rta/rta_547.png" alt="RTA紙芝居 第13章 シーン547" loading="lazy"><figcaption>#547</figcaption></figure>
+    <figure><img src="images/rta/rta_548.png" alt="RTA紙芝居 第13章 シーン548" loading="lazy"><figcaption>#548</figcaption></figure>
+    <figure><img src="images/rta/rta_549.png" alt="RTA紙芝居 第13章 シーン549" loading="lazy"><figcaption>#549</figcaption></figure>
+    <figure><img src="images/rta/rta_550.png" alt="RTA紙芝居 第13章 シーン550" loading="lazy"><figcaption>#550</figcaption></figure>
+    <figure><img src="images/rta/rta_551.png" alt="RTA紙芝居 第13章 シーン551" loading="lazy"><figcaption>#551</figcaption></figure>
+    <figure><img src="images/rta/rta_552.png" alt="RTA紙芝居 第13章 シーン552" loading="lazy"><figcaption>#552</figcaption></figure>
+    <figure><img src="images/rta/rta_553.png" alt="RTA紙芝居 第13章 シーン553" loading="lazy"><figcaption>#553</figcaption></figure>
+    <figure><img src="images/rta/rta_554.png" alt="RTA紙芝居 第13章 シーン554" loading="lazy"><figcaption>#554</figcaption></figure>
+    <figure><img src="images/rta/rta_555.png" alt="RTA紙芝居 第13章 シーン555" loading="lazy"><figcaption>#555</figcaption></figure>
+    <figure><img src="images/rta/rta_556.png" alt="RTA紙芝居 第13章 シーン556" loading="lazy"><figcaption>#556</figcaption></figure>
+    <figure><img src="images/rta/rta_557.png" alt="RTA紙芝居 第13章 シーン557" loading="lazy"><figcaption>#557</figcaption></figure>
+    <figure><img src="images/rta/rta_558.png" alt="RTA紙芝居 第13章 シーン558" loading="lazy"><figcaption>#558</figcaption></figure>
+    <figure><img src="images/rta/rta_559.png" alt="RTA紙芝居 第13章 シーン559" loading="lazy"><figcaption>#559</figcaption></figure>
+    <figure><img src="images/rta/rta_560.png" alt="RTA紙芝居 第13章 シーン560" loading="lazy"><figcaption>#560</figcaption></figure>
+    <figure><img src="images/rta/rta_561.png" alt="RTA紙芝居 第13章 シーン561" loading="lazy"><figcaption>#561</figcaption></figure>
+    <figure><img src="images/rta/rta_562.png" alt="RTA紙芝居 第13章 シーン562" loading="lazy"><figcaption>#562</figcaption></figure>
+    <figure><img src="images/rta/rta_563.png" alt="RTA紙芝居 第13章 シーン563" loading="lazy"><figcaption>#563</figcaption></figure>
+    <figure><img src="images/rta/rta_564.png" alt="RTA紙芝居 第13章 シーン564" loading="lazy"><figcaption>#564</figcaption></figure>
+    <figure><img src="images/rta/rta_565.png" alt="RTA紙芝居 第13章 シーン565" loading="lazy"><figcaption>#565</figcaption></figure>
+    <figure><img src="images/rta/rta_566.png" alt="RTA紙芝居 第13章 シーン566" loading="lazy"><figcaption>#566</figcaption></figure>
+    <figure><img src="images/rta/rta_567.png" alt="RTA紙芝居 第13章 シーン567" loading="lazy"><figcaption>#567</figcaption></figure>
+    <figure><img src="images/rta/rta_568.png" alt="RTA紙芝居 第13章 シーン568" loading="lazy"><figcaption>#568</figcaption></figure>
+    <figure><img src="images/rta/rta_569.png" alt="RTA紙芝居 第13章 シーン569" loading="lazy"><figcaption>#569</figcaption></figure>
+    <figure><img src="images/rta/rta_570.png" alt="RTA紙芝居 第13章 シーン570" loading="lazy"><figcaption>#570</figcaption></figure>
+    <figure><img src="images/rta/rta_571.png" alt="RTA紙芝居 第13章 シーン571" loading="lazy"><figcaption>#571</figcaption></figure>
+  </div>
+
+  <p style="font-size:12px;">▶ 手順・買い物・セッティングの解説は<a href="chart.html#cyclone">攻略チャート(RTA)サイクロンマグナム編</a>へ</p>
+</div>
+
+<div id="ftr">
+  © 2026 ミニ四駆GB Let's&amp;Go!! 爆走攻略(非公式) ／ 「ミニ四駆」はタミヤ株式会社の登録商標です。
+</div>
+
+</body>
+</html>
